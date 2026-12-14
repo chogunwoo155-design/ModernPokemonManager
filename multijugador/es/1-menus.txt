@@ -1,0 +1,404 @@
+[shell]
+patchNotes: Novedades
+patchUnread: Novedades (sin leer)
+selectClub: Elegir
+clubBeforeKickoff: Elegirás tu plantilla inicial después de escoger club. La clasificación y los resultados aparecen cuando empieza la temporada.
+patchVersion: Versión
+managerDesk: Despacho del mánager
+skipContent: Ir al contenido principal
+loadingGame: Cargando el juego
+loadingEnding: Cargando el final
+preparingGame: Preparando el juego (la primera vez puede tardar unos segundos)
+loadingMatch: Cargando la pantalla de partido
+mainMenu: Menú principal
+toLobby: Ir al inicio
+navLobby: Inicio
+navClub: Club
+navTransfer: Fichajes
+navShop: Tienda/Subasta
+navSchedule: Calendario
+navLeague: Liga
+navCareer: Carrera
+windowOpen: Mercado abierto
+windowClosed: Mercado cerrado
+funds: Fondos
+pendingDecisionToast: Responde las cartas del buzón que esperan una decisión y el calendario seguirá avanzando
+continueHelp: Avanzar hasta el próximo evento
+continueBlockedHelp: El calendario está parado porque hay una decisión sin responder en el buzón. Haz clic para ir a esa carta.
+decisionsNeeded: {count} decisión pendiente ▶ || {count} decisiones pendientes ▶
+continue: Continuar ▶
+mTabClub: Club
+mTabTransfer: Fichajes
+mTabShop: Tienda
+mTabMore: Más
+mMoreTitle: Menú
+mSeasonWeek: T{season} · Sem. {week}
+mDecisions: Decidir ({count}) ▶
+textSizeTitle: Elige el tamaño del texto
+textSizeBody: Elige un tamaño que se lea bien. Abajo tienes una muestra con el tamaño elegido.
+textSizeAuto: Automático ({pct} %)
+textSizeSample: Muestra: ¡Pikachu usó Rayo! Fondos: 12.500 G
+textSizeLater: Puedes cambiarlo después en Ajustes › Tamaño de texto y pantalla.
+textSizeCapped: Necesita una ventana más grande (maximiza o pulsa F11)
+textSizeApply: Usar este tamaño
+textSizeClose: Dejar el actual
+backLeaveTitle: ¿Salir del juego?
+backLeaveBody: El botón Atrás del navegador te sacaría de esta página. El progreso queda guardado.
+backLeave: Salir
+backStay: Quedarme
+crashTitle: Algo ha fallado en esta pantalla
+crashBody: Tu partida está a salvo. Recarga el juego o vuelve a la pantalla de inicio.
+crashDetail: Error: {msg}
+crashReload: Recargar
+crashTitleScreen: Volver al inicio
+crashWorking: Guardando…
+newVersionTitle: Hay una versión nueva
+newVersionBody: Hay una versión nueva. Recarga para seguir jugando.
+newVersionReload: Recargar
+recoveredTitle: Se ha recuperado la pantalla
+recoveredBody: La pantalla del juego se paró y se ha vuelto a cargar. Tu partida está a salvo. Si se repite, prueba Ajustes › Desactivar la aceleración por hardware.
+[common]
+on: Sí
+off: No
+ok: Aceptar
+cancel: Cancelar
+close: Cerrar
+back: Atrás
+yes: Sí
+no: No
+save: Guardar
+loading: Cargando…
+none: Ninguno
+unknown: Desconocido
+pokemon: Pokémon
+divisionN: {n}.ª División
+leagueWithDiv: {name} ({n}.ª División)
+divisionShort: {n}.ª
+divisionOrAbove: {n}.ª División o superior
+typeCupTeamGen: {name} (Gen. {n})
+genTeam: Selección Gen. {n}
+seasonN: Temporada {n}
+weekN: Semana {n}
+seasonsN: {count} temporada || {count} temporadas
+untilSeason: hasta la temporada {n}
+monsN: {count} Pokémon || {count} Pokémon
+matchesN: {count} partido || {count} partidos
+weeksN: {count} semana || {count} semanas
+daysN: {count} día || {count} días
+peopleN: {count} persona || {count} personas
+rankN: {n}.º
+speedX: {n}×
+percent: {n} %
+skillDriveOf: Disco de movimiento: {move}
+firstTeam: Primer equipo
+difficulty: Dificultad
+difficultyNormal: Normal
+difficultyHard: Difícil
+difficultyVeryHard: Muy difícil
+difficultyImpossible: Imposible
+mode: Modo
+modeOriginal: Original
+modeSpecial: Misterioso
+modeChaos: Caos
+modeRandomAbility: Habilidad aleatoria
+modeRandomTypes: Tipos aleatorios
+modeRandomAbilityTip: Una habilidad al azar. Cambia al evolucionar y con evoluciones especiales como la megaevolución.
+modeSignatureAbility: Habilidad propia (se conserva en este modo)
+modeRandomTypesTip: Tipos al azar. Cambian al evolucionar y con evoluciones especiales como la megaevolución.
+academy: Filial
+win: Victoria
+loss: Derrota
+winner: Ganador
+runnerUp: Subcampeón
+roundOfN: Ronda de {n}
+dateYmd: {d}-{m}-{y}
+monthN: Mes {n}
+male: Hombre
+female: Mujer
+error: Error
+cannotProcess: Eso no se puede hacer.
+mShowMore: Mostrar {count} más (quedan {rest})
+mSortLabel: Ordenar
+mFilters: Filtros ({count}) || Filtros ({count})
+[keys]
+shortcutsTitle: Atajos de teclado
+shortcutsToggle: Usar atajos de teclado
+shortcutsHint: ({key})
+noShortcutTip: {label} (sin atajo)
+scContinue: Continuar
+scWatchMatch: Ver el partido desde la previa
+scQuickMatch: Ver el resultado desde la previa
+scClose: Cerrar ventana / Atrás
+scBack: Atrás
+scSave: Guardar
+scLoad: Cargar
+scTitle: Al inicio
+scNav: Ir a una pantalla
+scSearch: Buscar en el mercado
+scSpeed: Velocidad del partido
+scSkipSet: Saltar el set
+scNextSet: Siguiente set / Resultado
+scHelp: Lista de atajos
+scPrevNext: Pokémon anterior / siguiente (en su ficha)
+scScreenshot: Guardar captura
+scWebNote: La versión web usa Alt+número en lugar de las teclas F.
+thKey: Tecla
+thAction: Acción
+toTitleAskTitle: ¿Volver a la sala?
+toTitleAskBody: El progreso está guardado en el servidor.
+speedKeys: 1 = 1× · 2 = 2× · 3 = 4× · 4 = 8×
+watchOnly: Solo al ver un partido
+marketOnly: Solo en el mercado
+loadTitle: Cargar
+[role]
+label: Rol
+none: Ninguno
+physSweeper: Atacante físico
+specSweeper: Atacante especial
+setupSweeper: Atacante con mejoras
+screens: Apoyo con pantallas
+status: Apoyo con estados
+pivot: Pivote y tanque
+intNote: Tiene efecto a partir de INT 3.
+noMatchingMoves: Ningún movimiento encaja con este rol, así que se ignora.
+desc.none: Elige los movimientos según su lectura normal del combate.
+desc.physSweeper: Usa solo ataques físicos.
+desc.specSweeper: Usa solo ataques especiales.
+desc.setupSweeper: Se sube las características en su primer turno libre y después ataca.
+desc.screens: Primero pone pantallas y trampas y hace relevos; ataca cuando ya está todo puesto.
+desc.status: Usa solo movimientos de estado, de curación y de relevo.
+desc.pivot: Se cura y hace relevos; ataca solo si puede rematar al rival.
+koNote: Con cualquier rol, usa igualmente un ataque si seguro que debilita al rival.
+short.physSweeper: FÍS
+short.specSweeper: ESP
+short.setupSweeper: MEJ
+short.screens: PAN
+short.status: EST
+short.pivot: PIV
+aiDerived: Se decide solo, según sus movimientos.
+lockedLive: No se pueden cambiar los roles durante un partido.
+changed: El rol de {name} ahora es {role}. Se aplica desde el próximo partido.
+cleared: Se ha quitado el rol de {name}.
+[filter]
+move: Movimiento
+movePlaceholder: Nombre del movimiento (separa varios con comas)
+[staff]
+coachEffect: Experiencia de crecimiento +{pct} %
+coachDivisionLocked: Solo se puede contratar entrenador desde la 3.ª División.
+coachNoRenewBelow: Por debajo de la 3.ª División no se puede renovar al entrenador.
+[item]
+fiveDrive: Disco de cinco
+fiveDriveDesc: Enseña uno de los cinco movimientos candidatos de ese Pokémon (son fijos y no se pueden cambiar).
+mint: Menta
+capsule: Cáps. Habilidad
+capsuleDesc: Elige un Pokémon y otra habilidad, y compra la cápsula para aplicarla al momento.
+capsuleTarget: Elegir Pokémon
+capsuleAbility: Elegir habilidad nueva
+capsuleBuy: Comprar y aplicar
+capsuleUnavailable: No hay ningún Pokémon que pueda usarla.
+capsuleUsed: Habilidad cambiada a {ability}.
+bulkTitle: Entrenamiento en bloque
+bulkConfirm: ¿Invertir hasta {n} PE en {stat}? Los puntos que sobren se conservan.
+bulkTp: Invertir hasta {n} PE
+mintDesc: Cambia la naturaleza del Pokémon. La tabla muestra qué característica sube y cuál baja.
+fiveDriveUsed: Disco de cinco usado
+useFiveDrive: Usar Disco de cinco
+useMint: Usar Menta
+owned: {name}: {n}
+pickMon: Elige un Pokémon
+rewardNote: Se consigue al llegar a una división por primera vez o al ganar la Copa Rojo, Oak, Ketchum o Masters. La Menta también se vende en la tienda por 50.000 G.
+[lobby]
+quickSquad: Plantilla
+quickTransfer: Fichajes
+quickShop: Tienda
+quickSchedule: Calendario
+quickTable: Clasificación
+quickCareer: Carrera
+shortcuts: Accesos directos
+nextMatch: Próximo partido
+viewSchedule: Ver calendario
+homePrefix: En casa · {club}
+awayPrefix: Fuera · {club}
+top3NoteAcademy: Los 3 mejores Pokémon del filial de cada lado por OVR · pueden no coincidir con la convocatoria
+top3Note: Los 3 mejores Pokémon del primer equipo de cada lado por OVR · pueden no coincidir con la convocatoria
+noUpcoming: No hay partidos programados.
+matchToday: Hoy tienes partido.
+toPreMatch: Previa ▶
+news: Noticias
+managerName: Mánager {name}
+formHelp: Últimos 5 partidos oficiales del primer equipo: liga y copas (el más reciente, a la izquierda). No cuentan los del filial ni los amistosos, igual que en la racha.
+noRecent: Sin partidos recientes
+rankLine: Ahora {pos}.º de {total} · {points} pts
+rankPreseason: Posición: – (aún no ha empezado la temporada)
+funds: Fondos
+streakHelp: Solo partidos oficiales del primer equipo (liga y copas). No cuentan los del filial ni los amistosos.
+winStreak: Racha de victorias
+lossStreak: Racha de derrotas
+recentResults: Últimos resultados
+calendar: Calendario
+calendarRight: {phase} · Semana {week} · quedan {days} días de temporada
+financeSummary: Resumen de cuentas
+financeDetail: Detalle de cuentas
+weeklyWages: Sueldos semanales
+negativeWeeks: Semanas en números rojos
+nextCupWatch: Ver
+nextCupCoach: Dirigir equipo
+nextCupCoachTitle: {team} · Alineación
+nextCupCoachHelp: Elige hasta {n} Pokémon por orden de salida. El juego completa los huecos y guarda tu alineación para el próximo partido.
+nextCupCoachSave: Guardar alineación
+nextCupCoachUnavailable: Ya no se puede cambiar la alineación de este partido.
+nextCupCoachInvalid: Revisa la alineación: lesionados, especies repetidas y límite de legendarios.
+nextCupCoachUp: Subir
+nextCupCoachDown: Bajar
+nextCupCoachAdd: Añadir
+nextCupCoachRemove: Quitar
+nextCupCoachLock: Fijar el orden
+nextCupReplay: Repetición
+nextCupMine: Nuestros ×{count}
+nextCupMineHelp: Pokémon de nuestro club convocados con estas dos selecciones
+nextCupTodayTitle: {cup} hoy
+nextCupNextTitle: Próximamente: {cup}
+nextCupTodayNote: Hoy hay partidos de la {cup}: puedes verlos en directo. Es opcional; [Continuar] los juega con normalidad y guarda las repeticiones.
+briefingTitle: Te damos la bienvenida al {club}
+briefingContinue: Ir al inicio
+briefingRivalsTitle: Nuestros rivales
+[season]
+toastSaved: Guardado
+toastSaveFail: No se pudo guardar
+toastLookChanged: Aspecto del mánager cambiado
+panelManager: Resumen del mánager
+changeLook: Cambiar aspecto
+kvManager: Mánager
+kvClub: Club
+kvCurrentSeason: Temporada actual
+kvSeasonsPlayed: Temporadas completadas
+kvRecord: Balance de esta temporada
+kvDifficulty: Dificultad
+recordValue: {w}V {l}D ({count} partido) || {w}V {l}D ({count} partidos)
+panelTrophies: Trofeos
+noTrophies: Todavía no hay trofeos.
+trophyLine: {season} — {title}
+panelHistory: Historia del club
+noHistory: Se anota al acabar la temporada.
+thSeason: Temporada
+thTier: División
+thFinalPos: Posición final
+panelHall: Salón de la Fama
+hallNote: Aquí quedarán registrados los Pokémon retirados. (Próximamente)
+panelSaves: Partidas guardadas
+slotN: Ranura {n}
+slotEmpty: Vacía
+backToTitle: Volver a la sala
+quitGame: Salir del juego
+panelSettings: Ajustes
+panelRetire: Retirada
+retireNote: Gana al menos una vez las {n} competiciones de abajo para poder retirarte (final de la carrera).
+wonInSeasons:  — ganada en la temporada {seasons}
+btnRetire: Retirarse
+retireHelpOn: Termina tu carrera y mira el final
+retireHelpOff: Se desbloquea al ganar las {n} competiciones
+captain: Capitán
+clubStar: Estrella del club
+panelMenu: Menú
+tabStandings: Clasificación
+tabCups: Cuadros de copa
+tabRecords: Palmarés
+recordsNote: Aquí irán apareciendo los campeones y los ascensos y descensos de cada temporada. (El historial de tu club está en la pestaña Carrera)
+recordsSeason: Temporada {n}
+recordsColCompetition: Competición
+recordsColChampion: Campeón
+recordsPromoted: Ascienden
+recordsRelegated: Descienden
+recordsCupRunnerUp: subcampeón: {name}
+recordsMine: Nuestro club: {division}, {pos}.º
+recordsNone: -
+divisionPill: {division} {league}
+colPos: Pos.
+colPosHelp: Desempates: ① puntos ② diferencia de sets ③ diferencia de Pokémon en pie ④ sets ganados ⑤ enfrentamiento directo ⑥ orden de club
+colRemDiff: En pie ±
+colRemDiffHelp: Pokémon que quedan en pie al final de cada set menos los del rival, sumando todos los sets
+remDiffLine: En pie ± {n}
+tieH2h: DIR
+tieH2hHelp: Decidido por el enfrentamiento directo
+tieDeadHeat: =
+pointsDeductionMark: −{n}
+pointsDeductionHelp: Sanción económica: −{n} puntos
+tieDeadHeatHelp: Empate total: todos los criterios son iguales, así que cuenta el orden de club.
+colClub: Club
+colPlayed: PJ
+colPlayedHelp: Partidos jugados
+colPoints: Pts
+colPointsHelp: Puntos: ganar 2–0 = {w20}, ganar 2–1 = {w21}, perder 1–2 = {l12}, perder 0–2 = {l02}
+colSetsFor: SG
+colSetsForHelp: Sets ganados
+colSetsAgainst: SP
+colSetsAgainstHelp: Sets perdidos
+colSetDiff: DS
+colSetDiffHelp: Diferencia de sets
+legendPromotion: Plazas de ascenso (1.º y 2.º)
+legendRelegation: Plazas de descenso (9.º y 10.º)
+legendMasters: Plazas para la Copa Masters (del 1.º al {n}.º)
+tiebreakers: Desempates: puntos → diferencia de sets → diferencia de Pokémon en pie → más sets ganados → enfrentamiento directo
+myClubStatus: Tu club: {status}
+winnerBadge: Campeón: {name}
+bracketTitle: Cuadro de la {name}
+noDraw: Aún no se ha hecho el sorteo. Se hace al empezar cada ronda.
+typeCupTitle: {name}: el torneo de selecciones, que se juega cada {n} temporadas
+typeCupFormat: Juegan {teams} selecciones por generación (Gen. 1 Kanto … Gen. 9 Paldea), no los clubes. Cada una elige a sus {size} mejores Pokémon de cualquier club por índice de combate (base × multiplicador de INT), y pueden llamar a los nuestros. Hay {groups} grupos de {groupSize}, y cada selección juega {perTeam} partidos. A semifinales pasan los {groups} campeones de grupo y el mejor segundo. Orden en el grupo: puntos → diferencia de sets → diferencia de Pokémon en pie → índice de combate total.
+btnCallUps: Rechazar convocatorias
+typeCupUpcoming: El torneo de esta temporada empieza el {date}. Los grupos se sortean y las selecciones se convocan el primer día.
+typeCupClosed: Esta temporada no se juega. Próximo torneo: temporada {n}
+typeCupWinner: Campeón:
+typeCupRunnerUp: Subcampeón: {name}
+thTeam: Selección
+semisLine: Semifinales: {list}
+thDate: Fecha
+thStage: Fase
+thMatch: Partido
+thResult: Resultado
+pastWinners: Campeones anteriores: {list}
+scheduleSub: Liga en fin de semana, copas entre semana y filial al día siguiente de la liga
+panelCalendar: Calendario
+calPrev: ◀ 4 semanas
+calToday: Esta semana
+calNext: 4 semanas ▶
+panelFixtures: Partidos
+filterAll: Todos
+filterLeague: Liga
+filterCups: Copas
+thCompetition: Competición
+thRound: Jornada
+thOpponent: Rival
+thImportance: Importancia
+resultWin: V {score}
+resultLoss: D {score}
+btnEnterMatch: Ir al partido
+nextMatch: Próximo partido
+noFixtures: No hay partidos.
+fixtureHint: El día de partido, [Continuar] o [Ir al partido] abre la previa (confirmar la convocatoria y ver lo que se sabe del rival).
+panelCondition: Estado físico del primer equipo: jugar dos partidos en menos de 48 horas cansa más
+injury: Lesión
+hallEmpty: Todavía no hay nadie. Entran los Pokémon que se retiran con nosotros tras {seasons} temporadas y {matches} partidos con el primer equipo, o tras ganar {titles} finales.
+hofRuleTip: Entran al retirarse con nosotros tras {seasons} temporadas y {matches} partidos con el primer equipo, o tras ganar {titles} finales (título de 1.ª División, Copa Rojo, Oak o Ketchum).
+hofSeasons: {span} · {count} temporada || {span} · {count} temporadas
+hofMatches: Partidos
+hofTitles: Títulos
+hofTitlesTip: Finales ganadas en las que jugó
+hofCaptainTip: Capitán del club
+
+[lobby]
+briefingSquadHeadline: Tu club empieza con los {count} Pokémon que has elegido
+briefingSquadSub: {first} en el primer equipo · {academy} en el filial (los {dual} Pokémon con menos OVR están en los dos)
+briefingRegistrationNote: La plantilla de esta temporada ya está inscrita y puedes cambiarla mientras el mercado esté abierto. A partir de la próxima se conservan las listas anteriores: el primer día de la última semana del mercado de pretemporada llega una carta para revisarla. Cambia solo lo que quieras y pulsa [Inscribir tal cual]. Los fichajes nuevos llegan sin inscribir.
+briefingMonHelp: Haz clic para ver los detalles
+briefingWindowTitleLast: Mercado de fichajes: última semana
+briefingWindowTitle: Mercado de fichajes
+briefingWindowLast: Es la última semana del mercado de pretemporada. Se cierra después del {closes}.
+briefingWindowOpen: El mercado de pretemporada está abierto hasta el {closes}.
+briefingWindowDeals: Los acuerdos de esta semana se hacen efectivos al momento.
+briefingWindowAfter: Cuando se cierre solo podrás fichar agentes libres, hasta el mercado de mitad de temporada (semanas {start}–{end}).
+briefingWindowAfterOnly: Cuando se cierre solo podrás fichar agentes libres.
+briefingWindowCloses: Cierre del mercado
+briefingLeagueStart: Empieza la liga
+briefingDateLine: {date} · Temporada {season}, semana {week}
+briefingRivalsNote: Los derbis tienen más importancia y ganarlos sube la moral. En cada partida nueva se sortea tu rival principal.

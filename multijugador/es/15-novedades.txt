@@ -1,0 +1,82 @@
+# Pokédex, Copa de Dobles, partidos del filial y otras novedades de la 0.1.7. El mercado mundial no se usa en la liga compartida.
+[update017]
+doubleLineupHelp: Convoca a ocho. Los puestos 1 y 2 salen juntos, del 3 al 6 entran como relevos y el 7 y el 8 descansan ese set. Entre sets puedes cambiar el orden para elegir a los seis siguientes.
+doubleMoves: Movimientos para la Copa de Dobles
+doubleMovesHelp: Asigna movimientos de apoyo válidos para los partidos de la Copa de Dobles.
+doubleMovesInvalid: Este Pokémon o esta combinación de movimientos no está disponible.
+academyAutoPlay: Delegar los partidos del filial
+academyAutoHelp: Al continuar, el analista táctico elige la alineación y juega solo los partidos del filial.
+academyAutoStaff: Hace falta un analista táctico. Mientras no tengas uno, los partidos del filial se abren como siempre.
+dexGeneration: Gen. {n}
+dexProgress: Registrados: {registered|num} / {total|num}
+dexHelp: Un Pokémon se registra cuando sale al campo con un equipo que diriges, también en los partidos del filial.
+dexRegistered: Registrado · {date}
+dexUnregistered: Sin registrar
+discardEgg: Descartar huevo
+discardEggBody: ¿Descartar {name}? Libera una plaza de la plantilla al momento.
+promotionMint: Menta por el ascenso
+sellMint: Vender por {price}
+sellMintBody: ¿Vender una Menta ganada por ascender por {price}?
+mintSaleHelp: Las Mentas ganadas por ascender desde la v0.1.7 se pueden vender. Las de premios de copa y las anteriores siguen sirviendo para cambiar la naturaleza de un Pokémon.
+mintSold: Has vendido una Menta ganada por ascender por {price}.
+focus: Debilitar a un rival
+focusAuto: Que decida el analista táctico
+focusOff: Sin instrucciones
+focusHelp: Solo siguen esta orden los Pokémon con INT 3 efectiva y papel de especialista en estados. Dan prioridad a debilitar al rival elegido cuando es útil.
+focusNoRole: Hace falta un especialista en estados con INT 3 en la alineación.
+worldTitle: Mercado mundial
+worldLogin: El mercado mundial necesita una cuenta en línea y no está disponible en la liga compartida.
+
+[history]
+tabOverview: Resumen
+tabHistory: Historial
+currentClub: Ahora: {club} ({div})
+currentClubNoDiv: Ahora: {club}
+currentFree: Ahora: sin club (agente libre)
+currentLoan: {current}: cedido, con contrato en {parent}
+loanGamesSoFar: Partidos como cedido hasta ahora (los mismos que en la pestaña Club hermano): se anotan al final de la temporada
+retiredLine: Se retiró tras la temporada {season}; último club: {club}
+retiredNoClub: Se retiró tras la temporada {season}
+retiredFreeAgent: Se retiró tras la temporada {season} como agente libre (último club: {club})
+retiredFreeAgentNoClub: Se retiró tras la temporada {season} como agente libre
+retiredBadge: Retirado
+title: Trayectoria
+colSeason: Temporada
+colClub: Club
+colLeague: Liga
+colMatches: Partidos
+colWins: V
+colKos: KO
+colAcademy: Filial
+colDmg: Daño
+colDmgTip: Daño causado en partidos del primer equipo en tu club, desde la versión 0.1.3. Las temporadas anteriores y los demás clubes muestran —.
+colNotes: Notas
+seasonN: T{n}
+seasonRange: T{a}–T{b}
+legacy: Datos anteriores
+legacyTip: Suma de temporadas antiguas: de antes de que se guardaran una a una, o agrupadas porque el Pokémon se retiró hace mucho. Los partidos posteriores están en las filas de arriba.
+noClub: Sin club
+multiClub: Varios clubes
+inProgress: en curso
+total: Total
+totalTip: Partidos, victorias y KO con el primer equipo en todos los clubes, más los datos anteriores.
+empty: Aún no hay datos: se irán sumando partido a partido.
+help: Una fila por temporada y club. Los partidos, victorias y KO son los del primer equipo (liga y copas Rojo, Oak y Ketchum); los del filial van aparte. Una temporada en dos clubes ocupa dos filas.
+gone: Este Pokémon ya no está en el juego y no hay datos que mostrar.
+joinTransfer: Traspaso desde {club} ({fee})
+joinTransferFree: Traspaso desde {club}
+joinFree: Fichado como agente libre
+joinFreeFrom: Fichado como agente libre (ex-{club})
+joinAcademy: Llegó de la cantera
+joinEgg: Nació de un huevo
+joinDraft: Elegido en el draft juvenil
+joinLegend: Se unió como leyenda
+joinLoan: Cedido por {club}
+joinDebut: Debut: {agency}
+joinDebutUnknown: Debut: novato de la liga
+joinReleased: Rescindido por {club}
+joinReleasedFee: Rescindido por {club} (indemnización {fee})
+noteTitle: Ganó: {title}
+noteCaptain: Capitán
+noteHallOfFame: Salón de la Fama
+noteAwardMvp: Premio MVP

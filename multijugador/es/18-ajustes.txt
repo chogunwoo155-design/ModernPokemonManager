@@ -1,0 +1,288 @@
+# Ajustes, logros y los textos sueltos que faltaban.
+[settings]
+title: Ajustes (generales, no dependen de la partida)
+language: Idioma
+tutorials: Tutoriales
+tutorialsReset: Volver a mostrar los tutoriales
+tutorialsResetButton: Reiniciar ({count} pantalla vista) || Reiniciar ({count} pantallas vistas)
+tutorialsResetDone: Los tutoriales volverán a salir desde el principio
+prologue: Prólogo
+prologueReplay: Volver a ver el prólogo
+viewerSpeed: Velocidad inicial de los partidos
+highlightsOnly: Solo lo destacado
+highlightsOnlyHelp: Enseña solo las escenas importantes (KO, golpes críticos, evolución especial, lecturas de INT 3, desplantes…). Se mantiene entre sets y partidos, y al volver a abrir el juego
+uiStyle: Estilo de la interfaz
+uiModern: Moderno
+uiClassic: Clásico
+windowTheme: Color de las ventanas
+themeViolet: Violeta (normal)
+themeNavy: Azul marino
+themeJade: Jade
+uiScale: Tamaño del texto y la pantalla
+uiScaleHelp: Si el texto es demasiado pequeño, prueba con 125–150 %.\nTamaño del texto y las ventanas. En Automático se ajusta a la ventana (1920×1080 = 100 %, 2560×1440 ≈ 130 %, 4K = 200 %)
+uiScaleCappedPhone: En la pantalla de un móvil no puede llegar al {pct} %: se ve al {cap} %
+uiScaleCapped: Esta ventana es demasiado pequeña para el {pct} %: se ve al {cap} %. Maximízala o pulsa F11 para verla a pantalla completa
+uiScaleAuto: Automático ({pct} %)
+sceneFx: Transiciones y escenas de evolución y de huevos
+sceneFxHelp: Fundidos y persianas entre pantallas, y escenas al evolucionar o al abrirse un huevo. Si lo desactivas, se saltan
+originalAssets: Usar las imágenes y los sonidos originales
+originalAssetsHelp: Si está desactivado, se usan dibujos propios en lugar de las imágenes de Pokémon, objetos y fondos, y efectos propios en lugar de los sonidos y gritos originales (la música original también se apaga)
+sound: Sonido
+soundHelp: Si está desactivado, no suenan los efectos, los gritos ni la música
+bgm: Música
+bgmHelp: La música original del juego (portada, inicio, partidos y prólogo). Con 0 se apaga
+bgmOriginalOnly: La música solo usa las canciones originales: activa «Usar las imágenes y los sonidos originales» para oírla
+sfx: Efectos de sonido
+volumeOf: Volumen: {label}
+autoUpdate: Buscar actualizaciones automáticamente
+hwAccelOff: Desactivar la aceleración por hardware
+hwAccelOffHelp: Pruébalo si la pantalla se queda en negro o se congela. El juego dibuja un poco más despacio. Se aplica la próxima vez que abras el juego
+hwAccelRestart: (al reiniciar)
+pressByCoach: El entrenador da las ruedas de prensa
+pressByCoachTip: Si tienes entrenador en el personal, responde por ti, igual que si eligieras la mejor respuesta.
+autoUpdateHelp: Si está activado, el juego mira una vez en GitHub, al abrirse, si hay versión nueva (la versión instalada la descarga y la instala al salir; la portátil solo te avisa). No hace ninguna otra petición a internet
+[achievements]
+athleteGoals: Logros de deportista
+managerGoals: Logros de mánager
+debutName: Primer partido
+debutCond: Juega tu primer partido como deportista.
+tenKosName: Rematador
+tenKosCond: Consigue 10 KO en tu carrera de deportista.
+fiftyMatchesName: Fijo en el equipo
+fiftyMatchesCond: Juega 50 partidos en tu carrera de deportista.
+trialDebutName: Me he ganado el sitio
+trialDebutCond: Gana una prueba de selección y sal al campo en el partido prometido.
+legendName: Cazaleyendas
+legendCond: Debilita sin ayuda a un Pokémon legendario o singular que empezara con todos los PS.
+testimonialName: Mi homenaje
+testimonialCond: Juega tu propio partido de homenaje.
+difficultyTabs: Dificultad de los logros
+kindTabs: Tipo de reto
+all: Todos
+common: Comunes
+generations: Generaciones
+types: Tipos
+visibleProgress: {done}/{total} conseguidos en esta vista
+commonHint: Los logros comunes valen para todas las dificultades y guardan la primera vez que los consigues.
+noMatches: No hay logros de este tipo.
+challengeClearName: {difficulty} · {challenge} completado
+challengeClearCond: Completa el {challenge} en {difficulty}.
+tab: Logros
+progress: {done}/{total} conseguidos
+unlockedToast: Logro conseguido: {name}
+restored: Recuperado
+restoredTip: Conseguido en una partida anterior a que existieran los logros.
+hidden: ???
+hiddenTip: Se descubre al conseguirlo.
+unlockedOn: Conseguido el {date} · {difficulty} · {club}
+locked: Sin conseguir
+careerPanelTitle: Logros de esta carrera
+empty: Aún no hay logros. Empieza por tu primer ascenso.
+gimmickOnly: Solo en partidas con recursos especiales de combate
+promoFirstName: Primer ascenso
+promoFirstCond: Consigue tu primer ascenso.
+promoTopName: A la Liga Master
+promoTopCond: Empieza una temporada en la Liga Master.
+promoExpressName: Subida exprés
+promoExpressCond: Llega a la Liga Master antes de acabar la temporada {n} (cinco ascensos seguidos).
+clearAnyName: Carrera completa
+clearAnyCond: Gana todos los títulos que hacen falta para ver el final de la carrera.
+clearFastName: A toda velocidad
+clearFastCond: Completa la carrera en {n} temporadas o menos.
+cupGiantKillName: Matagigantes
+cupGiantKillCond: Gana en copa a un club dos o más divisiones por encima de la tuya.
+cupRedName: Ganadores de la Copa Rojo
+cupRedCond: Gana la Copa Rojo.
+cupOakName: Ganadores de la Copa Oak
+cupOakCond: Gana la Copa Oak.
+cupKetchumName: Ganadores de la Copa Ketchum
+cupKetchumCond: Gana la Copa Ketchum.
+cupTrebleName: El triplete
+cupTrebleCond: Gana la Liga Master, la Copa Rojo y la Copa Oak en una misma temporada.
+awardTopScorerName: Bota de Oro
+awardTopScorerCond: Uno de tus Pokémon es el que más KO hace de su liga.
+gimmickTeraName: Primera teracristalización
+gimmickTeraCond: Uno de tus Pokémon se teracristaliza en un partido oficial.
+gimmickGmaxName: ¡Gigamax!
+gimmickGmaxCond: Uno de tus Pokémon se gigamaxiza en un partido oficial.
+diffHardClearName: Difícil, superado
+diffHardClearCond: Completa la carrera en Difícil.
+diffVhClearName: Muy difícil, superado
+diffVhClearCond: Completa la carrera en Muy difícil.
+diffTurnedClearName: Juntos otra vez
+diffTurnedClearCond: En Imposible, gana el título que completa la carrera (los 5 trofeos) con todos los Pokémon renegados de esta carrera en la convocatoria de ese partido, también los recuperados.
+[capture]
+screenshotSaved: Guardada: {file}
+screenshotWebTip: En la versión web, haz la captura con el navegador o el dispositivo.
+screenshotFailed: No se ha podido guardar la captura. No se puede escribir en la carpeta Imágenes.
+transfersColDate: Fecha
+transfersColSeason: Temporada
+transfersDateSeasonOnly: Temporada {n}
+transfersDateSeasonOnlyTip: No se guardó la fecha exacta
+transfersColMon: Pokémon
+transfersColKind: Tipo
+transfersColClub: Club
+transfersColFee: Importe
+transfersKindIn: Fichado
+transfersKindOut: Traspasado
+transfersKindSold: Vendido
+transfersKindReleased: Rescindido
+transfersKindLoanIn: Llega cedido
+transfersKindLoanOut: Se va cedido
+transfersKindFreeAgent: Agente libre
+transfersSeasonHead: Temporada {season} · {n} movimiento || Temporada {season} · {n} movimientos
+[miracleTrade]
+title: Intercambio Prodigioso
+outgoing: Entregas
+candidates: Candidatos
+pickHelp: Abre una ficha para ver los detalles y elige un Pokémon. Todos los candidatos heredan el crecimiento, la experiencia y el declive del Pokémon que entregas.
+details: Ver los detalles de {name}
+select: Elegir
+selected: Elegido
+confirm: Intercambiar · {fee}
+done: {name} ha llegado a tu club por Intercambio Prodigioso.
+searching: Buscando candidatos
+searchFound: Candidatos encontrados: {found} de {count}
+searchHelp: Se buscan {count} candidatos con un valor de mercado a menos de un {pct} % del de este Pokémon. Con el mismo Pokémon salen siempre los mismos.
+tradesLeft: Intercambios que quedan en esta carrera: {left} de {max}
+value: Valor de mercado
+wage: Sueldo por temporada
+valueDifference: {percent} respecto al que entregas
+growth: Crecimiento / Exp.
+battleStat: Característica de combate
+stats: Características
+trained: Centro de entrenamiento: {history}
+trainingActive: Entrenando
+trainingNone: No ha ido
+trainingInherited: {history} (heredado del intercambio)
+goldCandyUsed: Caramelo Sabiduría Dorado usado
+goldCandyUnused: Caramelo Sabiduría Dorado sin usar
+departed: Se fue por Intercambio Prodigioso en la temporada {season}
+joined: Llegó por Intercambio Prodigioso
+[lobby]
+newerAutoSave: El guardado automático de esta carrera (temporada {season} · {date}) es más reciente: si sigues jugando desde aquí, se sustituirá por este punto.
+[challenge]
+none: Sin reto
+genName: Reto de la {gen}.ª generación
+typeName: Reto de tipo {type}
+[chat]
+setting: Chat mundial
+settingHelp: Habla con quienes estén jugando en este momento. Si está desactivado, el juego no se conecta al servidor del chat y esconde el botón Chat.
+[editor]
+copy: Crear copia para el editor
+copyHelp: Guarda una copia aparte de esta carrera y cambia a ella. La original sigue pudiendo entrar en las clasificaciones.
+[account]
+settingLabel: Cuenta de Google
+settingHelp: Desactivada de serie. Si la activas e inicias sesión con Google, tus partidas, mejores tiempos, logros y ajustes se comparten entre tus dispositivos (web o escritorio). Mientras está desactivada, el juego no hace ninguna petición de cuenta.
+signIn: Iniciar sesión con Google
+signingIn: Termina de iniciar sesión en el navegador…
+cancelSignIn: Cancelar
+loadingButton: Cargando el botón de Google…
+checking: Comprobando la cuenta…
+signedInAs: Sesión iniciada: {email}
+signOut: Cerrar sesión
+privacy: Política de privacidad
+hostUnavailable: Desde esta dirección no se puede iniciar sesión. Para usar una cuenta de Google, juega en modern-pokemon-manager.pages.dev o en la versión de escritorio.
+desktopUnavailable: Esta copia del juego no permite iniciar sesión. Actualízalo.
+cloudTitle: Partidas en la nube
+cloudOff: Activa «Cuenta de Google» en los ajustes e inicia sesión para guardar copias de tus partidas en internet.
+cloudSignIn: Inicia sesión con Google en los ajustes para guardar copias de tus partidas en internet.
+cloudEmpty: Aún no hay partidas en la nube.
+[update]
+downloaded: Se ha descargado la versión {version}: se instalará al salir del juego
+installNow: Reiniciar e instalar ahora
+later: Más tarde
+available: Ha salido la versión {version}
+openPage: Abrir la página de descarga
+close: Cerrar
+saving: Guardando antes de actualizar…
+saveFailed: No se ha podido guardar, así que no se ha instalado la actualización. Guarda la partida y vuelve a intentarlo
+noticeLabel: Actualización del juego
+[ranking]
+recordsMenu: Récords
+rankingTitle: Los más rápidos
+rankingDesc: Carreras completadas en este dispositivo, de más rápida a más lenta y por dificultad. Para completar la carrera, gana todas las competiciones de la lista de Carrera.
+rankingDescOnline: La clasificación en línea muestra la primera vez que se completa cada carrera válida, de más rápida a más lenta y por dificultad. Para completar la carrera, gana todas las competiciones de la lista de Carrera.
+colRank: N.º
+colManager: Mánager
+colClub: Club
+colSeasons: Temporadas
+colDays: Días
+colDate: Fecha
+colTitles: Títulos
+titleCount: {n} títulos
+rankingEmpty: Aún no hay récords. Aquí saldrá tu primera carrera completada.
+rankingEmptyVeryHard: Nadie ha completado Muy difícil todavía.
+rankingYou: Esta carrera
+rankingProgress: Temporada {season} · falta {n} título || Temporada {season} · faltan {n} títulos
+rankingDaysFmt: {days} días
+rankingVersion: v{version}
+startedVersionTip: Empezada en {start} · completada en {clear}
+rankingTabNormal: Normal
+rankingTabHard: Difícil
+rankingTabVeryHard: Muy difícil
+rankingTabOnline: En línea
+rankingTabLocal: Este dispositivo
+rankingOffline: La clasificación en línea se actualiza cuando hay conexión.
+rankingOnlineEmpty: Nadie ha completado esta dificultad todavía. Puedes ser quien lo haga primero.
+rankingOnlineOff: La clasificación en línea está desactivada. Actívala en los ajustes.
+rankingRestored: Recuperado
+rankingRestoredTip: Completada antes de que existiera esta función. La fecha es la del último partido por un título.
+rankingExport: Exportar récords
+rankingImport: Importar récords
+rankingExported: Archivo de récords guardado.
+rankingImported: Récords importados: {n} ({dup} repetidos no se han añadido).
+rankingImportBad: No es un archivo de récords.
+onlineNewGameOnly: En la clasificación en línea solo salen las carreras empezadas desde cero en la versión 0.1.4 o posterior.
+notEligibleBadge: No entra en la clasificación en línea
+consentTitle: ¿Publicar en la clasificación en línea?
+consentBody: Tu carrera completada saldrá en la clasificación en línea. Los demás jugadores verán tu nombre de mánager y el de tu club. Puedes cambiarlo cuando quieras en los ajustes.
+consentYes: Publicar
+consentNo: No publicar
+settingOnlineRanking: Clasificación en línea
+settingOnlineRankingAsk: Preguntar la primera vez
+settingOnlineRankingAskHelp: Sin decidir: no se envía nada hasta que completes la carrera por primera vez y respondas a la pregunta. Márcalo para enviar sin preguntar; desmárcalo para no enviar nunca.
+settingOnlineRankingHelp: Se envía: dificultad, modo de juego, temporada, días y fecha del juego al completarla, nombre del mánager, nombre del club, número de títulos, versión del juego, un identificador de la carrera (para evitar repetidos) y los 6 Pokémon más usados esa temporada (especie, mote, características, crecimiento, naturaleza, habilidad, tipo, movimientos y objeto). Nada más.
+storageUnavailable: El navegador no deja guardar datos, así que no se pueden guardar los récords. Puede que estés en modo privado o que los datos de la página estén bloqueados.
+rankingTabWeekly: Semana
+rankingTabMonthly: Mes
+rankingTabAll: Siempre
+rankingPeriodTip: Hora de Corea. La semana empieza el lunes a las 00:00 y el mes, el día 1.
+rankingVersionAll: Todas las versiones
+rankingVersionLabel: Versión
+rankingVersionTip: La versión con la que empezó la carrera. 0.1.5 incluye 0.1.5a y 0.1.5b.
+rankingEmptyWeek: Esta semana aún no hay ninguna.
+rankingEmptyMonth: Este mes aún no hay ninguna.
+rankingTabImpossible: Imposible
+rankingEmptyImpossible: Nadie ha completado Imposible todavía.
+rankingModeLabel: Modo de juego
+pagerLabel: Páginas de la clasificación
+pagePrev: Anterior
+pageNext: Siguiente
+pageN: Página {n}
+pageRange: {from}–{to} de {total}
+pageMine: Mi puesto
+teamOpenTip: Pulsa un récord para ver los Pokémon que se usaron.
+teamTitleOther: Récords de otros jugadores
+teamTitleMine: Récord
+teamHeading: Los 6 que más jugaron en la temporada en que se completó
+teamNone: Sin datos. Esta carrera se guardó antes de la versión 0.1.5.
+teamLoadFailed: No se ha podido cargar este récord. Vuelve a intentarlo cuando haya conexión.
+teamApps: {n} partido || {n} partidos
+teamKos: {n} KO || {n} KO
+teamMonTip: Valores al completar la carrera
+teamBack: Volver
+teamColStat: Característica
+teamColBase: B′
+teamColGrade: Crecimiento
+teamColEff: Efectiva
+teamColBattle: Nv. {level}
+teamNature: Naturaleza
+teamAbility: Habilidad
+teamTypes: Tipos
+teamTera: Teratipo
+teamGmax: Factor Gigamax
+teamItem: Objeto
+teamMoves: Movimientos
+teamTwilight: Declive
+teamNoItem: Ninguno

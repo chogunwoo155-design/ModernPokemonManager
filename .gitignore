@@ -1,0 +1,12 @@
+# El juego original y lo que se genera a partir de él no se publican: los crea instalar.mjs en cada equipo.
+node_modules/
+resources/
+codigo-legible/
+codigo-extraido/
+multijugador/cliente/
+multijugador/cliente-solo/
+multijugador/sim.multi.mjs
+# Partidas y claves de los mánagers
+multijugador/partidas/
+*.mpmsave
+*.exe

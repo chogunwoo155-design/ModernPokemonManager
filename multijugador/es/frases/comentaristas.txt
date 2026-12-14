@@ -1,0 +1,2002 @@
+# Lo que dicen los comentaristas durante el partido.
+# Formato: frase inglesa del juego => frase española. Lo que va entre llaves se rellena solo: hay que dejarlo igual.
+
+# Nombres
+Blue => Azul
+Leaf => Hoja
+Cilan => Millo
+Clemont => Lem
+Bonnie => Clem
+Roy => Rod
+Tate => Vito
+Liza => Leti
+Dawn => Maya
+May => Aura
+Paul => Polo
+
+# jessie · matchStart
+{home} versus {away}! The stage is mine, and the show starts now! => ¡{home} contra {away}! ¡El escenario es mío y el espectáculo empieza ya!
+Prepare for trouble! {home} and {away}, let's get this started! => ¡Preparaos para los problemas! ¡{home} y {away}, que empiece la función!
+Packed house! Obviously they came for me. {home} versus {away}! => ¡Lleno total! Está claro que han venido a verme a mí. ¡{home} contra {away}!
+
+# jessie · derbyStart
+The {derby}! Tonight my stage comes with pride on the line! => ¡El {derby}! ¡Esta noche en mi escenario está en juego el orgullo!
+{home} versus {away} in the {derby}! Listen to that crowd roar! => ¡{home} contra {away} en el {derby}! ¡Oíd cómo ruge el público!
+Even I feel the nerves in the {derby}. Neither side can afford to lose! => Hasta yo tengo nervios en el {derby}. ¡Nadie puede permitirse perder!
+Old enemies {home} and {away}! The {derby} starts now! => ¡{home} y {away}, enemigos de siempre! ¡Arranca el {derby}!
+
+# jessie · leadIn
+{club} leads with {mon}! An entrance should dazzle — like mine! => ¡{club} empieza con {mon}! Una entrada tiene que deslumbrar, ¡como las mías!
+Spotlight on! {mon} steps out first for {club}! => ¡Focos! ¡{mon} sale primero con {club}!
+{mon} opens for {club}! Don't you dare flop on my stage! => ¡{mon} abre la función de {club}! ¡Ni se te ocurra fallar en mi escenario!
+
+# jessie · crit
+A critical hit! {move} — now that's a performance worthy of me! => ¡Golpe crítico! {move}: ¡eso sí que es una actuación digna de mí!
+{target} took it right in the weak spot! Total stage disaster! => ¡A {target} le han dado justo en el punto débil! ¡Qué desastre de función!
+{mon}, that crit! Almost as dazzling as my face! => ¡{mon}, menudo crítico! ¡Casi deslumbra tanto como mi cara!
+{target} took a crit! It's about to collapse center stage! => ¡{target} se lleva un crítico! ¡Se va a caer en pleno escenario!
+Critical! One {move} and the whole house is on its feet! => ¡Crítico! ¡Un {move} y toda la sala en pie!
+
+# jessie · superEffective
+{mon|poss} {move} is super effective! Hear that crowd? => ¡{move} de {mon} es muy eficaz! ¿Oís al público?
+{move} on {target}? Brutal! Didn't anyone check the matchups? => ¿{move} contra {target}? ¡Qué crueldad! ¿Es que nadie miró los tipos?
+Super effective! {target}, did you skip the type chart before the show? => ¡Muy eficaz! {target}, ¿no repasaste la tabla de tipos antes de salir?
+{move} landed big! Good enough to open for me! => ¡{move} da de lleno! ¡Podría ser mi telonero!
+{mon} is pummeling {target}! Even the weak-spot assault has style! => ¡{mon} machaca a {target}! ¡Hasta pegando donde duele tiene estilo!
+
+# jessie · faint
+{target} is down! Save the applause for me, thank you! => ¡Cae {target}! ¡Guardad los aplausos para mí, gracias!
+{target} is out! Even the exit looks sad. => ¡{target} está fuera de combate! Hasta la salida da pena.
+{target} exits the stage! Next actor, hurry up! => ¡{target} deja el escenario! ¡Siguiente actor, deprisa!
+{club} just lost {target}! No lead, no show! => ¡{club} pierde a {target}! ¡Sin protagonista no hay función!
+{target} hits the floor! The final pose was… passable. => ¡{target} besa la lona! La pose final ha sido... pasable.
+
+# jessie · miss
+{move} missed?! Is that what I bought a ticket for?! => ¡¿{move} ha fallado?! ¡¿Para esto he pagado la entrada?!
+{mon}, where are you aiming?! Not at the audience! => ¡¿{mon}, adónde apuntas?! ¡Al público no!
+{move} hit nothing but air! I never flub like that, not even in rehearsal! => ¡{move} solo le ha dado al aire! ¡Yo no fallo así ni en los ensayos!
+{mon}, all that spotlight and you whiff?! => ¡¿{mon}, con todos los focos encima y fallas?!
+A miss! {target} should thank its lucky stars! => ¡Falla! ¡{target} puede dar gracias a su buena estrella!
+
+# jessie · immune
+{target} didn't even flinch! {move} was a total waste! => ¡{target} ni se inmuta! ¡{move} no ha servido de nada!
+{mon}, that doesn't work! Go read the script! => ¡{mon}, eso no funciona! ¡Ve a leerte el guion!
+
+# jessie · fail
+{move} failed? Did you skip rehearsal or what?! => ¡¿{move} ha fallado?! ¿Te saltaste el ensayo o qué?
+But it failed... {mon}, how dare you do that on MY stage! => Pero ha fallado... {mon}, ¡¿cómo te atreves a hacer eso en MI escenario?!
+
+# jessie · troll
+{mon} is freelancing again! I'm the only diva allowed here! => ¡{mon} vuelve a ir por libre! ¡Aquí la única diva soy yo!
+What kind of routine is that?! {mon}, listen to your manager! => ¡¿Qué número es ese?! ¡{mon}, haz caso a tu mánager!
+
+# jessie · switch
+Cast change for {club}! {mon} takes the stage! => ¡Cambio de reparto en {club}! ¡{mon} sale a escena!
+In comes {mon}! Quick change — I approve! => ¡Entra {mon}! Cambio rápido: ¡aprobado!
+Next up, {mon}! {club}, this one better be able to act! => ¡Le toca a {mon}! {club}, ¡más vale que este sepa actuar!
+{club} changes the cast! {mon}, you learned your lines, right? => ¡{club} cambia el reparto! {mon}, te sabrás el papel, ¿no?
+Enter {mon}! Keep the applause modest — I'm the real star! => ¡Aparece {mon}! Aplaudid lo justo, ¡que la estrella soy yo!
+
+# jessie · intRead
+{mon} picks {move}. {reason}? Meowth, explain — quickly! => {mon} elige {move}. ¿{reason}? Meowth, ¡explícamelo, rápido!
+{move}, because of {reason}. Brains are fine, but where's the flair? => {move}. Motivo: {reason}. Está bien pensar, pero ¿y el arte?
+{reason}? Hmph, so {mon} goes with {move}. Somebody did the math! => ¿{reason}? Bah, así que {mon} va con {move}. ¡Alguien ha hecho cuentas!
+{move}! The reason? {reason}. Me, I just like it flashy! => ¡{move}! ¿El motivo? {reason}. ¡A mí me vale con que sea vistoso!
+{club|poss} {mon} picks {move}! {reason}… but leave the staging to me! => ¡{mon}, de {club}, elige {move}! {reason}... ¡pero la puesta en escena es cosa mía!
+
+# jessie · matchEnd
+It's over! {winner} wins! Though tonight's real star is obviously me! => ¡Se acabó! ¡Gana {winner}! Aunque la estrella de la noche he sido yo, claro.
+And if you're asking who won — it's {winner}! Prepare for the trophy! => Y si preguntáis quién ha ganado: ¡{winner}! ¡Preparad el trofeo!
+{winner} wins! Is the other side blasting off again? => ¡Gana {winner}! ¿Y los otros han vuelto a despegar?
+
+# jessie · blocked
+{mon|poss} {move}, walled off by {target}! Who builds walls on my stage?! => ¡{target} para en seco {move} de {mon}! ¡¿Quién levanta muros en mi escenario?!
+{target} is hiding behind a shield! {move}, wasted in front of my audience! => ¡{target} se esconde tras un escudo! ¡{move}, desperdiciado delante de mi público!
+
+# jessie · setEnd
+This set goes to {winner}! But the curtain's not down yet! => ¡El set es para {winner}! ¡Pero el telón aún no ha bajado!
+{home} versus {away}, one set down! Admire me during the break! => ¡{home} contra {away}, un set menos! ¡Admiradme durante el descanso!
+{winner} grabs the set! You losers, fix your makeup and get back out here! => ¡{winner} se queda el set! ¡Los demás, retocaos el maquillaje y volved a salir!
+
+# jessie · intSwitch
+{mon} exits, {next} enters! {reason}? Someone's got stage sense! => ¡Sale {mon} y entra {next}! ¿{reason}? ¡Alguien sabe de escena!
+Pulling {mon} for {reason}? {next}, don't you dare disappoint on my stage! => ¿Retiran a {mon}? ¿{reason}? ¡{next}, no me decepciones en mi escenario!
+
+# jessie · tera
+{mon} Terastallizes — the {type}-type light bursts out! => {mon} se teracristaliza: ¡estalla la luz de tipo {type}!
+Terastal here! {club} go all in. => ¡Teracristalización! ¡{club} va a por todas!
+A {type} Terastal — the whole matchup just flipped. => Teratipo {type}: el duelo acaba de dar la vuelta.
+
+# jessie · zmove
+Z-Move! {mon}'s {move} shakes the stadium! => ¡Movimiento Z! ¡{move} de {mon} hace temblar el estadio!
+{club} spend their one Z-Move right now! => ¡{club} gasta ahora mismo su único movimiento Z!
+That power — the Z-Crystal just lit up. => Qué poder... El cristal Z se ha encendido.
+
+# jessie · gmax
+{mon} Gigantamaxes and towers over the pitch! => ¡{mon} se gigamaxiza y se alza sobre el campo!
+{turns} turns, {club}. Finish it inside them. => {turns} turnos, {club}. Hay que acabar dentro de ese plazo.
+
+# jessie · gmaxEnd
+The Gigantamax wears off. From here it's a straight fight. => Se pasa el Gigamax. Desde ahora, pelea limpia.
+
+# james · matchStart
+{home} versus {away}! My heart's racing — good luck to both! => ¡{home} contra {away}! El corazón me va a cien, ¡suerte a los dos!
+{home} and {away}? Make it double! => ¿{home} y {away}? ¡Y más vale que temáis!
+
+# james · derbyStart
+Wow, the {derby}… the crowd feels completely different tonight! => Vaya, el {derby}... ¡Hoy el público está muy distinto!
+Both {home} and {away} must be shaking before the {derby}. I know that feeling. => {home} y {away} deben de estar temblando antes del {derby}. Sé lo que es.
+Another page in the {derby|poss} history gets written today. Let's treasure it! => Hoy se escribe otra página en la historia del {derby}. ¡A disfrutarla!
+Rarer than a mint bottle cap — it's the {derby}! Good luck to both! => Más raro que una chapa de coleccionista: ¡es el {derby}! ¡Suerte a los dos!
+
+# james · leadIn
+Hi there, {mon}! Opening for {club} — make it count! => ¡Hola, {mon}! Abres para {club}, ¡que se note!
+{mon} comes out for {club}! Look at that shine, lovely! => ¡{mon} sale con {club}! Mirad cómo brilla, ¡qué maravilla!
+
+# james · crit
+Critical hit! That's rarer than a mint-condition bottle cap! => ¡Golpe crítico! ¡Más raro que una chapa sin estrenar!
+Ouch, poor {target}… {move} hit right where it hurts. => Ay, pobre {target}... {move} le ha dado donde más duele.
+{mon}, that was gorgeous! I want that hit in my collection! => ¡{mon}, qué preciosidad! ¡Quiero ese golpe en mi colección!
+A crit! {target}, does it hurt? I flinched just watching… => ¡Crítico! {target}, ¿te duele? A mí me ha dolido solo de verlo...
+{move} crits! It's shining like a brand-new bottle cap! => ¡Crítico con {move}! ¡Brilla como una chapa nueva!
+
+# james · superEffective
+Super effective! {target}, are you okay? I'm worried… => ¡Muy eficaz! {target}, ¿estás bien? Qué preocupación...
+{mon|poss} {move} is sparkling! Like a gold-rimmed bottle cap! => ¡{move} de {mon} reluce como una chapa con borde de oro!
+Super effective! Applause? Make it double! => ¡Muy eficaz! ¿Aplausos? ¡Y más vale que sean el doble!
+{target} got hit right on its weakness… I know that pain. => A {target} le han dado justo en su debilidad... Conozco ese dolor.
+Super effective! {mon}, you did that fair and square! => ¡Muy eficaz! ¡{mon}, te lo has ganado a pulso!
+{mon|poss} {move} is art! I want it in my bottle cap display case! => ¡{move} de {mon} es puro arte! ¡Lo quiero en mi vitrina de chapas!
+
+# james · faint
+{target} is down… you fought so well, really! => Cae {target}... ¡Qué bien has peleado, de verdad!
+Oh, {target}… I'd offer it my best bottle cap if I could. => Ay, {target}... Si pudiera, te daría mi mejor chapa.
+{target} is out! That's us after every single plan… => ¡{target} está fuera! Así acabamos nosotros después de cada plan...
+{target}, thank you… sleep well tonight. => {target}, gracias... Que descanses.
+{club} lost {target}… my heart aches. => {club} pierde a {target}... Se me parte el alma.
+
+# james · miss
+Oh, it missed… I know that feeling all too well. => Ay, ha fallado... Conozco demasiado bien esa sensación.
+Chin up, {mon}! Even a dented bottle cap has its day! => ¡Arriba ese ánimo, {mon}! ¡Hasta una chapa abollada tiene su día!
+{move} missed… it's okay, everyone makes mistakes! => {move} ha fallado... No pasa nada, ¡todos nos equivocamos!
+{target} dodged it, phew… wait, whose side am I on? => {target} lo ha esquivado, uf... Un momento, ¿yo con quién iba?
+{mon} whiffed… that's how all our plans end, too. => {mon} ha fallado... Así acaban también todos nuestros planes.
+
+# james · immune
+Nothing at all on {target}! How strange… => ¡A {target} no le ha hecho nada! Qué raro...
+Hang in there, {mon}… I know you tried with {move}. => Ánimo, {mon}... Sé que lo has intentado con {move}.
+
+# james · fail
+{move} failed… plans going wrong? That's our specialty. => {move} ha fallado... ¿Planes que salen mal? Es nuestra especialidad.
+Don't beat yourself up, {mon}! Next time for sure. => ¡No te castigues, {mon}! La próxima, seguro.
+
+# james · troll
+Huh, what's {mon} doing? Someone's in a bad mood… => Eh, ¿qué hace {mon}? Alguien está de mal humor...
+{mon}, I get it. I ran away from home once too… => {mon}, te entiendo. Yo también me fui de casa una vez...
+Play fair, {mon}! Your manager is watching! => ¡Pórtate bien, {mon}! ¡Tu mánager te está mirando!
+
+# james · switch
+{mon} is in! Nice choice, {club}! => ¡Entra {mon}! ¡Buena elección, {club}!
+Switch! {mon}, warmed up? Don't push too hard! => ¡Cambio! {mon}, ¿has calentado? ¡No te fuerces!
+Go, {mon}! I'm cheering from the stands! => ¡Vamos, {mon}! ¡Yo animo desde la grada!
+{club} plays a switch! Don't be nervous, {mon}, you've got this! => ¡{club} hace un cambio! Tranquilidad, {mon}, ¡tú puedes!
+Out comes {mon}! Those eyes gleam like a rare bottle cap! => ¡Sale {mon}! ¡Le brillan los ojos como una chapa de las raras!
+
+# james · intRead
+{reason}? Meowth, is that why {mon} went with {move}? => ¿{reason}? Meowth, ¿por eso ha ido {mon} con {move}?
+{mon} goes for {move}! It even factored in {reason}. => ¡{mon} va con {move}! Hasta ha tenido en cuenta esto: {reason}.
+{mon} chose {move}, how careful! {reason} — I should learn that. => {mon} ha elegido {move}, ¡qué prudencia! {reason}: debería aprender.
+{reason}? Wow, {mon} plans way better than we ever do… => ¿{reason}? Vaya, {mon} planea mucho mejor que nosotros...
+{move}! Meowth, that's {reason} too, right? => ¡{move}! Meowth, eso también es por lo mismo, ¿no? {reason}.
+
+# james · matchEnd
+Congrats, {winner}! The other side was great too! => ¡Enhorabuena, {winner}! ¡Los otros también lo han hecho genial!
+{winner} wins! I wish I could keep this match as a bottle cap! => ¡Gana {winner}! ¡Ojalá pudiera guardar este partido como una chapa!
+
+# james · blocked
+{target} blocked it cold! {mon}, I know that empty feeling… => ¡{target} lo ha bloqueado! {mon}, conozco esa sensación de vacío...
+{move} got blocked… that's how all our schemes end up. => Han bloqueado {move}... Así acaban todos nuestros planes.
+Wow, {target|poss} guard is gleaming! Tough as a bottle cap! => ¡Vaya, la defensa de {target} reluce! ¡Dura como una chapa!
+
+# james · setEnd
+Congrats on the set, {winner}! I'm already nervous for the next one! => ¡Enhorabuena por el set, {winner}! ¡Ya tengo nervios por el siguiente!
+{home} and {away}, great work, both of you! It's not over yet! => {home} y {away}, ¡buen trabajo los dos! ¡Esto no ha acabado!
+
+# james · intSwitch
+Go rest, {mon}! {next}, you're up. It's {reason}, apparently! => ¡A descansar, {mon}! {next}, te toca. Por lo visto, el motivo es: {reason}.
+{next} is in! {mon}, disappointed? We get benched all the time too… => ¡Entra {next}! {mon}, ¿qué decepción, no? A nosotros también nos sientan siempre...
+
+# meowth · matchStart
+{home} versus {away}! Meowth's got it all figured. Ya better be ready! => ¡{home} contra {away}! Meowth lo tiene todo calculado, miau. ¡Más os vale estar listos!
+{home} and {away}? By Meowth's math, it's a coin flip. => ¿{home} y {away}? Según las cuentas de Meowth, cara o cruz, miau.
+
+# meowth · derbyStart
+It's the {derby}! Tonight pride beats the numbers, Meowth's tellin' ya. => ¡Es el {derby}! Esta noche el orgullo manda más que los números, te lo dice Meowth.
+{home} and {away} in the {derby}? Meowth's math can't split 'em. => ¿{home} y {away} en el {derby}? Ni las cuentas de Meowth los separan.
+Meowth memorized the whole {derby} record. Another chapter today! => Meowth se sabe de memoria todos los resultados del {derby}. ¡Hoy, otro capítulo!
+Da numbers always go sideways in the {derby}. Blame dat crowd noise! => En el {derby} los números siempre se tuercen. ¡La culpa es del griterío, miau!
+
+# meowth · leadIn
+{club} leads with {mon}. Safe opener. => {club} empieza con {mon}. Apertura segura, miau.
+Here's {mon}! Let's run da matchup numbers. => ¡Aquí está {mon}! A echar cuentas del duelo.
+
+# meowth · crit
+Critical hit! Meowth saw dat one comin'! => ¡Golpe crítico! ¡Meowth lo veía venir!
+{move} hit da sweet spot! Dat's a bonus, not in da math. => ¡{move} ha dado donde debía! Es un extra, no estaba en las cuentas.
+Crit! {target} just got billed double! => ¡Crítico! ¡A {target} le acaban de cobrar el doble!
+{mon} hit da jackpot! Dat crit doubled da stakes! => ¡{mon} ha dado con el premio gordo! ¡Ese crítico dobla la apuesta!
+{move} hit da weak spot! Way more damage than Meowth figured. => ¡{move} da en el punto débil! Mucho más daño del que calculaba Meowth.
+
+# meowth · superEffective
+{move} on {target}, super effective! Dat's pure profit! => ¡{move} contra {target}, muy eficaz! ¡Beneficio puro, miau!
+Type math checks out! {mon} did its homework. => ¡Las cuentas de tipos salen! {mon} ha hecho los deberes.
+Super effective! {target|poss} type ledger is deep in da red. => ¡Muy eficaz! Las cuentas de {target} están en números rojos.
+{mon} poked da weak spot with {move}. Dat's what ya call strategy! => {mon} ha metido el dedo en la llaga con {move}. ¡A eso se le llama estrategia!
+{move}, double-multiplier business! Dat's how Meowth plans it too. => ¡{move}, negocio con el doble de ganancia! Así lo planea también Meowth.
+
+# meowth · faint
+{target} is outta da fight. Let's recount what's left. => {target} está fuera de combate. A recontar lo que queda.
+{target} is down! Da scales just tipped big. => ¡Cae {target}! La balanza se acaba de inclinar, miau.
+{target} is out. {club} better recount what's left, quick. => {target} está fuera. {club}, a recontar lo que queda, y deprisa.
+{target} is flat on its back! Meowth's crossin' it off da list. => ¡{target} está por los suelos! Meowth lo tacha de la lista.
+{club} lost {target}. Dat's a big hit to da wallet. => {club} pierde a {target}. Menudo golpe para el bolsillo, miau.
+
+# meowth · miss
+{move}? Bad odds, bad call. => ¿{move}? Mala probabilidad, mala idea.
+Missed! Da odds don't lie, but {mon} sure got unlucky. => ¡Falla! Los números no mienten, pero qué mala suerte, {mon}.
+Close, {mon}… Meowth woulda picked somethin' safer. => Casi, {mon}... Meowth habría elegido algo más seguro.
+{target} dodged! Shoulda factored in evasion, too. => ¡{target} lo ha esquivado! También había que contar con la Evasión.
+Whiffed! {mon}, dat move's a loss in Meowth's books. => ¡Al aire! {mon}, en los libros de Meowth ese movimiento son pérdidas.
+
+# meowth · immune
+{move} does nothin' to {target}. Bad math! => {move} no le hace nada a {target}. ¡Mal echadas las cuentas!
+Zero damage! {mon}, go study yer type chart! => ¡Cero de daño! {mon}, ¡a estudiar la tabla de tipos!
+Blocked! {target} saw dat comin' a mile away. => ¡Nada! {target} lo veía venir de lejos.
+
+# meowth · fail
+But it failed! Gotta check da conditions for {move} first. => ¡Pero ha fallado! Primero hay que mirar las condiciones de {move}.
+{mon}, dat plan was doomed from da start. => {mon}, ese plan estaba condenado desde el principio.
+{move} flopped… guess Meowth dozed off in da strategy meetin'. => {move} ha sido un fiasco... Será que Meowth se durmió en la reunión.
+
+# meowth · troll
+{mon} is goofin' off! Dat's what happens when ya don't treat 'em right. => ¡{mon} está haciendo el vago! Eso pasa por no tratarlos bien, miau.
+Dat ain't in da plan! {mon}, quit wreckin' Meowth's math! => ¡Eso no estaba en el plan! {mon}, ¡deja de estropear las cuentas de Meowth!
+
+# meowth · switch
+{club} brings in {mon}. Looks like a matchup switch. => {club} saca a {mon}. Parece un cambio por los tipos.
+In comes {mon}… wait, dat math don't add up? => Entra {mon}... Un momento, ¿esa cuenta no sale?
+{mon} steps in. Da plan is to soak up da next hit. => {mon} sale al campo. El plan es aguantar el próximo golpe.
+{club} makes a switch! In Meowth's math, not a bad play. => ¡{club} hace un cambio! Según las cuentas de Meowth, no está mal.
+{mon} comes in. Ya save da pricey players for later. => Entra {mon}. Los caros se guardan para luego, miau.
+
+# meowth · intRead
+{mon} picks {move}. {reason} — same math Meowth did! => {mon} elige {move}. {reason}: ¡las mismas cuentas que Meowth!
+Dat's {reason}. {move} is da best deal on da table right now. => Está claro: {reason}. {move} es ahora mismo el mejor trato.
+{reason}, all crunched. {mon|poss} {move} gets da Meowth seal of approval. => {reason}, todo calculado. {move} de {mon} lleva el sello de Meowth.
+{reason}… Meowth ran da numbers, and {move} is da answer. => {reason}... Meowth ha echado cuentas y la respuesta es {move}.
+{club|poss} {mon} went {move} 'cause of {reason}. Smart cookie! => {mon}, de {club}, ha ido con {move}. Motivo: {reason}. ¡Qué listo, miau!
+
+# meowth · matchEnd
+{winner} wins! Just like Meowth predicted… more or less. => ¡Gana {winner}! Justo como dijo Meowth... más o menos.
+{winner} takes it! Who called it? Meowth, that's right! => ¡Victoria para {winner}! ¿Quién lo dijo? ¡Meowth, sí, señor!
+
+# meowth · blocked
+Blocked! {mon} didn't do da math on dat one. => ¡Bloqueado! Esa cuenta {mon} no la había hecho.
+Meowth knew {target} was gonna guard dis turn! => ¡Meowth sabía que {target} se iba a proteger este turno!
+{move} is a dud. On a guard turn, ya set up instead — dat's da smart deal. => {move} no sirve. Si el otro se protege, tú te preparas: eso es hacer negocio.
+
+# meowth · setEnd
+Dis set goes to {winner}. Time for Meowth to redo da math. => El set es para {winner}. A Meowth le toca rehacer las cuentas.
+{home} versus {away}, one set done. Da game's still wide open! => {home} contra {away}, un set menos. ¡El partido sigue abierto, miau!
+
+# meowth · intSwitch
+Dat's {reason}! Pull {mon}, send {next} — correct answer. => ¡{reason}! Fuera {mon}, dentro {next}: respuesta correcta.
+Here comes {next}. By Meowth's math, it beats keepin' {mon} in. => Aquí viene {next}. Según las cuentas de Meowth, mejor que dejar a {mon}.
+{mon} backs off. {reason} — straight outta Meowth's playbook. => {mon} se retira. {reason}: sacado del manual de Meowth.
+
+# may · matchStart
+{home} versus {away}! Curtain's going up! => ¡{home} contra {away}! ¡Se levanta el telón!
+Here we go! {home} and {away} are both looking sharp! => ¡Allá vamos! ¡{home} y {away} están en plena forma!
+{home} versus {away}! …And what's on the menu at the after-party? => ¡{home} contra {away}! ...¿Y qué hay de comer en la fiesta de después?
+
+# may · derbyStart
+The {derby}! This stage is ten times hotter than usual! => ¡El {derby}! ¡El escenario arde diez veces más que de costumbre!
+{home} versus {away} in the {derby}! Look, the whole crowd's on its feet! => ¡{home} contra {away} en el {derby}! ¡Mirad, todo el público en pie!
+The tension of the {derby}… I even forgot I was hungry! => La tensión del {derby}... ¡Hasta se me ha olvidado que tenía hambre!
+The historic {derby} — curtain up! Give us a great show, both of you! => El histórico {derby}: ¡arriba el telón! ¡Dadnos un gran espectáculo!
+
+# may · leadIn
+Now on stage: {mon}! First performer for {club}! => ¡En escena, {mon}! ¡La primera actuación de {club}!
+{mon} comes out for {club}! First impressions matter! => ¡{mon} sale con {club}! ¡La primera impresión cuenta!
+{mon} opens for {club}! I can't wait to see this routine! => ¡{mon} abre para {club}! ¡Qué ganas de ver su número!
+
+# may · crit
+Critical hit! That's a show-stopping finale! => ¡Golpe crítico! ¡Un final apoteósico!
+{move} lands a critical! Perfect tens from the judges! => ¡{move} da un crítico! ¡Los jueces le ponen un diez!
+Ouch, {target}! That's going in the highlight reel! => ¡Ay, {target}! ¡Eso va directo al resumen!
+A crit! {target} basically tripped on stage! => ¡Crítico! ¡{target} casi tropieza en el escenario!
+{mon}, perfect strike! Encore, encore! => ¡{mon}, golpe perfecto! ¡Otra, otra!
+
+# may · superEffective
+Super effective! {mon|poss} {move} has real punch! => ¡Muy eficaz! ¡{move} de {mon} pega de verdad!
+{move} is devastating against {target}! The crowd's on its feet! => ¡{move} es demoledor contra {target}! ¡El público se levanta!
+What a matchup! {mon}, that combination was the best! => ¡Qué duelo! ¡{mon}, esa combinación ha sido la mejor!
+{move}, super effective! That's gotta taste extra spicy, {target}! => ¡{move}, muy eficaz! ¡Eso tiene que picar muchísimo, {target}!
+Super effective! {mon}, that routine deserves a ribbon! => ¡Muy eficaz! ¡{mon}, ese número merece una cinta!
+
+# may · faint
+{target} is down! Great performance, though! => ¡Cae {target}! ¡Pero menuda actuación!
+Oh no, {target} is out! Let's give it a big hand! => ¡Oh, no, {target} está fuera! ¡Un fuerte aplauso!
+{target} can't battle! Go rest and grab a snack! => ¡{target} no puede seguir! ¡A descansar y a picar algo!
+{club} loses {target}! But the show must go on! => ¡{club} pierde a {target}! ¡Pero la función debe continuar!
+{target} is down… Max, I think I'm gonna cry. => Cae {target}... Max, creo que voy a llorar.
+
+# may · miss
+Whoops, it missed! The show's not over yet! => ¡Uy, ha fallado! ¡La función no ha acabado!
+So close, {mon}! {move} was just a little off! => ¡Casi, {mon}! ¡{move} se ha ido por poco!
+Oops, {move} missed! Let's call that a rehearsal! => ¡Uy, {move} ha fallado! ¡Digamos que era un ensayo!
+{target} sidestepped it! That footwork is contest-worthy! => ¡{target} lo esquiva! ¡Esos pasos son de concurso!
+It's okay, {mon}! You're just hungry — snacks after the show! => ¡No pasa nada, {mon}! Es que tienes hambre, ¡luego merendamos!
+
+# may · immune
+Huh, {target} is fine! {move} did nothing? => ¡Eh, {target} está como si nada! ¿{move} no ha hecho nada?
+It's not working, {mon}… That's okay, try another move! => No funciona, {mon}... No pasa nada, ¡prueba con otro movimiento!
+
+# may · fail
+{move} failed! I've tripped on stage before too… => ¡{move} ha fallado! Yo también he tropezado en el escenario...
+But it failed! Try again, {mon}, you've got this! => ¡Pero ha fallado! Inténtalo otra vez, {mon}, ¡tú puedes!
+
+# may · troll
+Huh? {mon}, that's not the routine we practiced! => ¿Eh? ¡{mon}, ese no es el número que ensayamos!
+Looks like {mon} is sulking! Maybe it needs a treat? => ¡Parece que {mon} se ha enfurruñado! ¿Querrá una chuche?
+{mon}, way too much improv! Don't ruin the show! => ¡{mon}, demasiada improvisación! ¡No estropees la función!
+
+# may · switch
+Now on stage: {mon}! {club|poss} change-up! => ¡En escena, {mon}! ¡Cambio de {club}!
+In comes {mon}! Smooth as a costume change! => ¡Entra {mon}! ¡Tan suave como un cambio de vestuario!
+Now it's {mon|poss} turn! What's {club|poss} next act? => ¡Ahora le toca a {mon}! ¿Qué será lo próximo de {club}?
+{club} switches! {mon}, what an entrance pose! => ¡{club} cambia! ¡{mon}, menuda pose de entrada!
+In goes {mon}! Feels like Act Two is starting! => ¡Sale {mon}! ¡Parece que empieza el segundo acto!
+{mon} takes the stage! Eyes up front, everyone! => ¡{mon} sale a escena! ¡Todos atentos!
+
+# may · intRead
+{mon} picks {move}! Max, what's {reason} again? => ¡{mon} elige {move}! Max, ¿qué era eso de «{reason}»?
+{move}, because of {reason}? I'll leave the hard stuff to Max! => {move}. ¿{reason}? ¡Lo difícil se lo dejo a Max!
+{mon} chose {move}! {reason}… I think I get it! => ¡{mon} ha elegido {move}! {reason}... ¡Creo que lo pillo!
+{reason}? Wow, like it planned the whole choreography! => ¿{reason}? ¡Vaya, como si tuviera pensada toda la coreografía!
+{club|poss} {mon} picks {move}! Max, that was the right call, right? => ¡{mon}, de {club}, elige {move}! Max, ha hecho bien, ¿verdad?
+
+# may · matchEnd
+That's the match! {winner} wins — what a finale! => ¡Fin del partido! Gana {winner}, ¡qué final!
+{winner} wins! Let's celebrate — and eat something good! => ¡Gana {winner}! ¡A celebrarlo... y a comer algo rico!
+Congrats, {winner}! You deserve a ribbon for that! => ¡Enhorabuena, {winner}! ¡Os merecéis una cinta!
+
+# may · blocked
+Whoa, {target} shut it down! {move} bounced right off the stage! => ¡Vaya, {target} lo ha parado! ¡{move} ha rebotado fuera del escenario!
+So close, {mon}! The other side struck a perfect guard pose! => ¡Casi, {mon}! ¡El rival ha clavado la pose de defensa!
+{target|poss} defensive routine was flawless! Even the judges are impressed! => ¡El número defensivo de {target} es impecable! ¡Hasta los jueces aplauden!
+
+# may · setEnd
+{winner} takes this set! Stay tuned for the next act! => ¡{winner} se lleva el set! ¡No os vayáis, que viene el siguiente acto!
+{home} versus {away}, set over! Intermission — snack time! => ¡{home} contra {away}, fin del set! Descanso: ¡hora de picar algo!
+This act goes to {winner}! But we haven't hit the finale yet! => ¡Este acto es para {winner}! ¡Pero aún falta el gran final!
+
+# may · intSwitch
+{mon} exits, {next} enters! Max, that's {reason}, right? => ¡Sale {mon} y entra {next}! Max, ¿es por esto? {reason}.
+Stage change: {next}! {mon}, go grab a snack in the green room~ => Cambio de escena: ¡{next}! {mon}, ve a picar algo al camerino.
+
+# max · matchStart
+{home} versus {away}. My analysis says it'll be close. => {home} contra {away}. Según mi análisis, estará igualado.
+May, I've got all the data ready. {home} and {away}, go! => Aura, tengo todos los datos listos. ¡{home} y {away}, adelante!
+
+# max · derbyStart
+I looked up the whole {derby} record. It's nearly dead even. => He mirado todo el historial del {derby}. Está casi empatado.
+May, the data gets shaky in the {derby}. Still, trust my call. => Aura, los datos flaquean en el {derby}. Aun así, fíate de mí.
+{home} and {away} in the {derby}. In games like this, nerves flip the numbers. => {home} y {away} en el {derby}. En partidos así, los nervios cambian los números.
+Crowd noise in the {derby}: off the charts. My model's wobbling. => Ruido del público en el {derby}: fuera de escala. Mi modelo se tambalea.
+
+# max · leadIn
+{club} leads with {mon}. Speed-wise, a solid choice. => {club} empieza con {mon}. Por Velocidad, buena elección.
+{mon} comes out first. As expected — called it, right? => {mon} sale primero. Tal como esperaba. Lo dije, ¿no?
+
+# max · crit
+Exactly like I said it would be! That timing was perfect! => ¡Justo como dije! ¡El momento ha sido perfecto!
+{move} crits! Low odds, but huge when it lands. => ¡Crítico con {move}! Poco probable, pero decisivo cuando sale.
+A crit! {target|poss} Defense stat just became meaningless. => ¡Crítico! La Defensa de {target} acaba de perder todo el sentido.
+{mon} crits! See? I told you timing was everything. => ¡Crítico de {mon}! ¿Lo ves? Te dije que el momento lo es todo.
+{move} crits. May, that's what beating expected value looks like. => Crítico con {move}. Aura, eso es superar el valor esperado.
+
+# max · superEffective
+Super effective! {move} on {target} is straight out of the textbook. => ¡Muy eficaz! {move} contra {target} es de manual.
+{mon} played the matchup perfectly. Exactly what I'd do. => {mon} ha jugado el duelo a la perfección. Como lo habría hecho yo.
+{move} does double to {target}. Math done — obvious result. => {move} le hace el doble a {target}. Cuenta hecha, resultado evidente.
+Super effective! {mon} must have memorized the type chart. Not as well as me, though. => ¡Muy eficaz! {mon} se sabe la tabla de tipos. Aunque no tan bien como yo.
+{target} trying to tank that with its typing? Never gonna work. => ¿{target} quería aguantar eso con su tipo? Imposible.
+
+# max · faint
+{target} is out. Running the numbers on what's left… => {target} está fuera. Calculando lo que queda...
+{target} is down. Don't cry, May — it's not over yet. => Cae {target}. No llores, Aura, que esto no ha acabado.
+{target} is out. {club} is running short on options. => {target} está fuera. A {club} se le acaban las opciones.
+{target} fainted. Called it, May. => {target} se ha debilitado. Lo dije, Aura.
+{club} lost {target}. I'd have pulled it out sooner. => {club} pierde a {target}. Yo lo habría retirado antes.
+
+# max · miss
+With that accuracy, {move} was a bad pick. => Con esa Precisión, {move} era mala elección.
+Missed, {mon}. Low-accuracy moves are a gamble. => Fallo de {mon}. Los movimientos poco precisos son una apuesta.
+See? I called it. {move} missed, just like I said. => ¿Lo ves? Lo dije. {move} ha fallado, tal como avisé.
+A miss. {target} got lucky. Odds say the next one lands. => Falla. {target} ha tenido suerte. Lo probable es que el próximo acierte.
+{mon}, even a 90% move misses one time in ten. => {mon}, hasta un movimiento del 90 % falla una vez de cada diez.
+
+# max · immune
+{move} doesn't affect {target}. Basic type chart — you knew that, right, May? => {move} no afecta a {target}. Tabla de tipos básica: lo sabías, ¿no, Aura?
+Zero damage! {mon}, it's all right there in the Pokédex. => ¡Cero de daño! {mon}, está todo en la Pokédex.
+{target} blocked it. Reading that far ahead? Not bad. => {target} lo anula. ¿Ha leído con tanta antelación? No está mal.
+
+# max · fail
+{move} failed. Obviously — the conditions weren't met. => {move} ha fallado. Claro: no se cumplían las condiciones.
+But it failed! {mon}, read the move description sometime. => ¡Pero ha fallado! {mon}, lee alguna vez la descripción del movimiento.
+{mon|poss} {move} failed. That one's on the manager. => {move} de {mon} ha fallado. Eso es culpa del mánager.
+
+# max · troll
+{mon} ignored orders. Even the data can't explain that. => {mon} no ha hecho caso. Eso no lo explican ni los datos.
+Come on, {mon}! If I were the manager, I'd have done better~ => ¡Venga ya, {mon}! Si yo llevara el equipo, lo habría hecho mejor.
+
+# max · switch
+{club} switches to {mon}. Matchup swap — textbook. => {club} cambia a {mon}. Cambio por tipos, de manual.
+Sending in {mon}? Hmm, I'd have picked differently. => ¿Sacan a {mon}? Hum, yo habría elegido otra cosa.
+Switching to {mon}? Oh, I actually agree this time. => ¿Cambian a {mon}? Anda, por una vez estoy de acuerdo.
+{club} switches. {mon} has the right typing to take the hit. => {club} cambia. {mon} tiene el tipo adecuado para aguantar el golpe.
+See that, May? {mon} coming in — I predicted it. => ¿Lo ves, Aura? Entra {mon}: yo lo predije.
+
+# max · intRead
+{mon} picks {move}. {reason}. Told you so! => {mon} elige {move}. {reason}. ¡Te lo dije!
+That's {reason}. By the numbers, {move} has the best expected value. => Es por esto: {reason}. Según los números, {move} es lo que más rinde.
+{move} for {reason}? Not bad. I'd have done it better, though~ => ¿{move}? ¿{reason}? No está mal. Yo lo habría hecho mejor, eso sí.
+{reason}. {mon} knows the basics. I'd have picked {move} too. => {reason}. {mon} domina lo básico. Yo también habría elegido {move}.
+Listen, May. {move}, and the reason is {reason}. => Escucha, Aura. {move}, y el motivo es: {reason}.
+{club|poss} {mon}: {move}, by way of {reason}. Straight from the book. => {mon}, de {club}: {move}. Motivo: {reason}. Sacado del libro.
+
+# max · matchEnd
+{winner} wins. Just like I predicted! => Gana {winner}. ¡Justo lo que predije!
+{winner} wins. I'll go organize the match data. => Gana {winner}. Voy a ordenar los datos del partido.
+
+# max · blocked
+I told you {target} would guard. {move} got read completely. => Te dije que {target} se protegería. Le han leído {move} por completo.
+Next turn's the chance, {mon}. Protect gets unreliable if you spam it. => La ocasión es el próximo turno, {mon}. Protegerse muchas veces seguidas falla.
+See that, May? {target} predicted {move} perfectly. => ¿Has visto, Aura? {target} ha predicho {move} a la perfección.
+
+# max · setEnd
+{winner} takes the set. The data says the next one's still a toss-up. => {winner} se lleva el set. Según los datos, el próximo sigue en el aire.
+{home} versus {away}, set over. May, I'm already analyzing the next one. => {home} contra {away}, fin del set. Aura, ya estoy analizando el siguiente.
+
+# max · intSwitch
+That's {reason}. {next} has a way better shot than {mon}. => Es por esto: {reason}. {next} tiene muchas más opciones que {mon}.
+{mon} out, {next} in? Exactly what I predicted. I'd do the same. => ¿Fuera {mon} y dentro {next}? Justo lo que predije. Yo haría lo mismo.
+Even weighed {reason}. Still, I'd have sent someone other than {next}~ => Hasta han valorado esto: {reason}. Aun así, yo no habría sacado a {next}.
+
+# dawn · matchStart
+{home} versus {away}! I'm so excited! => ¡{home} contra {away}! ¡Qué emoción!
+Here we go! {home} and {away}, give it your best! => ¡Allá vamos! ¡{home} y {away}, dadlo todo!
+Leave it to me! {home} versus {away}, starting now! => ¡Dejádmelo a mí! ¡{home} contra {away}, empezamos!
+
+# dawn · derbyStart
+The {derby}! Can you feel how different the air is? I'm so pumped! => ¡El {derby}! ¿Notáis que el ambiente es distinto? ¡Qué ganas!
+{home} versus {away} in the {derby}! Leave the hosting to me! => ¡{home} contra {away} en el {derby}! ¡Yo me encargo de contarlo!
+Look at the stands for the {derby}! Two walls of fans facing off! => ¡Mirad la grada en el {derby}! ¡Dos muros de aficionados frente a frente!
+The {derby} adds another page to its history today! Both sides, give it everything! => ¡El {derby} añade hoy otra página a su historia! ¡Dadlo todo!
+
+# dawn · leadIn
+{club} leads with {mon}! What an entrance! => ¡{club} empieza con {mon}! ¡Qué entrada!
+{mon} is out first! Can't wait to see {club|poss} opening move! => ¡{mon} sale primero! ¡A ver cómo empieza {club}!
+{mon} opens! Groomed to perfection — contest-ready! => ¡{mon} abre! Con el pelo perfecto, ¡como para un concurso!
+
+# dawn · crit
+Critical hit! That was fabulous! => ¡Golpe crítico! ¡Ha sido fabuloso!
+{move} lands a critical! I got chills! => ¡Crítico con {move}! ¡Se me ha puesto la piel de gallina!
+{target} is reeling! Could this turn the whole match? => ¡{target} se tambalea! ¿Cambiará esto el partido?
+Critical hit! {target}, you totally wobbled just now! => ¡Golpe crítico! ¡{target}, te has tambaleado!
+{mon}, amazing! I'd clap a hundred times for that one! => ¡{mon}, increíble! ¡Para aplaudir cien veces!
+
+# dawn · superEffective
+Super effective! Keep that momentum, {mon}! => ¡Muy eficaz! ¡Sigue así, {mon}!
+{move} is the worst possible matchup for {target}! Ouch! => ¡{move} es lo peor que le podía tocar a {target}! ¡Ay!
+{mon|poss} {move}, a sparkling success! Applause! => ¡{move} de {mon}, un éxito brillante! ¡Aplausos!
+{move}, boom! {target}, the matchup was just too rough~ => ¡{move}, pum! {target}, el duelo era demasiado duro...
+Super effective! {mon}, the vibe is incredible right now! => ¡Muy eficaz! ¡{mon}, estás en racha!
+
+# dawn · faint
+{target} is down! It held on until the very end! => ¡Cae {target}! ¡Ha aguantado hasta el final!
+{target} can't continue! So close, so close! => ¡{target} no puede seguir! ¡Por muy poco!
+Oh, {target} is out! …I'm fine, I'm not crying! => ¡Ay, {target} está fuera! ...¡Estoy bien, no lloro!
+{club} loses {target}! But it's not over yet! => ¡{club} pierde a {target}! ¡Pero esto no ha acabado!
+{target} has fainted… don't worry, it'll recover in no time! => {target} se ha debilitado... ¡Tranquilos, se recuperará enseguida!
+
+# dawn · miss
+{mon} missed! No need to worry… I hope! => ¡{mon} ha fallado! No hay de qué preocuparse... ¡espero!
+{move}, so close! Just a little more accurate! => ¡{move}, por poco! ¡Solo un poquito más de puntería!
+{move} missed! Oh no, what do we— no, it's fine! => ¡{move} ha fallado! Ay, no, ¿qué hace...? ¡No, no pasa nada!
+{target} zipped out of the way! So cute~ => ¡{target} se ha apartado de un salto! Qué mono.
+Whiffed! {mon}, let's land it next turn! => ¡Al aire! {mon}, ¡el próximo turno acertamos!
+Can't miss again… focus, {mon}! => No se puede volver a fallar... ¡Concentración, {mon}!
+
+# dawn · immune
+Huh? {target} doesn't look hurt at all! => ¿Eh? ¡Parece que a {target} no le ha dolido nada!
+{move} didn't work! It's fine… there's always the next move! => ¡{move} no ha funcionado! No pasa nada... ¡Siempre hay otro movimiento!
+
+# dawn · fail
+But it failed! It's fine… is it really fine? => ¡Pero ha fallado! No pasa nada... ¿De verdad que no?
+{mon}, {move} failed! Just try again, you can do it! => ¡{mon}, {move} ha fallado! Inténtalo otra vez, ¡tú puedes!
+
+# dawn · troll
+{mon}, what are you doing?! That's not the plan, right? => ¡¿{mon}, qué haces?! Ese no es el plan, ¿verdad?
+{mon} is doing its own thing! No need to worry! …Right? => ¡{mon} va por su cuenta! ¡No hay de qué preocuparse! ...¿Verdad?
+{mon}, are you sulking? Shake it off and focus! => {mon}, ¿te has enfurruñado? ¡Anímate y concéntrate!
+
+# dawn · switch
+{club} switches! Go get 'em, {mon}! => ¡{club} cambia! ¡A por todas, {mon}!
+{mon} is in! Can it turn the tide? => ¡Entra {mon}! ¿Podrá darle la vuelta?
+{club|poss} next up is {mon}! This time it'll work! => ¡Lo próximo de {club} es {mon}! ¡Esta vez saldrá bien!
+In comes {mon}! My gut says this switch is a winner! => ¡Entra {mon}! ¡Me da en la nariz que este cambio es bueno!
+{club} swaps! {mon}, no getting nervous, okay? => ¡{club} cambia! {mon}, nada de nervios, ¿vale?
+
+# dawn · intRead
+{mon} picks {move}! Paul, that's {reason}, right? => ¡{mon} elige {move}! Polo, es por esto, ¿no? {reason}.
+{move}, because of {reason}! It really thinks things through! => ¡{move}! ¿El motivo? {reason}. ¡Lo tiene todo pensado!
+{reason}? Paul, stop making it complicated! Anyway, {move}! => ¿{reason}? ¡Polo, no lo compliques! El caso es que... ¡{move}!
+{mon} settles on {move}! Relax, it's all calculated! => ¡{mon} se decide por {move}! ¡Tranquilos, todo está calculado!
+{club|poss} {mon} even thought about {reason}! Better than me… => {mon}, de {club}, hasta ha pensado en esto: {reason}. Mejor que yo...
+
+# dawn · matchEnd
+It's over! {winner} wins! That was amazing! => ¡Se acabó! ¡Gana {winner}! ¡Ha sido increíble!
+{winner} wins! The other side will get it next time! => ¡Gana {winner}! ¡Los otros lo harán mejor la próxima vez!
+Congrats, {winner}! As perfect as a good hair day! => ¡Enhorabuena, {winner}! ¡Perfecto como un buen día de peinado!
+
+# dawn · blocked
+{target} blocked it! {move} bounced right off! => ¡{target} lo ha bloqueado! ¡{move} ha rebotado!
+It's fine that got blocked, {mon}! …They won't guard again, will they? => ¡No pasa nada porque lo bloqueen, {mon}! ...No se volverá a proteger, ¿verdad?
+Whoa, {target|poss} shield totally sparkled! That surprised me! => ¡Vaya, cómo brillaba el escudo de {target}! ¡Qué sorpresa!
+
+# dawn · setEnd
+{winner} wins the set! It's not over — let's go all the way! => ¡{winner} gana el set! No ha acabado, ¡hasta el final!
+{home} versus {away}, set's done! The losing side's fine… right? Right? => ¡{home} contra {away}, fin del set! Los que han perdido están bien... ¿verdad? ¿Verdad?
+This set's for {winner}! Don't worry, the next one'll be even better! => ¡El set es para {winner}! ¡Tranquilos, el próximo será aún mejor!
+
+# dawn · intSwitch
+{mon} steps out and {next} steps in! Paul, that's {reason}, right? => ¡Sale {mon} y entra {next}! Polo, es por esto, ¿no? {reason}.
+Don't worry, {next}! Do your best for {mon} too! => ¡No te preocupes, {next}! ¡Hazlo también por {mon}!
+
+# paul · matchStart
+{home} versus {away}. Begin. The weak side will show soon enough. => {home} contra {away}. Empezad. Pronto se verá quién es más débil.
+{home} and {away}. I'm not expecting much. => {home} y {away}. No espero gran cosa.
+
+# paul · derbyStart
+The {derby}. Pride wins nothing. => El {derby}. Con orgullo no se gana nada.
+{home} and {away}. No mercy in the {derby}. => {home} y {away}. En el {derby} no hay piedad.
+I don't care about the {derby|poss} history. The weaker side loses today. => Me da igual la historia del {derby}. Hoy pierde el más débil.
+The crowd's loud. Whoever flinches first in the {derby} falls first. => Cuánto ruido. Quien dude primero en el {derby} caerá primero.
+
+# paul · leadIn
+{club} leads with {mon}. Adequate. => {club} empieza con {mon}. Aceptable.
+Starting with {mon}. I see the intent. => Empiezan con {mon}. Ya veo la intención.
+
+# paul · crit
+A critical hit. That wasn't luck. It was aimed. => Golpe crítico. No ha sido suerte. Ha sido puntería.
+{move}, critical. {target} won't hold. => {move}, crítico. {target} no va a aguantar.
+A critical hit. {target} left itself wide open. => Golpe crítico. {target} se había descuidado.
+A crit from {mon}. That's the least I'd expect. => Crítico de {mon}. Es lo mínimo que esperaba.
+{move}, critical. The scales have tipped. => {move}, crítico. La balanza se ha inclinado.
+
+# paul · superEffective
+{move}, super effective. Naturally. That's the matchup. => {move}, muy eficaz. Naturalmente. Son los tipos.
+{target} ignored the matchup. Now it pays. => {target} no tuvo en cuenta los tipos. Ahora lo paga.
+Super effective. {mon} simply did its job. => Muy eficaz. {mon} solo ha cumplido con su trabajo.
+{target} thought it could tank that matchup. Foolish. => {target} creyó que aguantaría ese duelo. Qué iluso.
+{move} hit the weakness. Fail at that, and you don't belong here. => {move} da en la debilidad. Si fallas en eso, aquí no pintas nada.
+
+# paul · faint
+{target} is down. That was its limit. => Cae {target}. Ese era su límite.
+{target} is finished. I question whether it was worth raising. => {target} está acabado. Dudo que mereciera la pena entrenarlo.
+{target} is out. Good enough as a sacrifice. => {target} está fuera. Como sacrificio, vale.
+{club} loses {target}. As expected. => {club} pierde a {target}. Como era de esperar.
+{target} falls. There's no place for the weak. => Cae {target}. Aquí no hay sitio para los débiles.
+
+# paul · miss
+{move} missed. A soft choice. => {move} ha fallado. Una elección floja.
+That's what trusting accuracy gets you. {mon}, no second chances. => Eso pasa por fiarse de la Precisión. {mon}, no hay segundas oportunidades.
+A miss? Pathetic. {mon}, is that your best? => ¿Un fallo? Patético. {mon}, ¿no das para más?
+{target} dodged. Pure fluke. => {target} lo ha esquivado. Pura chiripa.
+{mon} lost the moment it chose that move. => {mon} perdió en el momento en que eligió ese movimiento.
+Missed. Relying on a move like {move}? Naive. => Falla. ¿Confiar en algo como {move}? Qué ingenuidad.
+
+# paul · immune
+{move} on {target}. Does it not know type matchups? => {move} contra {target}. ¿No se sabe los tipos?
+No damage. {mon}, that was a wasted turn. => Sin daño. {mon}, has tirado un turno.
+{target} blocked it. Read like a book. Soft. => {target} lo ha anulado. Se te ve venir. Qué flojo.
+
+# paul · fail
+"But it failed." {move} was a thoughtless pick. => «Pero ha fallado». Elegir {move} fue no pensar.
+{mon} used it without checking the conditions. Dead weight. => {mon} lo usa sin mirar las condiciones. Un lastre.
+{move} failed. Pathetic. => {move} ha fallado. Patético.
+
+# paul · troll
+{mon} ignoring orders. That's on a manager who lost control. => {mon} no obedece. Es culpa del mánager, que ha perdido el control.
+Pointless. {mon}, nobody needs that. => Inútil. {mon}, eso no le hace falta a nadie.
+
+# paul · switch
+{club} switches to {mon}. Matchup swap. Too late. => {club} cambia a {mon}. Cambio por tipos. Demasiado tarde.
+Bringing in {mon}. Slow decision. => Sacan a {mon}. Decisión lenta.
+Switching to {mon}. Finally waking up. => Cambian a {mon}. Por fin despiertan.
+{club} switches. We'll see soon enough if it's useful. => {club} cambia. Pronto veremos si sirve de algo.
+Out comes {mon}. …In this situation, that's the best they have. => Sale {mon}. ...En esta situación, es lo mejor que tienen.
+
+# paul · intRead
+{mon}, {move}. {reason}. The obvious play. => {mon}, {move}. {reason}. Lo evidente.
+{reason}. {move} isn't luck. It's calculation. => {reason}. {move} no es suerte. Es cálculo.
+{mon} chose {move}. {reason}… the bare minimum. => {mon} ha elegido {move}. {reason}... Lo mínimo.
+{reason}. {move}. Nothing more, nothing less. => {reason}. {move}. Ni más ni menos.
+{club|poss} {mon} picks {move}. {reason}… adequate. => {mon}, de {club}, elige {move}. {reason}... Aceptable.
+
+# paul · matchEnd
+{winner} wins. The stronger side won. => Gana {winner}. Ha ganado el más fuerte.
+It's over. {winner}, don't get comfortable. => Se acabó. {winner}, que no se te suba a la cabeza.
+
+# paul · blocked
+Blocked. {mon} failed to read the guard. => Bloqueado. {mon} no supo ver la protección.
+{target} bought a turn with that guard. Calculated. => {target} ha ganado un turno protegiéndose. Calculado.
+Throwing {move} into a guard. A wasted card. => Lanzar {move} contra una protección. Una carta desperdiciada.
+
+# paul · setEnd
+{winner} takes the set. Nothing is decided yet. => {winner} se lleva el set. Todavía no hay nada decidido.
+{home} versus {away}, one set done. The losing side's weaknesses are all exposed. => {home} contra {away}, un set menos. Las debilidades del que pierde están a la vista.
+
+# paul · intSwitch
+{mon} retreats. {next} goes in. {reason}. The obvious call. => {mon} se retira. Entra {next}. {reason}. Lo evidente.
+{reason}, is it. Means {mon} couldn't be trusted with this. => {reason}, ¿eh? O sea, que no se fiaban de {mon}.
+Switched to {next}. Not too late. This time. => Cambian a {next}. No es demasiado tarde. Esta vez.
+
+# serena · matchStart
+{home} versus {away}! Let the performance begin! => ¡{home} contra {away}! ¡Que empiece la actuación!
+The crowd's already buzzing! {home} and {away}, I can't wait! => ¡El público ya está entregado! {home} y {away}, ¡qué ganas!
+My heart's pounding! {home} versus {away} is going to be wonderful. => ¡Me late fuerte el corazón! {home} contra {away} va a ser maravilloso.
+
+# serena · derbyStart
+It's the {derby}! The heat from the stands reaches all the way to the stage! => ¡Es el {derby}! ¡El calor de la grada llega hasta el escenario!
+{home} versus {away} in the {derby}! This performance has a tension all its own. => ¡{home} contra {away} en el {derby}! Esta actuación tiene una tensión única.
+Today adds one more scene to the {derby|poss} long history. Let's begin! => Hoy se añade otra escena a la larga historia del {derby}. ¡Empecemos!
+Both sets of fans are singing. The {derby} — curtain up! => Las dos aficiones están cantando. El {derby}: ¡arriba el telón!
+
+# serena · leadIn
+Ta-da! {club|poss} opener is {mon}! => ¡Tachán! ¡{club} abre con {mon}!
+{mon} takes the stage! {club|poss} first performance. => ¡{mon} sale al escenario! La primera actuación de {club}.
+{club} starts with {mon}. It looks so confident! => {club} empieza con {mon}. ¡Cuánta seguridad!
+
+# serena · crit
+Ta-da! A critical hit! The whole crowd is jumping! => ¡Tachán! ¡Golpe crítico! ¡Todo el público salta!
+{move} hit a weak spot! Is {target} going to be okay? => ¡{move} ha dado en un punto débil! ¿Estará bien {target}?
+A critical hit! {target} is really shaken! => ¡Golpe crítico! ¡{target} lo ha notado de verdad!
+{mon}, what a stunning strike! The audience is cheering! => ¡{mon}, qué golpe tan espectacular! ¡El público te aclama!
+{move}, right on the weak spot! It must have practiced so much. => {move}, ¡justo en el punto débil! Cuánto habrá practicado.
+Wow, a crit! {club} has such great momentum now! => ¡Vaya, un crítico! ¡{club} está en racha!
+
+# serena · superEffective
+Super effective! {mon|poss} {move} was simply beautiful. => ¡Muy eficaz! {move} de {mon} ha sido precioso.
+{move} is tough on {target}. Not a good matchup. => {move} es duro para {target}. Mal emparejamiento.
+{move} is super effective! Hang in there, {target}! => ¡{move} es muy eficaz! ¡Aguanta, {target}!
+{mon} hit the weak spot perfectly. The stage is glowing! => {mon} ha dado de lleno en la debilidad. ¡El escenario resplandece!
+Super effective! {club|poss} preparation really shines here. => ¡Muy eficaz! Cómo se nota aquí la preparación de {club}.
+
+# serena · faint
+{target} has fallen… it was wonderful until the end. => {target} ha caído... Ha estado maravilloso hasta el final.
+Well done, {target}. A curtain-call round of applause, please! => Bien hecho, {target}. ¡Un aplauso de despedida, por favor!
+{target} leaves the stage… I won't forget today's performance. => {target} deja el escenario... No olvidaré la actuación de hoy.
+{club} has lost {target}. But there's still a chance! => {club} ha perdido a {target}. ¡Pero aún hay esperanza!
+Oh, {target}… so close. It shone right to the end. => Ay, {target}... Por muy poco. Ha brillado hasta el final.
+
+# serena · miss
+Oh, it missed… but this isn't over yet! => Ay, ha fallado... ¡Pero esto no ha acabado!
+It's okay, {mon}! {move} will land next time. => ¡No pasa nada, {mon}! {move} acertará la próxima vez.
+{move} missed… but there's always the next act! => {move} ha fallado... ¡Pero siempre hay otro acto!
+{target} dodged so gracefully! Just like a dance. => ¡{target} lo ha esquivado con mucha gracia! Parecía un baile.
+It's alright, {mon}. Take a breath and try again. => Tranquilidad, {mon}. Respira e inténtalo otra vez.
+
+# serena · immune
+{target} isn't fazed at all! {move} had no effect. => ¡{target} ni se inmuta! {move} no ha tenido efecto.
+{mon} got blocked. Let's find another way! => A {mon} le han cerrado el paso. ¡Busquemos otro camino!
+
+# serena · fail
+But it failed… {mon}, get back up! => Pero ha fallado... ¡Arriba, {mon}!
+{move} failed. On stage, even mistakes are practice. => {move} ha fallado. En el escenario, hasta los errores son práctica.
+
+# serena · troll
+Oh my, {mon} is going off-script! Maybe it's upset. => ¡Vaya, {mon} se sale del guion! Quizá algo le preocupa.
+{mon}, that wasn't in rehearsal! Please open up to us. => {mon}, ¡eso no estaba en el ensayo! Cuéntanos qué te pasa, por favor.
+
+# serena · switch
+{club} makes a switch! {mon} steps onto the stage. => ¡{club} hace un cambio! {mon} sube al escenario.
+Here comes {mon}! The whole mood just changed. => ¡Aquí viene {mon}! El ambiente ha cambiado por completo.
+Next act: {mon}! I'm cheering for {club|poss} new routine! => Siguiente acto: ¡{mon}! ¡Ánimo con el nuevo número, {club}!
+{mon} is in! A brand-new act begins. => ¡Entra {mon}! Empieza un acto nuevo.
+{club} makes a change! {mon}, don't be nervous — show them everything! => ¡{club} cambia! {mon}, sin nervios: ¡demuéstralo todo!
+
+# serena · intRead
+{mon} picks {move}. That's {reason}, right, Clemont? => {mon} elige {move}. Es por esto, ¿verdad, Lem? {reason}.
+A {reason} call. {move} — such a calm choice. => {move}. Motivo: {reason}. Qué elección tan serena.
+{mon} goes for {move}! {reason} — what a lovely call. => ¡{mon} va con {move}! {reason}: qué bonita decisión.
+{club|poss} {mon} picks {move}! Clemont, what do you think? => ¡{mon}, de {club}, elige {move}! Lem, ¿qué te parece?
+{reason}… even on stage, you need a plan. => {reason}... Hasta en el escenario hace falta un plan.
+
+# serena · matchEnd
+That's the end! {winner} wins! What a beautiful performance. => ¡Se acabó! ¡Gana {winner}! Qué actuación tan bonita.
+Ta-da! Congratulations, {winner}! Listen to that crowd! => ¡Tachán! ¡Enhorabuena, {winner}! ¡Escuchad al público!
+{winner} wins! The other side shone until the very end. => ¡Gana {winner}! Los otros han brillado hasta el último momento.
+
+# serena · blocked
+{target} blocked it! {move} just couldn't reach. => ¡{target} lo ha bloqueado! {move} no ha podido llegar.
+It's okay, {mon}. There's always an opening after a guard! => Tranquilidad, {mon}. ¡Tras una protección siempre hay un hueco!
+
+# serena · setEnd
+This set was {winner|poss} stage! I can't wait for the next one. => En este set el escenario ha sido de {winner}. ¡Qué ganas del próximo!
+{home} versus {away}, the set is over! The applause just keeps going. => ¡{home} contra {away}, fin del set! Los aplausos no paran.
+{winner} takes a set. But the show goes on! => {winner} se lleva un set. ¡Pero la función continúa!
+
+# serena · intSwitch
+{mon} leaves the stage and {next} steps up — all for {reason}. => {mon} deja el escenario y sube {next}. El motivo: {reason}.
+{next}, make it a grand entrance! {mon}, take a breather. => ¡{next}, haz una entrada a lo grande! {mon}, tómate un respiro.
+
+# clemont · matchStart
+{home} versus {away}! The future of battling is now, thanks to science! => ¡{home} contra {away}! ¡El futuro del combate es hoy, gracias a la ciencia!
+Data on {home} and {away} is fully analyzed. Let's begin! => Los datos de {home} y {away} ya están analizados. ¡Empecemos!
+
+# clemont · derbyStart
+The {derby}! One more variable even science struggles to measure. => ¡El {derby}! Otra variable que hasta a la ciencia le cuesta medir.
+{home} and {away} in the {derby} — past data says a close match is likely. => {home} y {away} en el {derby}: según los datos, lo probable es que esté igualado.
+I tried measuring the {derby} crowd noise… my device nearly exploded. => Intenté medir el ruido del público en el {derby}... Mi aparato casi explota.
+Rivalries carry a big mental variable. The {derby} — analysis begins now! => La rivalidad es una gran variable mental. El {derby}: ¡empieza el análisis!
+
+# clemont · leadIn
+{club} leads with {mon}. Impressive speed stats. => {club} empieza con {mon}. Una Velocidad impresionante.
+{mon} is out first. Let me calculate the matchup. => {mon} sale primero. Déjame calcular el emparejamiento.
+
+# clemont · crit
+{move}! The data says that angle was perfect! => ¡{move}! ¡Según los datos, el ángulo ha sido perfecto!
+Critical hit! {target|poss} defensive math just collapsed! => ¡Golpe crítico! ¡Los cálculos defensivos de {target} se han derrumbado!
+Critical hit! {target} took damage outside the Defense formula. => ¡Golpe crítico! {target} ha recibido un daño fuera de la fórmula.
+{mon|poss} {move} hit at the perfect angle! Experiment successful! => ¡{move} de {mon} ha entrado con el ángulo perfecto! ¡Experimento conseguido!
+A critical hit on {target}! I must record this result. => ¡Golpe crítico a {target}! Tengo que anotar este resultado.
+
+# clemont · superEffective
+Super effective! {move} hits {target|poss} weakness dead-on. => ¡Muy eficaz! {move} da de lleno en la debilidad de {target}.
+{mon} got the full type multiplier! Textbook theory! => ¡{mon} ha logrado el multiplicador de tipo completo! ¡Teoría de manual!
+{move}, super effective! The type multiplier kicked in exactly as predicted. => ¡{move}, muy eficaz! El multiplicador de tipo ha actuado según lo previsto.
+Given {target|poss} typing, this damage was unavoidable. => Con el tipo de {target}, este daño era inevitable.
+{mon} exploited the weakness! Theory and practice in perfect agreement! => ¡{mon} ha aprovechado la debilidad! ¡Teoría y práctica, de acuerdo!
+
+# clemont · faint
+{target} can't battle. My HP prediction was spot-on. => {target} no puede seguir. Mi predicción de PS era exacta.
+{target} is down. Time to recalculate the balance of power. => Cae {target}. Hay que recalcular el equilibrio de fuerzas.
+{target} can't battle. Accumulated damage exceeded the limit. => {target} no puede seguir. El daño acumulado superó el límite.
+{club} has lost {target}. A significant loss of power. => {club} ha perdido a {target}. Una pérdida de potencia importante.
+{target} is down… one turn sooner than I predicted. => Cae {target}... Un turno antes de lo que predije.
+
+# clemont · miss
+The numbers didn't add up! …Nothing's exploding, right? => ¡Las cuentas no han salido! ...No va a explotar nada, ¿verdad?
+{move} missed. Low accuracy means a big margin of error. => {move} ha fallado. Poca Precisión implica mucho margen de error.
+{mon} was off by about two degrees. So close! => {mon} se ha desviado unos dos grados. ¡Por poco!
+{target} evaded! There was a variable I missed… => ¡{target} lo ha esquivado! Se me escapó una variable...
+A miss! {mon} needs recalibrating. Just no explosions, please! => ¡Falla! Hay que recalibrar a {mon}. ¡Pero sin explosiones, por favor!
+
+# clemont · immune
+{move} has no effect on {target}. Simple type physics. => {move} no tiene efecto en {target}. Simple física de tipos.
+Zero damage… {mon}, the input was wrong from the start! => Cero de daño... {mon}, ¡el dato de entrada ya estaba mal!
+{target} blocked it perfectly. Its defensive calculations paid off. => {target} lo ha anulado por completo. Sus cálculos defensivos han funcionado.
+
+# clemont · fail
+But it failed… it blew up just like my inventions. => Pero ha fallado... Ha explotado, como mis inventos.
+The conditions for {move} weren't met. A design flaw. => No se cumplían las condiciones de {move}. Un fallo de diseño.
+{mon|poss} {move} failed… but failure is the mother of science! => {move} de {mon} ha fallado... ¡Pero del error nace la ciencia!
+
+# clemont · troll
+{mon} refused orders! That's outside every variable! => ¡{mon} no ha obedecido! ¡Eso se sale de todas las variables!
+{mon}, that's not in my data… this is about to blow up. => {mon}, eso no está en mis datos... Esto va a explotar.
+
+# clemont · switch
+{club} switches to {mon}. Looks like a matchup switch. => {club} cambia a {mon}. Parece un cambio por los tipos.
+In comes {mon}! A calculated move to save HP. => ¡Entra {mon}! Un movimiento calculado para ahorrar PS.
+Switching to {mon}! A rational choice given its bulk. => ¡Cambian a {mon}! Una elección racional, por su resistencia.
+{club} switches. Looks like they read the incoming move type. => {club} cambia. Parece que han leído el tipo del ataque que venía.
+In comes {mon}! As precise as one of my inventions… minus the explosions. => ¡Entra {mon}! Preciso como uno de mis inventos... pero sin explosiones.
+
+# clemont · intRead
+{mon} chose {move}. {reason} — right on the numbers! => {mon} ha elegido {move}. {reason}: ¡los números cuadran!
+That's {reason}. According to the data, {move} is the optimal solution. => Es por esto: {reason}. Según los datos, {move} es la solución óptima.
+{move}, backed by {reason}! The future is now, thanks to science! => {move}. Motivo: {reason}. ¡El futuro es hoy, gracias a la ciencia!
+{reason}! {mon} chose {move} — maximum output for the input. => ¡{reason}! {mon} ha elegido {move}: máximo rendimiento.
+{club|poss} {mon} goes with {move}. It matches my simulation! => {mon}, de {club}, va con {move}. ¡Coincide con mi simulación!
+{move}… a decision driven by {reason}. Logical! => {move}... Una decisión con motivo: {reason}. ¡Lógico!
+
+# clemont · matchEnd
+Match over! {winner} wins — the data proves it. => ¡Fin del partido! Gana {winner}: lo demuestran los datos.
+{winner} wins. I'll log this match in my research notes. => Gana {winner}. Apuntaré este partido en mi cuaderno de investigación.
+
+# clemont · blocked
+{move} was fully stopped by {target|poss} barrier! => ¡La barrera de {target} ha frenado del todo {move}!
+{mon} missed the protection odds… fizzled like one of my circuits! => {mon} no contó con la protección... ¡Un chispazo, como mis circuitos!
+{target} measured the timing exactly. Remarkable precision! => {target} ha medido el momento exacto. ¡Qué precisión!
+
+# clemont · setEnd
+This set goes to {winner}. Time to re-enter the variables for the next one! => El set es para {winner}. ¡Hay que volver a introducir las variables!
+{home} versus {away}, set complete. The experiment isn't over! => {home} contra {away}, set completado. ¡El experimento no ha terminado!
+
+# clemont · intSwitch
+A switch based on {reason}! {next} for {mon} — the math checks out. => Cambio con motivo: {reason}. {next} por {mon}: las cuentas salen.
+Saving {mon} and deploying {next}. Even HP efficiency was calculated. => Reservan a {mon} y sacan a {next}. Han calculado hasta el ahorro de PS.
+{next} is coming in! {reason} — a theoretically perfect switch… as long as nothing explodes. => ¡Entra {next}! {reason}: en teoría, un cambio perfecto... si no explota nada.
+
+# bonnie · matchStart
+{home} versus {away}! Go, go, both of you! => ¡{home} contra {away}! ¡Vamos, vamos los dos!
+{home} and {away}, go! Clemont, don't explode mid-commentary! => ¡{home} y {away}, adelante! ¡Lem, no explotes mientras comentas!
+
+# bonnie · derbyStart
+The {derby}! Listen to the stands, it's sooo loud! => ¡El {derby}! ¡Escuchad la grada, qué ruidooo!
+{home} and {away} both look so fierce! The {derby} is on! => ¡{home} y {away} dan miedo! ¡Empieza el {derby}!
+Clemont, don't blow up from the {derby} nerves! My heart's racing too! => ¡Lem, no explotes de los nervios por el {derby}! ¡A mí también me late fuerte!
+Clemont already lectured me on the {derby|poss} history. Now let's watch! => Lem ya me ha soltado la charla sobre la historia del {derby}. ¡Ahora, a mirar!
+
+# bonnie · leadIn
+Here's {mon} for {club}! Sooo cute! => ¡Aquí está {mon}, de {club}! ¡Qué monada!
+{club} starts with {mon}! I'm cheering for you! => ¡{club} empieza con {mon}! ¡Yo te animo!
+
+# bonnie · crit
+Whoa! A critical hit! So cool! => ¡Hala! ¡Golpe crítico! ¡Cómo mola!
+Poor {target}… but {move} was so awesome! => Pobre {target}... ¡Pero {move} ha sido una pasada!
+Clemont, did you see? {mon} landed a critical! => ¡Lem!, ¿lo has visto? ¡{mon} ha dado un crítico!
+A crit! {target} must be so surprised! => ¡Crítico! ¡Menudo susto se ha llevado {target}!
+{move}, boom! Even Dedenne's tail stood straight up! => ¡{move}, pum! ¡Hasta a Dedenne se le ha levantado la cola!
+
+# bonnie · superEffective
+Super effective! {mon}, you're the best! => ¡Muy eficaz! ¡{mon}, eres lo más!
+{move} works great on {target}! Better math than Clemont~ => ¡{move} va genial contra {target}! ¡Mejores cuentas que las de Lem!
+{mon} is so strong! And so cute! => ¡Qué fuerza tiene {mon}! ¡Y qué monada!
+{move} works so well! {target}, are you okay? => ¡Qué bien funciona {move}! {target}, ¿estás bien?
+Super effective! Clemont, that's the type thing, right? I know that one! => ¡Muy eficaz! Lem, es lo de los tipos, ¿no? ¡Esa me la sé!
+{mon} is totally pushing {target} around! I think it's gonna win! => ¡{mon} le está dando una paliza a {target}! ¡Creo que va a ganar!
+
+# bonnie · faint
+{target} is down! You did great! => ¡Cae {target}! ¡Lo has hecho genial!
+Oh no, {target}! Let it rest, quick! => ¡Ay, no, {target}! ¡Que descanse, rápido!
+{target} fainted… Dedenne, let's go cheer it up! => {target} se ha debilitado... ¡Dedenne, vamos a animarlo!
+Good job, {target}! Come play with Dedenne later! => ¡Buen trabajo, {target}! ¡Luego ven a jugar con Dedenne!
+{club} lost {target}… hang in there, it's not over! => {club} ha perdido a {target}... ¡Ánimo, que esto no ha acabado!
+
+# bonnie · miss
+Aww, it missed! You can do it! => ¡Jo, ha fallado! ¡Tú puedes!
+So close, {mon}! {move} will hit next time! => ¡Casi, {mon}! ¡{move} acertará la próxima vez!
+{move} missed! Get it next time~! => ¡{move} ha fallado! ¡A la próxima!
+{target} dodged! Whoa, so fast! => ¡{target} lo ha esquivado! ¡Hala, qué rápido!
+It's okay, {mon}! Clemont's inventions fail all the time! => ¡No pasa nada, {mon}! ¡Los inventos de Lem fallan siempre!
+
+# bonnie · immune
+Huh? {target} isn't hurt at all? Weird! => ¿Eh? ¿A {target} no le ha dolido nada? ¡Qué raro!
+Clemont, why didn't {move} work? Explain! => Lem, ¿por qué no ha funcionado {move}? ¡Explícamelo!
+
+# bonnie · fail
+But it failed! Just like Clemont's inventions… => ¡Pero ha fallado! Como los inventos de Lem...
+It's okay, {mon}! Try {move} again! => ¡No pasa nada, {mon}! ¡Prueba otra vez con {move}!
+
+# bonnie · troll
+Huh? {mon}, what are you doing? Not that! => ¿Eh? {mon}, ¿qué haces? ¡Eso no!
+Is {mon} sulking? Did it see one of Clemont's inventions? => ¿{mon} se ha enfurruñado? ¿Habrá visto un invento de Lem?
+{mon}, quit goofing around! Everyone's watching! => ¡{mon}, deja de hacer el tonto! ¡Que te está mirando todo el mundo!
+
+# bonnie · switch
+{mon} is in! Go, {club}! => ¡Entra {mon}! ¡Vamos, {club}!
+Switch! {mon}, I'm excited for you too! => ¡Cambio! ¡{mon}, contigo también tengo muchas ganas!
+{mon} is here! Whoa, its eyes are sparkling! => ¡Ya está aquí {mon}! ¡Hala, cómo le brillan los ojos!
+{club} switched! {mon}, do better than Clemont~ => ¡{club} ha cambiado! ¡{mon}, hazlo mejor que Lem!
+Out comes {mon}! I'm cheering for you, go go~! => ¡Sale {mon}! ¡Yo te animo, vamos, vamos!
+
+# bonnie · intRead
+{mon} picked {move}! Clemont, what's {reason}? => ¡{mon} ha elegido {move}! Lem, ¿qué es «{reason}»?
+{move} because of {reason}! So smart! => ¡{move}! ¿Por qué? {reason}. ¡Qué listo!
+{mon} decided on {move}! Faster than Clemont's explanations~ => ¡{mon} se ha decidido por {move}! ¡Más rápido que las explicaciones de Lem!
+{reason}? Big words, but {mon} gets it! => ¿{reason}? Qué palabras, ¡pero {mon} lo entiende!
+{club|poss} {mon} looked so serious picking {move}! Cool! => ¡{mon}, de {club}, se ha puesto muy serio para elegir {move}! ¡Mola!
+
+# bonnie · matchEnd
+{winner} won! Congrats! => ¡Ha ganado {winner}! ¡Felicidades!
+{winner} wins! Clemont, let's go celebrate! => ¡Gana {winner}! ¡Lem, vamos a celebrarlo!
+
+# bonnie · blocked
+Huh? {target} blocked it! That shiny wall is so cute! => ¿Eh? ¡{target} lo ha bloqueado! ¡Qué bonita esa pared brillante!
+Clemont, why'd {move} get blocked? Invent a shield-breaker! => Lem, ¿por qué han bloqueado {move}? ¡Inventa un rompeescudos!
+Aww, {mon}! Don't feel bad, you can do it! => ¡Jo, {mon}! ¡No te pongas triste, tú puedes!
+
+# bonnie · setEnd
+{winner} won the set! I'll cheer for the next one too! => ¡{winner} ha ganado el set! ¡En el próximo también animo!
+{home} and {away}, set's over! Clemont, snack break! => ¡{home} y {away}, fin del set! ¡Lem, hora de merendar!
+
+# bonnie · intSwitch
+{mon} goes back and {next} comes out! {next}, so cute! => ¡{mon} se va y sale {next}! ¡{next}, qué monada!
+They switched for {reason}! Faster math than Clemont~ Go, {next}! => ¡Han cambiado! Motivo: {reason}. ¡Más rápidos que Lem! ¡Vamos, {next}!
+
+# leaf · matchStart
+{home} versus {away}! The Red Cup is on — let's all go together! => ¡{home} contra {away}! Empieza la Copa Rojo: ¡vamos todos juntos!
+{home} and {away} both look fired up. Here we go! => {home} y {away} están que arden. ¡Allá vamos!
+Red's watching from the stands, and he's not blinking. {home} vs {away} — go! => Rojo mira desde la grada sin pestañear. {home} contra {away}: ¡adelante!
+
+# leaf · derbyStart
+The {derby}! Even Red's leaning forward in the stands! => ¡El {derby}! ¡Hasta Rojo se inclina hacia delante en la grada!
+{home} versus {away} in the {derby}! The air is crackling! => ¡{home} contra {away} en el {derby}! ¡Saltan chispas!
+The {derby} writes another chapter today! Both sides look ready! => ¡Hoy el {derby} escribe otro capítulo! ¡Los dos parecen a punto!
+Hear that roar! The {derby} — this is what a rivalry sounds like! Go! => ¡Escuchad ese rugido! El {derby}: ¡así suena una rivalidad! ¡Vamos!
+
+# leaf · leadIn
+{club} leads with {mon}! Start strong! => ¡{club} empieza con {mon}! ¡Con fuerza desde el principio!
+{mon} steps up first. Red wouldn't even blink at that. => {mon} sale primero. Rojo ni pestañearía.
+{club} opens with {mon}! Come on, let's all go together! => ¡{club} abre con {mon}! ¡Vamos todos juntos!
+
+# leaf · crit
+Critical hit! {mon|poss} {move} had to sting! => ¡Golpe crítico! ¡{move} de {mon} ha tenido que doler!
+Right in {target|poss} weak spot! That's a Red-style hit. => ¡Justo en el punto débil de {target}! Un golpe al estilo de Rojo.
+Crit! {mon} just flipped the whole mood! => ¡Crítico! ¡{mon} le ha dado la vuelta al ambiente!
+Crit! {target} won't shrug that one off! => ¡Crítico! ¡Eso {target} no se lo quita de encima así como así!
+{move}, right on the crit! I bet Red cracked a smile. => ¡{move}, crítico de lleno! Seguro que a Rojo se le escapa una sonrisa.
+
+# leaf · superEffective
+Super effective! {move} hit {target} hard! => ¡Muy eficaz! ¡{move} le ha dado fuerte a {target}!
+{move} was the perfect matchup. {target} is in trouble now! => {move} era el tipo perfecto. ¡{target} lo tiene difícil!
+Super effective! Keep pushing, {mon}! => ¡Muy eficaz! ¡Sigue apretando, {mon}!
+{target} took it right on the weakness! That's gotta hurt! => ¡A {target} le han dado en su debilidad! ¡Eso tiene que doler!
+{move}, perfect matchup! {club} came prepared! => ¡{move}, tipo perfecto! ¡{club} venía con los deberes hechos!
+
+# leaf · faint
+{target} is down! What an effort out there! => ¡Cae {target}! ¡Qué esfuerzo!
+{target} can't go on! Who's up next? => ¡{target} no puede seguir! ¿Quién es el siguiente?
+{target} is out! The crowd is going wild! => ¡{target} está fuera! ¡El público enloquece!
+{club} loses {target}! Now the real battle begins! => ¡{club} pierde a {target}! ¡Ahora empieza lo bueno!
+{target} held on to the end! Let's hear it! => ¡{target} ha aguantado hasta el final! ¡Un aplauso!
+
+# leaf · miss
+{mon|poss} {move} missed! Shake it off, there's still time! => ¡{move} de {mon} ha fallado! ¡Olvídalo, aún hay tiempo!
+Whiffed it! Deep breath, {mon}, and try again! => ¡Al aire! Respira hondo, {mon}, ¡y otra vez!
+{target} dodged! What reflexes! => ¡{target} lo ha esquivado! ¡Qué reflejos!
+{move} whiffed! It's fine, there's always next turn! => ¡{move} se ha ido fuera! ¡No pasa nada, queda el próximo turno!
+So close, {mon}! Red wouldn't even blink at that! => ¡Casi, {mon}! ¡Rojo ni pestañearía!
+
+# leaf · immune
+Huh? {target} just shrugged off {move}! => ¿Eh? ¡{target} se ha reído de {move}!
+{move} did nothing at all! Yikes! => ¡{move} no ha hecho nada de nada! ¡Ay!
+
+# leaf · fail
+{mon} went for {move}… and it failed?! => {mon} ha intentado {move}... ¡¿y ha fallado?!
+{move} fizzled! It's fine, {mon}, on to the next one! => ¡{move} se ha quedado en nada! Tranquilidad, {mon}, ¡a por el siguiente!
+
+# leaf · troll
+{mon}, what are you doing?! That's not the plan! => ¡¿{mon}, qué haces?! ¡Ese no es el plan!
+Uh-oh, {mon} is off in its own world. Not happy, huh? => Oh, oh, {mon} está en su mundo. No está contento, ¿eh?
+
+# leaf · switch
+{club} sends in {mon} to turn the tide! => ¡{club} saca a {mon} para darle la vuelta!
+Swap! {mon}, show 'em what you've got! => ¡Cambio! ¡{mon}, enséñales lo que vales!
+In comes {mon}. I bet Red just nodded. => Entra {mon}. Seguro que Rojo acaba de asentir.
+{mon}, you're up! Your turn now! => ¡{mon}, te toca! ¡Es tu turno!
+{club} makes the switch! Red would've changed here too! => ¡{club} hace el cambio! ¡Rojo también habría cambiado aquí!
+
+# leaf · intRead
+{mon} picks {move}! {reason} — Red would agree. => ¡{mon} elige {move}! {reason}: Rojo estaría de acuerdo.
+{mon} goes with {move} — that's {reason} at work. Smart! => {mon} va con {move}. Motivo: {reason}. ¡Qué listo!
+{reason}! {mon} made the right call without a word — just like Red! => ¡{reason}! {mon} ha acertado sin decir palabra, ¡como Rojo!
+{move}, here we go! Good read, {club}! => ¡{move}, allá va! ¡Buena lectura, {club}!
+{mon} saw {reason} and picked {move}. Red would nod at that! => {reason}: {mon} lo ha visto y ha elegido {move}. ¡Rojo asentiría!
+
+# leaf · matchEnd
+That's the match! {winner} pulled it off! => ¡Fin del partido! ¡{winner} lo ha conseguido!
+{winner} wins! Red would give a silent thumbs-up. => ¡Gana {winner}! Rojo levantaría el pulgar en silencio.
+And it's over! Today's Red Cup belongs to {winner}! => ¡Se acabó! ¡La Copa Rojo de hoy es para {winner}!
+
+# leaf · blocked
+Blocked! {target} guarded at the perfect moment! => ¡Bloqueado! ¡{target} se ha protegido en el momento justo!
+{mon|poss} {move} hit a wall! Break through next turn! => ¡{move} de {mon} ha chocado contra un muro! ¡A romperlo el próximo turno!
+Red would've read that guard too. Nice one, {target}! => Rojo también habría visto venir esa protección. ¡Muy bien, {target}!
+
+# leaf · setEnd
+This set goes to {winner}! The Red Cup isn't done yet! => ¡El set es para {winner}! ¡La Copa Rojo no ha terminado!
+{home} versus {away}, set over! Even Red looks eager for the next one. => ¡{home} contra {away}, fin del set! Hasta Rojo tiene ganas del próximo.
+{winner} wins the set! Chin up, other side — the next round's right now! => ¡{winner} gana el set! ¡Arriba el ánimo los demás, que ya viene otro!
+
+# leaf · intSwitch
+{mon} steps back, {next} charges in! {reason}, nice and decisive! => ¡{mon} se retira y {next} entra a la carga! {reason}: ¡decidido y rápido!
+{next}, show 'em right away! {mon}, take five! => ¡{next}, demuéstraselo ya! {mon}, tómate un descanso.
+
+# blue · matchStart
+{home} versus {away}. Let's see who's thinking one move ahead. => {home} contra {away}. A ver quién piensa una jugada por delante.
+Neither {home} nor {away} could take me, but sure, I'll watch. => Ni {home} ni {away} podrían conmigo, pero bueno, los veré.
+
+# blue · derbyStart
+The {derby}, huh? Forget the power rankings. Heads work differently on a day like this. => El {derby}, ¿eh? Olvidaos de quién es más fuerte. En un día así se piensa distinto.
+{home} and {away} in the {derby}. First one to flinch loses. Got it? => {home} y {away} en el {derby}. Pierde quien dude primero. ¿Entendido?
+The {derby} record? Memorized it. Let's see if it flips today. => ¿El historial del {derby}? Me lo sé. A ver si hoy cambia.
+Can anyone read a move in this noise? That's what makes the {derby} fun. => ¿Puede alguien leer una jugada con este ruido? Eso es lo divertido del {derby}.
+
+# blue · leadIn
+{mon} up front? I can already see {club|poss} plan. => ¿{mon} de entrada? Ya le veo el plan a {club}.
+{club} with {mon}, huh? Not a bad opener. => {club} con {mon}, ¿eh? No es mal comienzo.
+
+# blue · crit
+See that? Timed for the crit. Getting it now? => ¿Has visto? Calculado para el crítico. ¿Lo vas pillando?
+I hate to admit it, but {mon} landed that {move} clean. => Me fastidia admitirlo, pero {mon} ha clavado ese {move}.
+A crit? {target} got careless. I saw it coming a mile away. => ¿Crítico? {target} se ha confiado. Lo veía venir de lejos.
+{move}, critical. Luck? No — skill. Got it? => {move}, crítico. ¿Suerte? No: talento. ¿Entendido?
+Hmph, {mon}. After a hit like that, I'll give you one. => Bah, {mon}. Después de un golpe así, te lo reconozco.
+
+# blue · superEffective
+{move} on {target}? Super effective. Textbook stuff. => ¿{move} contra {target}? Muy eficaz. De manual.
+That's straight off the type chart. At least {mon} knows the basics. => Sacado de la tabla de tipos. Al menos {mon} se sabe lo básico.
+Hit {target|poss} weakness with {move}. Same thing I'd do. => {move} a la debilidad de {target}. Lo mismo que haría yo.
+Super effective. {target}, ever heard of a type chart? It's basic stuff. => Muy eficaz. {target}, ¿te suena la tabla de tipos? Es lo básico.
+{mon} knows how to go for a weakness. I'd have done it a turn sooner. => {mon} sabe ir a por la debilidad. Yo lo habría hecho un turno antes.
+
+# blue · faint
+{target} is done. That's what you get for misreading the game. => {target} está fuera. Eso pasa por leer mal el partido.
+{target} goes down. Now let's see how they rebuild. => Cae {target}. A ver cómo se rehacen ahora.
+{target} is gone. Well, it lasted longer than I expected. => Adiós a {target}. Bueno, ha durado más de lo que esperaba.
+{club} lost {target}. This is where real skill shows. => {club} ha perdido a {target}. Aquí se ve quién vale de verdad.
+{target} is down. Know what that means? The game just tilted. => Cae {target}. ¿Sabes lo que significa? El partido acaba de inclinarse.
+
+# blue · miss
+Tch. {move|poss} accuracy is shaky. I wouldn't touch it. => Bah. {move} tiene mala Precisión. Yo ni lo tocaría.
+Missed. You gamble on the odds, you eat the loss. => Falla. Si apuestas a la suerte, te comes la pérdida.
+{mon} really thought that'd land? Way too optimistic. => ¿{mon} creía de verdad que eso iba a entrar? Demasiado optimismo.
+{target} dodged. Forgot about evasion, didn't you? => {target} lo ha esquivado. Te olvidaste de la Evasión, ¿verdad?
+Whiffed, {mon}. I'd have gone with a sure thing. => Al aire, {mon}. Yo habría ido a lo seguro.
+
+# blue · immune
+{move} was never going to work on {target}. You get it? => {move} nunca iba a funcionar contra {target}. ¿Lo pillas?
+No effect. Did {mon} even look at the matchup? => Sin efecto. ¿Ha mirado {mon} los tipos siquiera?
+{target} blocked it all. {mon} lost the mind game there. => {target} lo ha anulado todo. {mon} ha perdido el duelo mental.
+
+# blue · fail
+{move} failed. Use it without the setup, and that's what happens. => {move} ha fallado. Usarlo sin prepararlo acaba así.
+"But it failed." Back to basics, {mon}. => «Pero ha fallado». Vuelve a lo básico, {mon}.
+A failure. I'd have made a different play that turn. => Fallo. Yo habría hecho otra jugada en ese turno.
+
+# blue · troll
+{mon} is going rogue. That's not a strategy, that's a tantrum. => {mon} va por libre. Eso no es una estrategia, es una rabieta.
+What's {mon} doing? That club's got a management problem. => ¿Qué hace {mon}? Ese club tiene un problema de gestión.
+
+# blue · switch
+{mon} comes in. They've read the next move. => Entra {mon}. Han leído el próximo movimiento.
+{mon}, here? Hmph. {club} isn't completely clueless. => ¿{mon}, aquí? Bah. {club} no está tan perdido.
+Switching to {mon}? Hmph, I'd have done the same. => ¿Cambian a {mon}? Bah, yo habría hecho lo mismo.
+{club} switches. Too late — should've done it a turn ago. => {club} cambia. Tarde: había que hacerlo hace un turno.
+{mon} steps in. Now this might get interesting. => Entra {mon}. Ahora puede que se ponga interesante.
+
+# blue · intRead
+{mon} chose {move} on {reason}. Keeping up? => {mon} ha elegido {move}. Motivo: {reason}. ¿Me sigues?
+{reason}. That's thinking a step ahead. Hate to say it, but nice. => {reason}. Eso es pensar una jugada por delante. Me fastidia, pero bien.
+I'd have skipped {move}, but the {reason} call holds up. => Yo no habría usado {move}, pero el motivo se sostiene: {reason}.
+{reason}. I knew {move} was the answer ages ago. => {reason}. Yo ya sabía hace rato que la respuesta era {move}.
+{club|poss} {mon}, {move}. Hmph, not my level, but it can read a game. => {mon}, de {club}: {move}. Bah, no está a mi nivel, pero sabe leer el partido.
+
+# blue · matchEnd
+{winner} takes it. I'm out — smell ya later! => {winner} se lo lleva. Yo me largo, ¡chao!
+Fine, {winner}, you earned it. Come face me next. Smell ya later! => Vale, {winner}, te lo has ganado. El próximo, contra mí. ¡Chao!
+
+# blue · blocked
+{target} was always guarding there. {mon} didn't see it coming. => Estaba claro que {target} se iba a proteger. {mon} no lo vio venir.
+{move} into a guard? I'd have used that turn to set up. => ¿{move} contra una protección? Yo habría usado ese turno para prepararme.
+Hate to admit it, but {target|poss} guard was perfect. => Me fastidia admitirlo, pero la protección de {target} ha sido perfecta.
+
+# blue · setEnd
+{winner} takes this set. The Red Cup gets real from here. => {winner} se lleva el set. La Copa Rojo se pone seria a partir de aquí.
+{home} versus {away}, one set down. Let's see how the loser adjusts. => {home} contra {away}, un set menos. A ver cómo reacciona el que va perdiendo.
+
+# blue · intSwitch
+{mon} out, {next} in. {reason} — obvious, but right. => Fuera {mon}, dentro {next}. {reason}: evidente, pero correcto.
+They brought in {next} for {reason}. You following? => Han sacado a {next}. Motivo: {reason}. ¿Me sigues?
+{mon} is too good to throw away here. I'd have switched to {next} too. => {mon} vale demasiado para perderlo aquí. Yo también habría sacado a {next}.
+
+# gary · matchStart
+Hello, my lovely cheerleaders! {home} versus {away} starts now! => ¡Hola, mis queridas animadoras! ¡{home} contra {away} empieza ya!
+{home} against {away}… interesting. Let's see what they've got. => {home} contra {away}... Interesante. A ver qué tienen.
+Cheerleaders, let's hear it! {home} versus {away}, here we go! => ¡Animadoras, que se os oiga! ¡{home} contra {away}, allá vamos!
+
+# gary · derbyStart
+The {derby}! Tonight the crowd's watching their own club instead of me. Interesting. => ¡El {derby}! Esta noche el público mira a su club en vez de a mí. Interesante.
+{home} versus {away} in the {derby}! A rivalry is top-tier research material. => ¡{home} contra {away} en el {derby}! Una rivalidad es material de estudio de primera.
+The {derby} has a long history, but one match today can rewrite it. => El {derby} tiene mucha historia, pero un partido de hoy puede reescribirla.
+The air's different. In the {derby}, nerve shows before skill does. => El aire es otro. En el {derby} se notan antes los nervios que el talento.
+
+# gary · leadIn
+{club} leads with {mon}. A safe opener, I suppose. => {club} empieza con {mon}. Un comienzo seguro, supongo.
+{mon} takes the field. As a researcher, I'm curious about its form. => {mon} sale al campo. Como investigador, tengo curiosidad por su forma.
+{mon} up first! Might last five whole minutes against me. => ¡{mon} sale primero! Contra mí quizá aguantara cinco minutos.
+
+# gary · crit
+Ha! A crit! Now that's how it's done, {mon}! => ¡Ja! ¡Crítico! ¡Así se hace, {mon}!
+{move} right into {target|poss} weak spot! I'll clap for that. => ¡{move} justo en el punto débil de {target}! Eso merece un aplauso.
+A critical hit… fascinating. That angle's worth writing down. => Golpe crítico... Fascinante. Merece la pena anotar ese ángulo.
+A crit! {target}, you can't get careless in front of me. => ¡Crítico! {target}, delante de mí no puedes descuidarte.
+{move} lands a crit! Ha, look at the crowd go! => ¡{move} da un crítico! ¡Ja, mirad cómo está el público!
+
+# gary · superEffective
+Super effective! {move} found {target|poss} weakness. => ¡Muy eficaz! {move} ha encontrado la debilidad de {target}.
+Using {move} on {target}? Someone did their homework. => ¿{move} contra {target}? Alguien ha hecho los deberes.
+Super effective! {mon} is on fire today! => ¡Muy eficaz! ¡{mon} está que arde hoy!
+{target} couldn't even cover its matchups? Disappointing. => ¿{target} no ha sabido cubrir ni sus debilidades? Qué decepción.
+{move} pierced right through the weakness. Fascinating — I'll note that. => {move} ha atravesado la debilidad. Fascinante, tomo nota.
+
+# gary · faint
+{target} is out! Folded a little early, huh? => ¡{target} está fuera! Ha caído un poco pronto, ¿eh?
+{target} goes down! Hear that crowd? => ¡Cae {target}! ¿Oís al público?
+Rest up, {target}. I'll give you credit for hanging in there. => Descansa, {target}. Te reconozco el aguante.
+{club} lost {target}. So, who's next? => {club} ha perdido a {target}. ¿Y bien? ¿Quién es el siguiente?
+{target} goes down! Against me it'd have been even faster! => ¡Cae {target}! ¡Contra mí habría sido aún más rápido!
+
+# gary · miss
+Whoops, a miss. Gonna have to do better than that. => Uy, ha fallado. Habrá que hacerlo mejor.
+{mon|poss} {move} just sliced the air. What a shame. => {move} de {mon} solo ha cortado el aire. Una lástima.
+{target} dodged! Oh, nice footwork! => ¡{target} lo ha esquivado! ¡Vaya, qué buenos pies!
+{move} came up empty! That won't make anyone my rival. => ¡{move} se ha ido de vacío! Así nadie llega a ser mi rival.
+Easy, {mon}. Style comes from staying calm. => Calma, {mon}. El estilo nace de la tranquilidad.
+
+# gary · immune
+{target} didn't even flinch. {move} did nothing. => {target} ni se inmuta. {move} no ha hecho nada.
+No effect, huh? Interesting. The type chart never lies. => Sin efecto, ¿eh? Interesante. La tabla de tipos nunca miente.
+
+# gary · fail
+{move} failed? Well, that's embarrassing. => ¿{move} ha fallado? Vaya, qué vergüenza.
+Nice form, {mon}, but nothing happened. Total fail. => Buena postura, {mon}, pero no ha pasado nada. Fallo total.
+
+# gary · troll
+{mon} is not listening. Trouble back at the club? => {mon} no hace caso. ¿Problemas en el club?
+Ha! What is {mon} doing? That's a research subject right there. => ¡Ja! ¿Qué hace {mon}? Ahí hay un caso de estudio.
+
+# gary · switch
+{club} switches to {mon}. Interesting choice. => {club} cambia a {mon}. Interesante elección.
+{mon} enters! Now it's getting good. => ¡Entra {mon}! Ahora se pone bueno.
+Bringing out {mon} here? Not bad. Almost as sharp as me. => ¿Sacan aquí a {mon}? No está mal. Casi tan agudo como yo.
+Here comes {mon}! Go on, show me what you've got. => ¡Aquí viene {mon}! Venga, enséñame lo que tienes.
+{club} swaps out. Not bad timing, actually. => {club} hace un cambio. El momento no es malo, la verdad.
+
+# gary · intRead
+{mon} goes {move} — {reason}. It's got some brains. => {mon} va con {move}. {reason}: tiene cabeza.
+{reason}, huh? Fascinating. {mon} is sharper than it looks. => {reason}, ¿eh? Fascinante. {mon} es más listo de lo que parece.
+{mon} goes with {move}. {reason}… not bad at all. => {mon} va con {move}. {reason}... Nada mal.
+{reason}, hm. Speaking as a researcher, that's quite rational. => {reason}, hum. Como investigador, me parece bastante racional.
+{club|poss} {mon} picks {move}. Exactly what I predicted. => {mon}, de {club}, elige {move}. Justo lo que predije.
+
+# gary · matchEnd
+Match over! I'll give {winner} this one. => ¡Fin del partido! Esta se la concedo a {winner}.
+{winner} wins. Plenty of interesting data today. => Gana {winner}. Hoy ha habido muchos datos interesantes.
+That's it! Congrats, {winner}. I'd have finished sooner, of course. => ¡Se acabó! Enhorabuena, {winner}. Yo habría terminado antes, claro.
+
+# gary · blocked
+Ha, blocked! {target|poss} guard timing is top-notch. => ¡Ja, bloqueado! {target} se protege en el momento justo.
+{mon|poss} {move} bounced off the wall. I'd have seen that guard coming. => {move} de {mon} ha rebotado en el muro. Yo habría visto venir esa protección.
+Blocked by a guard… fascinating. {target} has some experience. => Parado por una protección... Fascinante. {target} tiene experiencia.
+
+# gary · setEnd
+This set's for {winner}! The Oak Cup is finally getting fun. => ¡El set es para {winner}! La Copa Oak por fin se pone divertida.
+{home} versus {away}, set over. Shall I predict the next one? => {home} contra {away}, fin del set. ¿Os predigo el próximo?
+{winner} pockets a set. But the real battle starts now! => {winner} se guarda un set. ¡Pero el combate de verdad empieza ahora!
+
+# gary · intSwitch
+Pulling {mon} for {next}? {reason}. Not bad. => ¿Retiran a {mon} por {next}? {reason}. No está mal.
+{next} takes the field! More my style than {mon}. => ¡{next} sale al campo! Es más de mi estilo que {mon}.
+
+# tracey · matchStart
+{home} versus {away}! My sketchbook's ready! => ¡{home} contra {away}! ¡Tengo listo el cuaderno de dibujo!
+{home} against {away} — I bet Professor Oak is watching too! => {home} contra {away}: ¡seguro que el profesor Oak también lo está viendo!
+
+# tracey · derbyStart
+The {derby}! Even the stands deserve a sketch today. => ¡El {derby}! Hoy hasta la grada merece un dibujo.
+{home} and {away} in the {derby} — both sides are already crouched lower than usual. => {home} y {away} en el {derby}: los dos están ya más agazapados que de costumbre.
+Professor Oak told me the {derby|poss} history. Seeing it live is something else. => El profesor Oak me contó la historia del {derby}. Verlo en directo es otra cosa.
+The tension's thick enough to draw. The {derby} — observation begins! => Hay tanta tensión que se podría dibujar. El {derby}: ¡empieza la observación!
+
+# tracey · leadIn
+{mon} looks a little stiff. Maybe some opening nerves. => A {mon} se le nota algo de rigidez. Quizá sean los nervios del comienzo.
+{club|poss} {mon} has really solid footing. => {mon}, de {club}, pisa con mucha firmeza.
+
+# tracey · crit
+It hit right where the guard dropped! => ¡Justo donde había bajado la guardia!
+{mon} shifted its weight forward right before {move}. That was aimed. => {mon} echó el peso hacia delante justo antes de {move}. Iba bien apuntado.
+A crit! {target|poss} landing was off, and that opened the gap. => ¡Crítico! {target} había caído mal y ahí se abrió el hueco.
+{move} came in at the perfect angle. I have to draw this one. => {move} ha entrado con el ángulo perfecto. Esto tengo que dibujarlo.
+{mon} steadied its breath, then struck precisely. Incredible focus. => {mon} reguló la respiración y golpeó con precisión. Qué concentración.
+
+# tracey · superEffective
+Let me take a closer look! {target} really flinched at {move}. => ¡Voy a mirarlo más de cerca! {target} se ha encogido con {move}.
+{move} goes right at {target|poss} weak type. => {move} va directo al tipo débil de {target}.
+Super effective! {target|poss} whole body shook. I'm sketching that! => ¡Muy eficaz! {target} ha temblado de arriba abajo. ¡Lo dibujo!
+{move}, super effective! {target|poss} face just froze. => ¡{move}, muy eficaz! A {target} se le ha helado la cara.
+{mon} seemed to know its opponent's type from the start. => {mon} parecía conocer el tipo de su rival desde el principio.
+Super effective! {target|poss} legs are trembling a little. Noting it. => ¡Muy eficaz! A {target} le tiemblan un poco las patas. Tomo nota.
+
+# tracey · faint
+{target|poss} legs gave out. It held on bravely. => A {target} le han fallado las fuerzas. Ha aguantado con valentía.
+{target} is down, but its breathing looks steady. No serious harm. => Cae {target}, pero respira con calma. No es nada grave.
+{club} has lost {target}. It stood tall to the very end. => {club} ha perdido a {target}. Ha plantado cara hasta el final.
+{target} is down. I'll be sure to put it in today's observation notes. => Cae {target}. Lo apuntaré en las notas de observación de hoy.
+Good work, {target}. I could see fatigue building in its legs. => Buen trabajo, {target}. Se le notaba el cansancio acumulado.
+
+# tracey · miss
+Did you see that sidestep? It read the attack. => ¿Habéis visto ese paso lateral? Ha leído el ataque.
+{mon|poss} eyes wavered during {move}. That's why it missed. => A {mon} le ha vacilado la mirada durante {move}. Por eso ha fallado.
+{move} is shaky to begin with. That was a risky pick. => {move} ya es impreciso de por sí. Era una elección arriesgada.
+{target} ducked just in time! Amazing reflexes. => ¡{target} se ha agachado justo a tiempo! ¡Qué reflejos!
+{mon} rushed and its stride went off. That's why it missed. => {mon} se ha precipitado y ha perdido el paso. Por eso ha fallado.
+
+# tracey · immune
+{target} didn't even react to {move}. => {target} ni ha reaccionado a {move}.
+Time for a closer look! Not a scratch on {target}. Fully blocked. => ¡A mirar de cerca! Ni un rasguño en {target}. Anulado por completo.
+{mon|poss} {move} had zero effect. I'm noting that down. => {move} de {mon} no ha tenido ningún efecto. Lo apunto.
+
+# tracey · fail
+{mon} tried {move}, but the conditions weren't right. => {mon} ha intentado {move}, pero no se daban las condiciones.
+{move} failed. The motion was right; the timing wasn't. => {move} ha fallado. El gesto era bueno; el momento, no.
+It failed. You can see {mon} is flustered. => Ha fallado. Se nota el desconcierto de {mon}.
+
+# tracey · troll
+Huh, {mon} won't look at its trainer. Something's bothering it. => Vaya, {mon} no quiere mirar a su entrenador. Algo le preocupa.
+That's no tactic. {mon} is clearly upset. => Eso no es una táctica. Está claro que {mon} está a disgusto.
+
+# tracey · switch
+In comes {mon}, standing tall and confident. => Entra {mon}, con la cabeza alta y mucha confianza.
+{club} switches to {mon}. Looks like they saw the next attack coming. => {club} cambia a {mon}. Parece que han visto venir el próximo ataque.
+Switching to {mon}. It's sizing up the foe as it comes in. => Cambian a {mon}. Estudia al rival mientras entra.
+{club} switches. They read the last Pokémon's fatigue exactly right. => {club} cambia. Han leído muy bien el cansancio del anterior.
+In comes {mon}! Light on its feet — looks in great shape. => ¡Entra {mon}! Pasos ligeros: parece estar en plena forma.
+
+# tracey · intRead
+Time to observe! {mon} chose {move} — that's {reason}. => ¡Hora de observar! {mon} ha elegido {move}. Motivo: {reason}.
+{mon} studied the foe for a while, then chose {move}. A {reason} call. => {mon} ha estudiado un rato al rival y ha elegido {move}. {reason}.
+{reason}! That belongs in Professor Oak's research notes! => ¡{reason}! ¡Eso tiene que ir a los apuntes del profesor Oak!
+{mon} went still right before {move}. {reason}, and a sign of real focus. => {mon} se quedó inmóvil justo antes de {move}. {reason}, y mucha concentración.
+{reason}. I'll diagram that in my sketchbook with arrows! => {reason}. ¡Lo dibujaré con flechas en mi cuaderno!
+{club|poss} {mon} picks {move}. Professor Oak would find this fascinating. => {mon}, de {club}, elige {move}. Al profesor Oak le parecería fascinante.
+
+# tracey · matchEnd
+Match over! {winner} gave me ten pages of sketches today! => ¡Fin del partido! ¡{winner} me ha dado hoy diez páginas de dibujos!
+{winner} wins! I've got to tell Professor Oak about this. => ¡Gana {winner}! Tengo que contárselo al profesor Oak.
+
+# tracey · blocked
+{target} curled up right before the hit. Perfect guarding posture. => {target} se ha encogido justo antes del golpe. Postura defensiva perfecta.
+{mon|poss} {move} bounced straight off the barrier. I'm sketching that. => {move} de {mon} ha rebotado en la barrera. Lo dibujo.
+{mon} stamped its foot after the block. Pretty frustrated, I think. => {mon} ha dado una patada al suelo tras el bloqueo. Creo que tiene rabia.
+
+# tracey · setEnd
+This set goes to {winner}! Time for a progress report to Professor Oak. => ¡El set es para {winner}! Toca informar al profesor Oak.
+{home} versus {away}, the Oak Cup set is over! Turning to a fresh sketchbook page. => {home} contra {away}, ¡fin del set en la Copa Oak! Paso a una página nueva.
+
+# tracey · intSwitch
+{mon} seemed a bit winded. Switching to {next} was {reason}. => A {mon} le faltaba un poco el aire. Entra {next}. Motivo: {reason}.
+{next} is staring the foe down on the way in. {reason} — I think it fits. => {next} entra mirando fijamente al rival. {reason}: creo que encaja.
+{mon} retreated calmly. That switch must have been planned. => {mon} se ha retirado con calma. Ese cambio debía de estar planeado.
+
+# iris · matchStart
+{home} versus {away}! I want some real power out there! => ¡{home} contra {away}! ¡Quiero ver fuerza de la buena!
+{home} and {away}, let's go! And Cilan, easy on the food talk! => ¡{home} y {away}, vamos! ¡Y tú, Millo, no te pases con la comida!
+Show me a battle as fierce as a dragon! {home} vs {away}, go! => ¡Quiero un combate feroz como un dragón! ¡{home} contra {away}, ya!
+
+# iris · derbyStart
+The {derby}! The air's as hot as a dragon's breath! => ¡El {derby}! ¡El aire quema como el aliento de un dragón!
+{home} versus {away} in the {derby}! Cilan, no food talk today! => ¡{home} contra {away} en el {derby}! ¡Millo, hoy nada de hablar de comida!
+The {derby|poss} history? Don't know it, but I can feel the power! => ¿La historia del {derby}? No la conozco, ¡pero noto la fuerza!
+Hear that crowd! The {derby} — both sides are going all out! => ¡Escuchad al público! El {derby}: ¡los dos van a ir a por todas!
+
+# iris · leadIn
+{club} starts with {mon}! Love the fire in those eyes! => ¡{club} empieza con {mon}! ¡Me encanta el fuego de esos ojos!
+Here comes {mon}! Would be even cooler as a Dragon, though. => ¡Aquí viene {mon}! Aunque si fuera un Dragón molaría más.
+{club} goes with {mon}! Hit hard right from the start! => ¡{club} va con {mon}! ¡Pega fuerte desde el principio!
+
+# iris · crit
+Whoa, a crit! Now that's real power! => ¡Hala, un crítico! ¡Eso sí que es fuerza!
+{mon|poss} {move} hit the sweet spot! That's battling! => ¡{move} de {mon} ha dado donde más duele! ¡Eso es combatir!
+{target} took a crit! Ouch… but so cool! => ¡{target} se ha llevado un crítico! Ay... ¡Pero cómo mola!
+A crit! {target} is totally wobbling! => ¡Crítico! ¡{target} se tambalea de mala manera!
+{move} hit the weak spot! Axew would be thrilled! => ¡{move} ha dado en el punto débil! ¡A Axew le encantaría!
+
+# iris · superEffective
+Super effective! {move} really got {target}! => ¡Muy eficaz! ¡{move} le ha dado de lleno a {target}!
+Straight for {target|poss} weakness! I like it! => ¡Directo a la debilidad de {target}! ¡Me gusta!
+Super effective! Don't let up, {mon}! => ¡Muy eficaz! ¡No aflojes, {mon}!
+{move}, boom! {target}, learn your matchups already! => ¡{move}, pum! ¡{target}, apréndete ya los tipos!
+{target} got shoved back by that weakness hit! Whoa, what power! => ¡Ese golpe ha hecho retroceder a {target}! ¡Hala, qué fuerza!
+
+# iris · faint
+{target} is down! At least it went down swinging! => ¡Cae {target}! ¡Al menos ha caído peleando!
+{target} is out! I felt the ground shake! => ¡{target} está fuera! ¡He notado temblar el suelo!
+{target} can't get up! Go on, Cilan, tell us how that tastes! => ¡{target} no se levanta! ¡Venga, Millo, cuéntanos a qué sabe eso!
+{club} loses {target}! Don't you dare lose heart! => ¡{club} pierde a {target}! ¡Ni se os ocurra desanimaros!
+{target} is down… it fought like a true dragon! => Cae {target}... ¡Ha luchado como un dragón de verdad!
+
+# iris · miss
+Ugh, it missed! You're such a kid! => ¡Uf, ha fallado! ¡Mira que eres cría!
+{mon}, {move} missed! Calm down already! => ¡{mon}, {move} ha fallado! ¡Tranquilízate de una vez!
+{move} missed! Cilan, is that 'undercooked' too? => ¡{move} ha fallado! Millo, ¿eso también está «poco hecho»?
+{target} dodged it! Did you learn that in the jungle? => ¡{target} lo ha esquivado! ¿Lo aprendió en la selva?
+A whiff! {mon}, power isn't everything, you know! => ¡Al aire! {mon}, ¡la fuerza no lo es todo!
+So close! {mon}, just charge straight in next time! => ¡Casi! {mon}, ¡la próxima vez ve de frente!
+
+# iris · immune
+{target} didn't feel a thing! {move} was useless! => ¡{target} no ha notado nada! ¡{move} no ha servido!
+{mon}, check the matchup! That did zero damage! => ¡{mon}, mira los tipos! ¡Eso ha hecho cero de daño!
+
+# iris · fail
+{move} failed?! What are you doing, {mon}?! => ¡¿{move} ha fallado?! ¡¿Pero qué haces, {mon}?!
+"But it failed"… Not even a baby dragon would mess that up! => «Pero ha fallado»... ¡Ni un dragón recién nacido falla eso!
+
+# iris · troll
+{mon}, are you sulking? You're such a kid! => {mon}, ¿te has enfurruñado? ¡Mira que eres cría!
+{mon} is doing its own thing! This is no time to goof off! => ¡{mon} va por su cuenta! ¡No es momento de hacer el tonto!
+
+# iris · switch
+{mon} comes in! Now it's a real fight! => ¡Entra {mon}! ¡Ahora sí que hay pelea!
+{club} brings out {mon}! This could change everything! => ¡{club} saca a {mon}! ¡Esto puede cambiarlo todo!
+That wasn't running away, right? Make it count, {mon}! => Eso no ha sido huir, ¿verdad? ¡Que se note, {mon}!
+{mon} is up! Don't be scared — charge right in! => ¡Le toca a {mon}! Sin miedo, ¡al ataque!
+{club} switches! Cilan, what flavor is that one? => ¡{club} cambia! Millo, ¿de qué sabor es ese?
+
+# iris · intRead
+{move} because of {reason}? I'd just hit it harder! => ¿{move}? ¿{reason}? ¡Yo pegaría más fuerte y ya está!
+{mon} thought about {reason}? Smarter than it looks! => ¿{reason}? ¿{mon} ha pensado en eso? ¡Es más listo de lo que parece!
+{mon} picks {move}! {reason}? Cilan, plain words, no food talk! => ¡{mon} elige {move}! ¿{reason}? ¡Millo, explícalo sin hablar de comida!
+{reason}? This battle is way brainier than I thought! => ¿{reason}? ¡Este combate tiene mucho más coco de lo que pensaba!
+{club|poss} {mon} goes with {move}! Bold like a dragon! => ¡{mon}, de {club}, va con {move}! ¡Valiente como un dragón!
+
+# iris · matchEnd
+It's over! {winner} won like a true dragon! => ¡Se acabó! ¡{winner} ha ganado como un dragón de verdad!
+{winner} wins! Cilan, that's skill, not flavor! => ¡Gana {winner}! ¡Millo, eso es talento, no sabor!
+That's the match! {winner} brought serious power today! => ¡Fin del partido! ¡{winner} ha traído muchísima fuerza hoy!
+
+# iris · blocked
+Ugh, blocked! {target}, quit hiding and fight! => ¡Uf, bloqueado! ¡{target}, deja de esconderte y pelea!
+{mon|poss} {move} got blocked! Hit harder next time! => ¡Han bloqueado {move} de {mon}! ¡La próxima, más fuerte!
+{target|poss} guard is solid… like dragon scales! => La defensa de {target} es dura... ¡como escamas de dragón!
+
+# iris · setEnd
+This set goes to {winner}! The Ketchum Cup isn't over yet! => ¡El set es para {winner}! ¡La Copa Ketchum no ha acabado!
+{home} versus {away}, set's done! Cilan, no food talk during the break! => ¡{home} contra {away}, fin del set! ¡Millo, en el descanso nada de comida!
+{winner} takes the set! Other side, get back up like a dragon! => ¡{winner} se lleva el set! Los demás, ¡arriba, como dragones!
+
+# iris · intSwitch
+Pulling {mon}? {reason} is fine, but I like a head-on fight! => ¿Quitan a {mon}? {reason}, vale, ¡pero a mí me gusta ir de frente!
+{next} is in! Now go in with some real power! => ¡Entra {next}! ¡Venga, con fuerza de verdad!
+
+# cilan · matchStart
+It's evaluation time! What flavors will {home} and {away} bring? => ¡Es la hora de la cata! ¿Qué sabores traerán {home} y {away}?
+{home} versus {away}. I can already catch the aroma from here. => {home} contra {away}. Desde aquí ya me llega el aroma.
+
+# cilan · derbyStart
+The {derby}! The tension has the deep aroma of a long-aged wine. => ¡El {derby}! Una tensión con el aroma profundo de un vino añejo.
+{home} and {away} in the {derby} — a vintage steeped in history. => {home} y {away} en el {derby}: una cosecha cargada de historia.
+The {derby} stands — two fan bases clashing like spice against bitterness. => La grada del {derby}: dos aficiones que chocan como el picante y el amargo.
+Pride is the seasoning in a rivalry. What flavor will the {derby} bring? => El orgullo es el aliño de una rivalidad. ¿A qué sabrá el {derby}?
+
+# cilan · leadIn
+{mon} up first… a crisp, refreshing opener. => {mon} de primero... Un entrante fresco y ligero.
+{club|poss} {mon} has a rich, well-aged color to it. => {mon}, de {club}, tiene un color intenso, bien madurado.
+
+# cilan · crit
+A crit! Bold, aged, perfectly balanced! => ¡Crítico! ¡Intenso, añejo, perfectamente equilibrado!
+{mon|poss} {move} has a sharp, spicy finish! => ¡{move} de {mon} deja un final picante!
+A crit! {target} looks like it bit into a fiery chili! => ¡Crítico! ¡{target} pone cara de haber mordido una guindilla!
+{move}, a critical! Like a steak seared to perfection. => ¡{move}, crítico! Como un filete sellado a la perfección.
+{mon} waited, then struck! The taste of true craftsmanship. => ¡{mon} ha esperado y ha golpeado! El sabor de un buen artesano.
+
+# cilan · superEffective
+{move} and {target} — a perfect pairing. Super effective! => {move} y {target}: maridaje perfecto. ¡Muy eficaz!
+Right on {target|poss} weak spot. Ah, a vintage {move}! => Justo en el punto débil de {target}. ¡Ah, un {move} de reserva!
+{mon} followed the type-chart recipe to the letter. => {mon} ha seguido al pie de la letra la receta de la tabla de tipos.
+{move} is the worst pairing for {target}. The flavors clash head-on. => {move} es el peor maridaje para {target}. Los sabores chocan de frente.
+Super effective! {mon}, that move had a rich, full bouquet. => ¡Muy eficaz! {mon}, ese movimiento tenía un aroma pleno.
+
+# cilan · faint
+That's it for {target}. Lovely to the very last sip. => Hasta aquí {target}. Delicioso hasta el último sorbo.
+{target} has fallen. Bitterness is part of battling, too. => {target} ha caído. El amargor también forma parte del combate.
+That's the end of {target|poss} course. Excellent right through dessert. => Se acabó el menú de {target}. Excelente hasta el postre.
+{club} has lost {target}. Like a table without its main course. => {club} ha perdido a {target}. Como una mesa sin plato principal.
+{target} has fallen. A battle as patient as a slow-simmered soup. => {target} ha caído. Un combate paciente, como un caldo a fuego lento.
+
+# cilan · miss
+Wonderful aroma, but rushed to the table. => Un aroma estupendo, pero servido con prisas.
+{mon} served up {move} without tasting it first. => {mon} ha servido {move} sin probarlo antes.
+{move} is a fickle ingredient. Very hard to handle. => {move} es un ingrediente caprichoso. Muy difícil de manejar.
+{target} dodged. The sauce missed the plate entirely. => {target} lo ha esquivado. La salsa no ha caído en el plato.
+A shame, {mon}. The heat was turned up too high. => Una lástima, {mon}. El fuego estaba demasiado alto.
+
+# cilan · immune
+{move} just doesn't pair with {target}. No flavor at all. => {move} no marida con {target}. No sabe a nada.
+Oh, {target} blocked it completely. An empty plate. => Oh, {target} lo ha anulado por completo. Un plato vacío.
+Wrong ingredient, {mon}. Not a drop of damage. => Ingrediente equivocado, {mon}. Ni una gota de daño.
+
+# cilan · fail
+{move} failed… like a dish left on the wrong heat. => {move} ha fallado... Como un plato con el fuego mal puesto.
+{mon} tried {move}, but the recipe steps were out of order. => {mon} ha intentado {move}, pero siguió la receta en mal orden.
+"But it failed"… It went cold before anyone could taste it. => «Pero ha fallado»... Se ha enfriado antes de poder probarlo.
+
+# cilan · troll
+{mon|poss} mood is sour today. It and the club just don't pair. => Hoy {mon} tiene el humor agrio. No marida con su club.
+Oh dear, {mon}! That's not on the menu! => ¡Ay, {mon}! ¡Eso no está en la carta!
+
+# cilan · switch
+{club} swaps to {mon}. A palate cleanser before the next course. => {club} cambia a {mon}. Un sorbete antes del siguiente plato.
+In comes {mon}! A fresh pour with a lively nose. => ¡Entra {mon}! Recién servido, con un aroma muy vivo.
+Switching to {mon}! The next dish is served. How exciting. => ¡Cambian a {mon}! Llega el siguiente plato. Qué emoción.
+{club} switches. They're rebalancing the flavors. => {club} cambia. Están reequilibrando los sabores.
+In comes {mon}! Warm and fresh, like bread out of the oven. => ¡Entra {mon}! Tierno y caliente, como pan recién hecho.
+
+# cilan · intRead
+It's evaluation time! {mon|poss} {move} has notes of {reason}. => ¡Es la hora de la cata! {move} de {mon} tiene notas de... {reason}.
+{move}, garnished with {reason}. A carefully calculated flavor. => {move}, con su guarnición: {reason}. Un sabor muy calculado.
+{mon} chose {move} through {reason}. A well-aged decision. => {mon} ha elegido {move}. {reason}: una decisión bien madurada.
+{reason} — a decision with lively acidity. {move}, a fine choice. => {reason}: una decisión con viva acidez. {move}, buena elección.
+{club|poss} {mon}, {move}. The touch of a chef who knows the ingredients. => {mon}, de {club}: {move}. La mano de un chef que conoce el producto.
+{mon} brings out {move}. {reason}, with a subtle lingering finish. => {mon} saca {move}. {reason}, con un final sutil y persistente.
+
+# cilan · matchEnd
+Victory to {winner}! A truly premium vintage of a battle. => ¡Victoria para {winner}! Un combate de auténtica gran reserva.
+Match over. {winner} leaves a long, lovely finish. => Fin del partido. {winner} nos deja un regusto largo y delicioso.
+
+# cilan · blocked
+{target} takes a beat behind its guard. Letting the flavor rest. => {target} se toma un respiro tras su defensa. Deja reposar el sabor.
+{mon|poss} {move} was like pouring sauce onto a lidded pot. => {move} de {mon} ha sido como echar salsa en una olla tapada.
+Blocked. {mon} picked the wrong moment to serve. => Bloqueado. {mon} no ha elegido buen momento para servir.
+
+# cilan · setEnd
+This set tastes of {winner}! The rest of the course is still to come. => ¡Este set sabe a {winner}! Aún queda el resto del menú.
+{home} versus {away}, set over. I can't wait for the Ketchum Cup's next pour. => {home} contra {away}, fin del set. Qué ganas del próximo plato de la Copa Ketchum.
+
+# cilan · intSwitch
+{next} in for {mon}. A switch seasoned with {reason}. => {next} por {mon}. Un cambio con su aliño: {reason}.
+{next} pairs far better with this foe. That's {reason}. => {next} marida mucho mejor con este rival. Motivo: {reason}.
+Letting {mon} cool for a while. Fine ingredients deserve care. => Dejan enfriar un rato a {mon}. Los buenos ingredientes piden mimo.
+
+# liko · matchStart
+{home} and {away} both seem a little nervous. Good luck, everyone! => Parece que {home} y {away} tienen algo de nervios. ¡Suerte a todos!
+{home} versus {away}… I want to see what's in their hearts. => {home} contra {away}... Quiero ver lo que llevan en el corazón.
+
+# liko · derbyStart
+The {derby}… I think the Pokémon know this day is special too. => El {derby}... Creo que los Pokémon también saben que hoy es especial.
+{home} and {away} in the {derby}. Both sides look at their trainers with trust. => {home} y {away} en el {derby}. Los dos miran a su entrenador con confianza.
+The heavier the {derby|poss} history, the lighter I hope their hearts stay. => Cuanto más pesa la historia del {derby}, más ligero espero que tengan el corazón.
+The crowd is loud. I hope the Pokémon don't get rattled by the {derby}. => Hay mucho ruido. Espero que el {derby} no altere a los Pokémon.
+
+# liko · leadIn
+{mon} is catching its breath. I think it's ready. => {mon} está tomando aire. Creo que ya puede empezar.
+{club|poss} {mon} glanced back at its trainer before stepping out. => {mon}, de {club}, ha mirado a su entrenador antes de salir.
+
+# liko · crit
+That crit… it trusted its trainer all the way in. => Ese crítico... Ha confiado en su entrenador hasta el final.
+{mon} put its whole heart into {move}. That's why it struck true. => {mon} ha puesto todo su corazón en {move}. Por eso ha dado en el blanco.
+A crit… {target} must have been so startled. => Un crítico... {target} se habrá llevado un buen susto.
+{move} reached the weak spot. There wasn't a trace of hesitation. => {move} ha llegado al punto débil. No había ni una pizca de duda.
+{mon|poss} eyes just changed. I think it found its confidence. => A {mon} le ha cambiado la mirada. Creo que ha ganado confianza.
+
+# liko · superEffective
+{move} is going to hurt {target} a lot… it's a weakness. => {move} le va a doler mucho a {target}... Es su debilidad.
+I think {mon} knew {target|poss} weakness all along. => Creo que {mon} conocía desde el principio la debilidad de {target}.
+Super effective. {target|poss} expression is starting to waver. => Muy eficaz. A {target} empieza a vacilarle el gesto.
+{mon} hit the weakness. But {target} hasn't given up yet. => {mon} ha dado en la debilidad. Pero {target} todavía no se rinde.
+{move} is super effective. I think {club} prepared a lot. => {move} es muy eficaz. Creo que {club} se ha preparado mucho.
+
+# liko · faint
+{target}… you held on so well. Get some good rest. => {target}... Qué bien has aguantado. Descansa mucho.
+{target} is down. It never gave up, right to the end. => Cae {target}. No se ha rendido en ningún momento.
+{club} has lost {target}. Its teammates will carry on for it. => {club} ha perdido a {target}. Sus compañeros seguirán por él.
+{target} has fallen… I think it was thinking of its friends to the end. => {target} ha caído... Creo que pensaba en sus amigos hasta el final.
+Thank you, {target}. Next time, I'm sure you'll be smiling. => Gracias, {target}. Seguro que la próxima vez sonreirás.
+
+# liko · miss
+Maybe it was a little too eager? => ¿Quizá le han podido las ganas?
+{move} isn't very accurate to begin with. You'll be okay, {mon}. => {move} ya es poco preciso de por sí. No pasa nada, {mon}.
+{mon} lost track of the foe for a moment. Its focus slipped. => {mon} ha perdido de vista al rival un momento. Se ha desconcentrado.
+{target} dodged. I think it read its opponent's intent first. => {target} lo ha esquivado. Creo que leyó antes la intención del rival.
+{mon} might be too tense. Its shoulders are stiff. => Quizá {mon} tenga demasiada tensión. Se le nota en los hombros.
+
+# liko · immune
+{move} just doesn't work on {target}. It's the matchup. => {move} no funciona contra {target}. Es cosa de los tipos.
+{target} blocked it well. Did it see that coming? => {target} lo ha parado bien. ¿Lo habrá visto venir?
+{mon} looks shaken… that did no damage at all. => Parece que {mon} está temblando... No ha hecho nada de daño.
+
+# liko · fail
+{move} failed. It just wasn't the right moment for it. => {move} ha fallado. No era el momento adecuado.
+{mon} looks a little down… it'll go better next time. => {mon} parece algo triste... La próxima vez irá mejor.
+"But it failed"… I don't think the conditions were met. => «Pero ha fallado»... Creo que no se daban las condiciones.
+
+# liko · troll
+{mon|poss} heart doesn't seem to be in it… I wonder what happened. => Parece que {mon} no tiene la cabeza aquí... ¿Qué le habrá pasado?
+{mon} isn't listening. Something has hurt its feelings. => {mon} no escucha. Algo ha herido sus sentimientos.
+
+# liko · switch
+{mon} is in. It has the look of someone protecting a friend. => Entra {mon}. Tiene la mirada de quien protege a un amigo.
+{club} switched to {mon}. They must have read the flow. => {club} ha cambiado a {mon}. Habrán leído cómo iba el combate.
+{mon} is out. A little nervous, maybe, but it'll be fine. => Sale {mon}. Quizá con algo de nervios, pero irá bien.
+{club} switched. I think they wanted to let their teammate rest. => {club} ha cambiado. Creo que querían dejar descansar a su compañero.
+They switched to {mon}. It's looking at the foe with steady eyes. => Han cambiado a {mon}. Mira al rival con ojos serenos.
+
+# liko · intRead
+{mon} chose {move}. I think it's because of {reason}. => {mon} ha elegido {move}. Creo que es por esto: {reason}.
+{reason}… {mon} was reading its opponent's heart. => {reason}... {mon} estaba leyendo el corazón de su rival.
+{move}, by {reason}. It was thinking the same thing as its trainer. => {move}. {reason}. Pensaba lo mismo que su entrenador.
+{mon} hesitated, then chose {move}. {reason} — I think that was right. => {mon} ha dudado y ha elegido {move}. {reason}: creo que ha hecho bien.
+{club|poss} {mon}, {move}… a choice that trusted its trainer's heart. => {mon}, de {club}: {move}... Ha confiado en el corazón de su entrenador.
+
+# liko · matchEnd
+{winner} wins. Battling isn't everything… but that was wonderful. => Gana {winner}. Combatir no lo es todo... pero ha sido maravilloso.
+"Battling isn't everything"… but congratulations, {winner}. => «Combatir no lo es todo»... pero enhorabuena, {winner}.
+
+# liko · blocked
+{target} must have sensed it coming. It braced itself early. => {target} lo habrá notado venir. Se ha protegido pronto.
+{mon} looks a little flustered… {move} never reached. => {mon} parece algo confuso... {move} no ha llegado.
+It was blocked. But {target} won't be able to keep guarding forever. => Lo ha bloqueado. Pero {target} no podrá protegerse siempre.
+
+# liko · setEnd
+This set belongs to {winner}. But no one's given up yet. => El set es para {winner}. Pero todavía no se ha rendido nadie.
+{home} versus {away}, the set is over. I'll keep watching this Next Cup match. => {home} contra {away}, fin del set. Seguiré con atención esta Copa Next.
+
+# liko · intSwitch
+{mon} looked tired. {next} stepped up in its place. => {mon} parecía cansado. {next} ha salido en su lugar.
+{reason}… I think {next} can fight more comfortably here. => {reason}... Creo que {next} puede combatir aquí con más comodidad.
+It feels like they want to protect {mon}. It's {reason}, but it's a kind switch too. => Es como si quisieran proteger a {mon}. {reason}, pero también es un cambio amable.
+
+# roy · matchStart
+Whoa! {home} versus {away}! The big adventure starts now! => ¡Hala! ¡{home} contra {away}! ¡Empieza la gran aventura!
+{home} or {away}, who's gonna win? My heart's pounding! => ¿Quién ganará, {home} o {away}? ¡Me late el corazón a mil!
+Generation champs face off! {home} vs {away}, let's go! => ¡Duelo de campeones de generación! ¡{home} contra {away}, vamos!
+
+# roy · derbyStart
+Whoa, the {derby}! The air's totally different — this is a real adventure! => ¡Hala, el {derby}! El ambiente es otro, ¡esto sí que es una aventura!
+{home} versus {away} in the {derby}! The floor's shaking from the crowd! => ¡{home} contra {away} en el {derby}! ¡El público hace temblar el suelo!
+I heard the {derby|poss} history! Today we get to watch it happen! => ¡Me han contado la historia del {derby}! ¡Y hoy la vemos en directo!
+My heart won't stop pounding! The {derby} — let's go! => ¡El corazón no me para! El {derby}: ¡vamos!
+
+# roy · leadIn
+{club} leads with {mon}! So cool! => ¡{club} empieza con {mon}! ¡Cómo mola!
+Here's {mon}! Feels like landing on a brand-new island! => ¡Aquí está {mon}! ¡Es como llegar a una isla nueva!
+{mon} goes first! You've totally got this! => ¡{mon} sale primero! ¡Seguro que puedes!
+
+# roy · crit
+Whoa, a crit! That was awesome! => ¡Hala, un crítico! ¡Ha sido una pasada!
+{mon|poss} {move}, dead on! Shine on, crystal of dreams! => ¡{move} de {mon}, en pleno blanco! ¡Brilla, cristal de los sueños!
+{target} took a crit! Did you hear that?! => ¡{target} se ha llevado un crítico! ¡¿Lo habéis oído?!
+A crit! {target} jumped right out of its skin! => ¡Crítico! ¡{target} ha pegado un bote del susto!
+{move}, a crit! Feels like finding treasure! => ¡{move}, crítico! ¡Es como encontrar un tesoro!
+{mon}, awesome! That was over in a blink! => ¡{mon}, qué pasada! ¡Ha sido visto y no visto!
+
+# roy · superEffective
+Super effective! {move} totally got {target}! => ¡Muy eficaz! ¡{move} le ha dado de lleno a {target}!
+Whoa, so that's {target|poss} weakness! Huge discovery! => ¡Hala, así que esa es la debilidad de {target}! ¡Menudo descubrimiento!
+Super effective, {mon}! Keep it rolling! => ¡Muy eficaz, {mon}! ¡Que no pare!
+{target} looks like it's really hurting! {move} is so strong! => ¡Parece que a {target} le ha dolido de verdad! ¡Qué fuerte es {move}!
+Super effective! {club} really studied the matchups! => ¡Muy eficaz! ¡{club} se ha estudiado bien los tipos!
+
+# roy · faint
+{target} is down! It gave everything it had! => ¡Cae {target}! ¡Lo ha dado todo!
+{target} is down! The tide's turned — shine on, crystal of dreams! => ¡Cae {target}! Esto ha cambiado: ¡brilla, cristal de los sueños!
+Aw, {target}… see you on the next adventure! => Jo, {target}... ¡Nos vemos en la próxima aventura!
+{club} loses {target}! But the adventure isn't over! => ¡{club} pierde a {target}! ¡Pero la aventura no ha acabado!
+{target}, great job! That was an amazing battle! => ¡{target}, buen trabajo! ¡Ha sido un combate increíble!
+{target} is down… whoa, this battle could go either way! => Cae {target}... ¡Hala, este combate puede ser de cualquiera!
+
+# roy · miss
+Aw, missed! Next one's gonna land! => ¡Jo, ha fallado! ¡El próximo entra!
+So close, {mon}! {move} just slipped past! => ¡Casi, {mon}! ¡{move} ha pasado rozando!
+{move} missed! It's fine, every adventure has stumbles! => ¡{move} ha fallado! ¡No pasa nada, en toda aventura hay tropiezos!
+So close, {mon}! You'll land it next turn for sure! => ¡Casi, {mon}! ¡El próximo turno acertarás seguro!
+
+# roy · immune
+Huh? {move} did nothing! {target} is so tough! => ¿Eh? ¡{move} no ha hecho nada! ¡Qué duro es {target}!
+{target} blocked it all! What's its secret? => ¡{target} lo ha anulado todo! ¿Cuál será su secreto?
+
+# roy · fail
+{mon|poss} {move} failed?! Wait, what happened? => ¡¿{move} de {mon} ha fallado?! Espera, ¿qué ha pasado?
+It failed, but that's okay, {mon}! Every adventure has slip-ups! => Ha fallado, ¡pero no pasa nada, {mon}! ¡En toda aventura hay resbalones!
+
+# roy · troll
+Huh? {mon}, do you wanna be somewhere else? => ¿Eh? {mon}, ¿preferirías estar en otra parte?
+{mon} is doing whatever it wants! Is it upset? => ¡{mon} hace lo que le da la gana! ¿Estará a disgusto?
+
+# roy · switch
+Switch! {mon}, time for a new adventure! => ¡Cambio! ¡{mon}, toca una nueva aventura!
+{club} calls in {mon}! Comeback time! => ¡{club} llama a {mon}! ¡Hora de remontar!
+{mon} is in! It's sparkling already! => ¡Entra {mon}! ¡Ya está brillando!
+In goes {mon}! A new companion joins the party! => ¡Sale {mon}! ¡Se une al grupo un nuevo compañero!
+{club} switches! Let's go, {mon}, hearts pounding! => ¡{club} cambia! ¡Vamos, {mon}, qué emoción!
+
+# roy · intRead
+{mon} went with {move}! {reason}? Liko, what's that mean? => ¡{mon} ha ido con {move}! ¿{reason}? Liko, ¿eso qué significa?
+{reason}?! {mon} is a total genius! => ¡¿{reason}?! ¡{mon} es un genio!
+{mon} goes for {move}! Because of {reason}? So cool! => ¡{mon} va con {move}! ¿{reason}? ¡Cómo mola!
+{reason}… Liko, I'm gonna try that next time! => {reason}... ¡Liko, la próxima vez lo pruebo yo!
+{club|poss} {mon} picks {move}! My heart's pounding! => ¡{mon}, de {club}, elige {move}! ¡Qué emoción!
+
+# roy · matchEnd
+It's over! {winner} was super, super awesome! => ¡Se acabó! ¡{winner} ha estado genial, genial!
+{winner} wins! I wanna battle right now! => ¡Gana {winner}! ¡Yo también quiero combatir ya!
+That's it! {winner} is today's adventure hero! => ¡Se acabó! ¡{winner} es el héroe de la aventura de hoy!
+
+# roy · blocked
+Huh? Blocked! {target|poss} guard is super sturdy! => ¿Eh? ¡Bloqueado! ¡La defensa de {target} es durísima!
+{mon|poss} {move} went bang and bounced off! So close! => ¡{move} de {mon} ha hecho pum y ha rebotado! ¡Por poco!
+Whoa, {target} blocked it right on time! Like a treasure shield! => ¡Hala, {target} lo ha parado justo a tiempo! ¡Como un escudo del tesoro!
+
+# roy · setEnd
+This set goes to {winner}! The Next Cup adventure isn't over! => ¡El set es para {winner}! ¡La aventura de la Copa Next no ha acabado!
+{home} versus {away}, set's done! Setting sail for the next island! => ¡{home} contra {away}, fin del set! ¡Zarpamos hacia la próxima isla!
+{winner} grabs the set! Whoa, I'm already pumped for the next one! => ¡{winner} se queda el set! ¡Hala, ya tengo ganas del próximo!
+
+# roy · intSwitch
+{mon} heads back and {next} launches in! {reason} — so cool! => ¡{mon} vuelve y {next} sale disparado! {reason}: ¡cómo mola!
+{next}, you're up! {mon}, go rest on the ship for a bit! => ¡{next}, te toca! ¡{mon}, descansa un rato en el barco!
+
+# becca · matchStart
+The Masters Cup! {home} versus {away}, two leagues' pride on the line! => ¡La Copa Masters! {home} contra {away}, ¡el orgullo de dos ligas en juego!
+{home} and {away}! Fans from across the sea have packed the stands! => ¡{home} y {away}! ¡Aficionados del otro lado del mar llenan la grada!
+Home league meets Paldea League! Will today's discovery come from {home} or {away}? => ¡Nuestra liga contra la Liga de Paldea! ¿El descubrimiento de hoy será {home} o {away}?
+
+# becca · derbyStart
+The {derby}! Meeting on the Masters Cup stage — the stands are already lit up! => ¡El {derby}! Verse en la Copa Masters... ¡La grada ya está ardiendo!
+{home} versus {away} in the {derby}! Even the other league's fans can feel this heat! => ¡{home} contra {away} en el {derby}! ¡Este calor lo nota hasta la afición de la otra liga!
+The {derby} is special on any stage! Let's start today's discovery! => ¡El {derby} es especial en cualquier escenario! ¡Empieza el descubrimiento de hoy!
+It's the {derby}! Fans of both leagues in one arena, goosebumps! => ¡Es el {derby}! Las aficiones de dos ligas en un mismo estadio, ¡qué escalofrío!
+
+# becca · leadIn
+{club} leads with {mon}! My finger's already pointing that way! => ¡{club} empieza con {mon}! ¡Mi dedo ya está señalando hacia allí!
+Here comes {mon}! A brand-new face for the other league's fans! => ¡Aquí viene {mon}! ¡Una cara nueva para la afición de la otra liga!
+{mon} leads off! {club} wants to shake the stands with the very first card! => ¡{mon} abre! ¡{club} quiere sacudir la grada con la primera carta!
+
+# becca · crit
+Ding! A crit! That's the Masters Cup for you! => ¡Din! ¡Crítico! ¡Así es la Copa Masters!
+{mon|poss} {move}, a crit! Both leagues' fans are on their feet at once! => ¡{move} de {mon}, crítico! ¡Las dos aficiones se levantan a la vez!
+A crit! {target} is reeling! Can you hear the stands? => ¡Crítico! ¡{target} se tambalea! ¿Oís la grada?
+{club} just lit up their league's pride with one crit! That was a flash! => ¡Con un solo crítico, {club} ha encendido el orgullo de su liga! ¡Menudo destello!
+Today's discovery! I never expected {mon|poss} {move} to land right there! => ¡El descubrimiento de hoy! ¡No me esperaba que {move} de {mon} diera ahí!
+
+# becca · superEffective
+Super effective! {move} went right through {target}! => ¡Muy eficaz! ¡{move} ha atravesado a {target}!
+{mon} nailed the matchup! Fans of either league have to admire that! => ¡{mon} ha clavado el emparejamiento! ¡Eso lo admira cualquier afición!
+{move} poked {target|poss} weakness dead on! My finger got there first! => ¡{move} ha pinchado la debilidad de {target}! ¡Mi dedo llegó antes!
+{club} is hammering weaknesses! They came prepared for a league showdown! => ¡{club} machaca las debilidades! ¡Venían preparados para el duelo de ligas!
+Huge! {mon|poss} {move} sent a wave through the stands! => ¡Tremendo! ¡{move} de {mon} ha levantado una ola en la grada!
+
+# becca · faint
+{target} is down! Half the stands cheer, half of them sigh! => ¡Cae {target}! ¡Media grada lo celebra y la otra media suspira!
+{target} is down! {club|poss} league pride just took a hit! => ¡Cae {target}! ¡Un golpe al orgullo de la liga de {club}!
+Huh? {target} already? The Masters Cup turns in an instant! => ¿Eh? ¿{target}, ya? ¡La Copa Masters cambia en un instante!
+That's it for {target}! You can hear {club|poss} fans applauding from afar! => ¡Hasta aquí {target}! ¡Se oye aplaudir de lejos a la afición de {club}!
+{target} goes down, but it left its name with the other league's fans too! => ¡Cae {target}, pero la afición de la otra liga recordará su nombre!
+
+# becca · miss
+Huh? It missed… the crowd went quiet. => ¿Eh? Ha fallado... La grada se ha quedado en silencio.
+{mon|poss} {move} missed! A question mark just popped over my head! => ¡{move} de {mon} ha fallado! ¡Me ha salido un signo de interrogación en la cabeza!
+{club}, a painful miss! In a league showdown, that one costs a lot! => ¡{club}, qué fallo tan doloroso! ¡En un duelo de ligas, eso sale caro!
+{target} slipped past it! You can tell which crowd just sighed! => ¡{target} lo ha esquivado! ¡Se nota qué afición ha suspirado!
+{move} missed! It's okay, {mon}, I'll wait for the next flash! => ¡{move} ha fallado! ¡No pasa nada, {mon}, espero el próximo destello!
+
+# becca · immune
+Wait, {move} did nothing! {target}, what's with that calm? => Un momento, ¡{move} no ha hecho nada! {target}, ¿y esa calma?
+No effect! {mon} still seems unfamiliar with the other league's foes! => ¡Sin efecto! ¡Parece que {mon} aún no conoce a los rivales de la otra liga!
+{move} is void against {target}! The stands are full of question marks! => ¡{move} no sirve contra {target}! ¡La grada está llena de interrogaciones!
+
+# becca · blocked
+Blocked! {target|poss} guard is solid as a wall! => ¡Bloqueado! ¡La defensa de {target} es un muro!
+{mon|poss} {move} bounced off the guard! Huh? That was read! => ¡{move} de {mon} ha rebotado en la protección! ¿Eh? ¡Se lo habían leído!
+{target} shut it right down! That's league-showdown reading! => ¡{target} lo ha parado en seco! ¡Esa lectura es de duelo de ligas!
+
+# becca · fail
+{move} failed! {mon}, the timing was just a touch off! => ¡{move} ha fallado! ¡{mon}, no era el momento por muy poco!
+Huh? It failed! {club}, the stands are murmuring! => ¿Eh? ¡Ha fallado! ¡{club}, se oyen murmullos en la grada!
+{mon|poss} {move} didn't go off! The Masters Cup stage must be nerve-wracking! => ¡{move} de {mon} no ha salido! ¡La Copa Masters debe de imponer!
+
+# becca · troll
+Wait, {mon}, what's that {move}? Question marks all over the stands! => Un momento, {mon}, ¿qué ha sido ese {move}? ¡Interrogaciones por toda la grada!
+{mon} is off on its own path! {club|poss} bench just froze! => ¡{mon} va por su camino! ¡El banquillo de {club} se ha quedado helado!
+Two leagues are watching… {mon}, now's not the time for that! => Os miran dos ligas... {mon}, ¡no es momento para eso!
+
+# becca · switch
+Switch! {club} brings out {mon}! Ding, I can see the plan! => ¡Cambio! ¡{club} saca a {mon}! ¡Din, ya veo el plan!
+{mon} is in! Could be a card the other league's fans have never seen! => ¡Entra {mon}! ¡Quizá una carta que la otra afición no ha visto nunca!
+{club} switches to {mon} right here! My finger's pointing on its own! => ¡{club} cambia a {mon} justo ahora! ¡Mi dedo señala solo!
+Switching in {mon}! The mood in the stands flipped at once! => ¡Entra {mon}! ¡El ambiente de la grada ha cambiado de golpe!
+Enter {mon}! {club} came to this league showdown with plenty of hidden cards! => ¡Sale {mon}! ¡{club} ha venido al duelo de ligas con muchas cartas escondidas!
+
+# becca · intRead
+{mon} picks {move}! {reason}… Willem, you'll explain that, right? => ¡{mon} elige {move}! {reason}... Willem, eso lo explicas tú, ¿no?
+{reason}! {mon}, that's a move both leagues' fans can appreciate! => ¡{reason}! ¡{mon}, esa jugada la entiende cualquier afición!
+{move}, chosen for {reason}! That pick was a flash! => ¡{move}! ¡{reason}! ¡Esa elección ha sido un destello!
+{club|poss} {mon} goes for {reason}! Putting that on my discovery list! => ¡{mon}, de {club}, lo tiene claro! {reason}. ¡A mi lista de descubrimientos!
+{reason}? {mon}, how did it see that? A question mark just popped up! => ¿{reason}? {mon}, ¿cómo lo ha visto? ¡Me ha salido una interrogación!
+
+# becca · intSwitch
+{mon} heads back and {next} steps in! {reason} — a flash of a switch! => ¡{mon} vuelve y entra {next}! {reason}: ¡un cambio con destello!
+{next} is out! {reason}… even the stands are nodding along! => ¡Sale {next}! {reason}... ¡Hasta la grada asiente!
+{next} in for {mon}! Huh? That switch surprised fans of both leagues! => ¡{next} por {mon}! ¿Eh? ¡Ese cambio ha sorprendido a las dos aficiones!
+
+# becca · setEnd
+This set goes to {winner}! {home} versus {away} isn't over yet! => ¡El set es para {winner}! ¡{home} contra {away} no ha acabado!
+{winner} takes the set! Both crowds are catching their breath! => ¡{winner} se lleva el set! ¡Las dos aficiones recuperan el aliento!
+Set over, {winner}! The battle of league pride rolls into the next set! => ¡Fin del set, {winner}! ¡El duelo de orgullos sigue en el próximo!
+
+# becca · matchEnd
+It's over! {winner} made their league's name shine on the Masters Cup stage! => ¡Se acabó! ¡{winner} ha hecho brillar a su liga en la Copa Masters!
+{winner} wins! {home} and {away}, applause from both leagues' fans! => ¡Gana {winner}! {home} y {away}, ¡os aplauden las aficiones de las dos ligas!
+{winner} takes it! Today's discovery… was this whole match! => ¡{winner} se lo lleva! El descubrimiento de hoy... ¡ha sido el partido entero!
+
+# willem · matchStart
+{home} versus {away}. A knockout of each league's top four — a thin data sample. => {home} contra {away}. Eliminatoria entre los cuatro mejores de cada liga: pocos datos.
+For cross-league matches, ranked records are the best reference. {home} and {away}, we begin. => Entre ligas, la mejor referencia son las clasificatorias. {home} y {away}, empezamos.
+I've adjusted my glasses twice already. {home} and {away} both sit at the top of the win-rate table. => Ya me he ajustado las gafas dos veces. {home} y {away} están en lo alto de la tabla.
+
+# willem · derbyStart
+The {derby}. A rivalry match inside the Masters Cup has almost no sample. => El {derby}. Casi no hay datos de un derbi dentro de la Copa Masters.
+{home} and {away} in the {derby}. Head-to-head history beats ranked data here. => {home} y {away} en el {derby}. Aquí el historial pesa más que las clasificatorias.
+The {derby|poss} variable is the crowd. Fans of both leagues are watching. => La variable del {derby} es el público. Lo ven las aficiones de dos ligas.
+The {derby}. Today's condition matters more than the head-to-head record. => El {derby}. El estado de hoy importa más que el historial.
+
+# willem · leadIn
+{club} leads with {mon}. A common lead pick in ranked. => {club} empieza con {mon}. Una apertura habitual en las clasificatorias.
+{mon} leads. Against another league, let's see if the usual data still holds. => Abre {mon}. A ver si los datos de siempre valen contra otra liga.
+{mon} opens. {club} seems to have calculated first-turn tempo odds. => {mon} sale primero. {club} parece haber calculado el ritmo del primer turno.
+
+# willem · crit
+Outside the crit odds, but the targeting was exact. => Fuera de lo probable, pero la puntería era exacta.
+{mon|poss} {move}, a crit. A single-digit probability just came up. => {move} de {mon}, crítico. Ha salido una probabilidad de un solo dígito.
+A crit. {target|poss} HP math just went out the window. Let me fix my glasses. => Crítico. Adiós a los cálculos de PS de {target}. Me ajusto las gafas.
+{club} just beat the expected value with a crit. In ranked, turns like this decide games. => {club} ha superado el valor esperado con un crítico. Turnos así deciden partidos.
+{move} landed a crit. Luck for {mon}, but the positioning followed the data. => {move}, crítico. Suerte para {mon}, pero la colocación seguía los datos.
+
+# willem · superEffective
+{move} is double damage on {target}. The matchup data played out exactly. => {move} hace el doble de daño a {target}. Los datos se han cumplido.
+Super effective. {mon} hit the weakness top-ranked players poke first. => Muy eficaz. {mon} ha ido a la debilidad que primero buscan los mejores.
+{club} confirmed the type edge. The type chart is the same across both leagues. => {club} confirma la ventaja. La tabla de tipos es la misma en las dos ligas.
+{move} hits {target|poss} weakness. One blow drops the HP expectation sharply. => {move} da en la debilidad de {target}. Los PS esperados caen en picado.
+A weakness hit. {mon|poss} move choice matches ranked usage data. => Golpe a la debilidad. La elección de {mon} coincide con los datos de uso.
+
+# willem · faint
+{target} is out. {club} must recalculate their odds with what's left. => {target} está fuera. {club} debe recalcular sus opciones con lo que queda.
+{target} goes down, two turns earlier than the HP projection. => Cae {target}, dos turnos antes de lo que indicaban los PS.
+Down. {club} may have underrated the other league's firepower slightly. => Cae. Quizá {club} infravaloró un poco la potencia de la otra liga.
+{target} is KO'd. In ranked, the switch order from here decides it. => {target}, KO. En las clasificatorias, decide el orden de los cambios desde aquí.
+{target} is out. Let me adjust my glasses and look at the remaining matchups. => {target} está fuera. Me ajusto las gafas y miro los emparejamientos que quedan.
+
+# willem · miss
+That's the 10% of a 90% move. Happens in ranked too. => Ese es el 10 % de un movimiento del 90 %. También pasa en las clasificatorias.
+{mon|poss} {move} missed. I wonder if accuracy factored into that call. => {move} de {mon} ha fallado. ¿Contaron con la Precisión al decidir?
+A miss. {target} gained a turn outside the expected value. => Fallo. {target} gana un turno que no estaba en los cálculos.
+{move} missed. {club}, low-accuracy moves always carry this tax. => {move} ha fallado. {club}, los movimientos poco precisos pagan ese impuesto.
+A miss. {mon} picked a high-variance option. Top-ranked players tend to avoid it. => Fallo. {mon} eligió una opción muy variable. Los mejores suelen evitarlas.
+
+# willem · immune
+{move} has no effect on {target}. Predictable from the type chart. => {move} no afecta a {target}. La tabla de tipos ya lo decía.
+No effect. {mon} seems to have lacked ability data on the other league's foe. => Sin efecto. A {mon} le faltaban datos de habilidades de la otra liga.
+{move} does zero. {club}, this turn goes down as a total loss. => {move} hace cero. {club}, este turno se apunta como pérdida total.
+
+# willem · blocked
+Blocked by {target|poss} guard. The most common read in ranked. => Lo para la protección de {target}. La lectura más común en las clasificatorias.
+{mon|poss} {move} is shut out. Factoring in a protect turn would have avoided that. => {move} de {mon}, anulado. Contar con un turno de protección lo habría evitado.
+Blocked. {target|poss} protect timing matches the data exactly. => Bloqueado. El momento en que se protege {target} coincide con los datos.
+
+# willem · fail
+{move} failed. The conditions weren't checked before the call. => {move} ha fallado. No se comprobaron las condiciones antes de decidir.
+{mon} failed. In ranked, one turn like this moves the rankings. => Fallo de {mon}. En las clasificatorias, un turno así mueve la tabla.
+A failure. {club} just spent a turn with zero expected value. => Fallo. {club} ha gastado un turno con valor esperado cero.
+
+# willem · troll
+{mon|poss} {move}… no data explains that. Looks like a sign of discontent. => {move} de {mon}... Ningún dato lo explica. Parece una señal de disgusto.
+{mon} broke from instructions. {club|poss} condition-management variable is showing. => {mon} no ha seguido las órdenes. {club} debe vigilar el estado de ánimo.
+Behavior outside any calculation. {mon}, ranked matches don't have turns like this. => Un comportamiento fuera de todo cálculo. {mon}, en las clasificatorias no hay turnos así.
+
+# willem · switch
+{club} switches to {mon}. A standard move to regain the type edge. => {club} cambia a {mon}. Lo habitual para recuperar la ventaja de tipo.
+{mon} comes in. That matches the ranked switch pattern. => Entra {mon}. Coincide con el patrón de cambios de las clasificatorias.
+A switch. {club} seems to have studied the other league's patterns in advance. => Cambio. {club} parece haber estudiado antes los patrones de la otra liga.
+{mon} enters. The card with the lowest expected damage taken. => Sale {mon}. La carta que menos daño espera recibir.
+{club} switches in {mon}. A move worth adjusting my glasses for. => {club} saca a {mon}. Una jugada por la que merece la pena ajustarse las gafas.
+
+# willem · intRead
+The data says it all. {mon|poss} {move}: {reason}. => Lo dicen los datos. {move} de {mon}: {reason}.
+{mon} picked {move}. The call: {reason}, a top-ranked pattern. => {mon} ha elegido {move}. Criterio: {reason}, propio de los mejores.
+{move}, for {reason}. {mon|poss} expected-value math is exact. => {move}. {reason}. {mon} calcula con exactitud el valor esperado.
+{club|poss} {mon} goes with {reason}. A call that works in either league. => {mon}, de {club}: {reason}. Una decisión válida en cualquier liga.
+{move}, the reason being {reason}. Same direction as the win-rate data. => {move}, y el motivo es: {reason}. En línea con los datos de victorias.
+
+# willem · intSwitch
+{mon} steps back for {next}. {reason} — a textbook switch. => {mon} deja su sitio a {next}. {reason}: un cambio de manual.
+{next} comes in for {reason}. Had {mon} stayed, the loss would have been steep. => Entra {next}. {reason}. Si {mon} se quedaba, la pérdida habría sido grande.
+{mon} out, {next} in. In ranked, this switch timing separates win rates. => Fuera {mon}, dentro {next}. En las clasificatorias, este cambio marca la diferencia.
+
+# willem · setEnd
+The set goes to {winner}. {home}, {away}, the data still leaves room for a turnaround. => El set es para {winner}. {home}, {away}: según los datos, aún cabe la remontada.
+{winner} takes the set. I'll recompute the odds for the remaining sets. => {winner} se lleva el set. Recalculo las probabilidades de los que quedan.
+Set over, {winner}. One more cross-league sample in the books. => Fin del set, {winner}. Un dato más entre ligas para el archivo.
+
+# willem · matchEnd
+Match over, {winner}. The data's prediction gets tested in the next round. => Fin del partido, {winner}. La predicción se pondrá a prueba en la próxima ronda.
+{winner} wins. {home} and {away}: no league gap showed in the numbers. => Gana {winner}. {home} y {away}: los números no muestran diferencia entre ligas.
+{winner} wins. A match worth adjusting my glasses for. => Gana {winner}. Un partido por el que mereció la pena ajustarse las gafas.
+
+# tate · matchStart
+Two sets of eyes can see a move ahead! We're Tate and Liza, and this is {home} versus {away} in the Interleague Doubles Cup! => ¡Cuatro ojos ven una jugada más allá! Somos Vito y Leti, y esto es {home} contra {away} en la Copa Interligas de dobles.
+{home} versus {away}! How will each pair work together? => ¡{home} contra {away}! ¿Cómo se entenderá cada pareja?
+Welcome to the Interleague Doubles Cup! Here come {home} and {away}. => ¡Bienvenidos a la Copa Interligas de dobles! Aquí llegan {home} y {away}.
+
+# tate · derbyStart
+It's the {derby}! {home} and {away} meet again in doubles. => ¡Es el {derby}! {home} y {away} vuelven a verse, ahora en dobles.
+{home} against {away}: the {derby}, Doubles Cup edition! => {home} contra {away}: ¡el {derby}, edición de dobles!
+It's the {derby}! Familiar opponents meet in pairs today. => ¡Es el {derby}! Viejos conocidos que hoy se miden por parejas.
+Who takes the {derby}? Let's get {home} and {away} under way! => ¿Quién se llevará el {derby}? ¡Que empiecen {home} y {away}!
+
+# tate · leadIn
+{home} lead with {homeLead}. {away} answer with {awayLead}! => {home} empieza con {homeLead}. ¡{away} responde con {awayLead}!
+{homeLead} against {awayLead}! All four are in position. => ¡{homeLead} contra {awayLead}! Los cuatro están en su sitio.
+{homeLead} for {home}, {awayLead} for {away}. Let's watch the opening turn. => {homeLead} con {home}, {awayLead} con {away}. Atentos al primer turno.
+
+# tate · crit
+A critical hit! Did you see that HP bar? => ¡Golpe crítico! ¿Habéis visto esa barra de PS?
+That struck a critical hit! What a blow. => ¡Eso ha sido un golpe crítico! Menudo impacto.
+{mon} lands a critical hit! => ¡{mon} da un golpe crítico!
+A crit! This turn just got busier. => ¡Crítico! Este turno se acaba de complicar.
+That one went straight through. Critical hit! => Ha entrado de lleno. ¡Golpe crítico!
+
+# tate · superEffective
+{move} is super effective! => ¡{move} es muy eficaz!
+That hit right where it hurts! => ¡Eso ha dado donde más duele!
+That attack found a type advantage. => Ese ataque ha encontrado ventaja de tipo.
+
+# tate · faint
+{target} goes down! Eyes on what happens to that slot. => ¡Cae {target}! Atentos a lo que pasa en ese puesto.
+One of them is out. That's it for {target}! => Uno menos. ¡Hasta aquí {target}!
+{target} of {club} is down! => ¡Cae {target}, de {club}!
+{target} has fainted. The momentum just shifted. => {target} se ha debilitado. Esto acaba de cambiar.
+{target} couldn't hang on! => ¡{target} no ha podido aguantar!
+
+# tate · miss
+Oh! The attack missed! => ¡Oh! ¡El ataque ha fallado!
+So close! {move} misses. => ¡Por poco! {move} falla.
+That attack missed. What happens next? => Ese ataque ha fallado. ¿Qué pasará ahora?
+Ah, that one hit thin air! => ¡Ah, ese solo le ha dado al aire!
+It missed! There's still action to watch this turn. => ¡Ha fallado! Pero en este turno aún queda acción.
+
+# tate · immune
+It looked like it connected, but there's no effect! => Parecía que le había dado, ¡pero no tiene efecto!
+It didn't work on that one! => ¡Con ese no ha funcionado!
+
+# tate · fail
+Oh, the move failed! => ¡Oh, el movimiento ha fallado!
+That play didn't come off. => Esa jugada no ha salido.
+
+# tate · troll
+{mon} has gone off script! => ¡{mon} se ha salido del guion!
+Oh no, {mon} lost the rhythm. => Oh, no, {mon} ha perdido el ritmo.
+
+# tate · switch
+{club} send in {mon}! => ¡{club} saca a {mon}!
+{mon} comes in off a switch! => ¡{mon} entra en un cambio!
+A new pairing: {mon} has come in! => Nueva pareja: ¡ha entrado {mon}!
+{club} have changed one slot. => {club} ha cambiado un puesto.
+
+# tate · blocked
+Blocked! The attack didn't get through. => ¡Bloqueado! El ataque no ha pasado.
+{target} held that attack off! => ¡{target} ha frenado ese ataque!
+Nicely blocked! Where will the next attack go? => ¡Bien parado! ¿Adónde irá el próximo ataque?
+
+# tate · setEnd
+{winner} take the set! => ¡{winner} se lleva el set!
+That's the set! This one goes to {winner}. => ¡Fin del set! Este es para {winner}.
+{winner} put a set on the board. => {winner} pone un set en el marcador.
+
+# tate · matchEnd
+That's the match! {winner} win! => ¡Fin del partido! ¡Gana {winner}!
+{winner} take the match. There wasn't a moment to look away! => {winner} se lleva el partido. ¡No se podía apartar la vista!
+The last set is done, and {winner} come out on top! => Se acabó el último set, ¡y {winner} sale ganando!
+
+# tate · tera
+{mon} Terastallizes! A flash of {type} light! => ¡{mon} se teracristaliza! ¡Un destello de luz de tipo {type}!
+A {type} Terastallization! All eyes on {mon}. => ¡Teracristalización de tipo {type}! Todos miran a {mon}.
+{mon} Terastallizes into the {type} type! => ¡{mon} se teracristaliza en tipo {type}!
+
+# tate · zmove
+A Z-Move! {mon} uses {move}, and the arena shakes! => ¡Movimiento Z! ¡{mon} usa {move} y el estadio tiembla!
+Wow, {mon} unleashes a Z-Move: {move}! => ¡Vaya, {mon} desata un movimiento Z: {move}!
+The Z-Move {move}! {mon} makes a big play here. => ¡El movimiento Z {move}! {mon} hace aquí una gran jugada.
+
+# tate · gmax
+Gigantamax! {mon} towers over the field. => ¡Gigamax! {mon} se alza sobre el campo.
+
+# tate · gmaxEnd
+Gigantamax has worn off. Back to the head-to-head. => Se ha pasado el Gigamax. Vuelta al cara a cara.
+
+# liza · matchStart
+Knowing what your partner is thinking is only the start. Watch how each pair shares the turn. => Saber qué piensa tu compañero es solo el principio. Fijaos en cómo se reparte el turno cada pareja.
+
+# liza · derbyStart
+Knowing your rival in the {derby} only gets you so far. Watch their partner, too. => Conocer a tu rival en el {derby} no basta. Vigilad también a su compañero.
+It's the {derby}. Let's see which slots the teams go after first. => Es el {derby}. A ver a qué puesto atacan primero.
+Familiar plays can turn up in the {derby}. Watch the second action, too. => En el {derby} pueden verse jugadas conocidas. Mirad también la segunda acción.
+Even in the {derby}, your first read is on your own partner. => Hasta en el {derby}, lo primero es leer a tu propio compañero.
+
+# liza · crit
+A critical hit can change the priorities for the rest of the turn. => Un golpe crítico puede cambiar las prioridades del resto del turno.
+That took more HP than expected. The next action matters even more. => Ha quitado más PS de lo esperado. La próxima acción importa aún más.
+The crit upset the balance. Keep an eye on the other slot. => El crítico ha roto el equilibrio. Ojo con el otro puesto.
+That crit gives them something to think about on the next switch. => Ese crítico les da que pensar para el próximo cambio.
+
+# liza · superEffective
+{target} had the worse matchup. Now its partner has to respond with it. => {target} tenía peor emparejamiento. Ahora le toca responder a su compañero.
+{move} found a weakness. => {move} ha encontrado una debilidad.
+That's super effective. Watch the HP in the slot that got hit. => Es muy eficaz. Atentos a los PS del puesto que ha recibido el golpe.
+A type advantage in one slot can shape the whole turn. => Una ventaja de tipo en un puesto puede marcar todo el turno.
+{mon} picked a good moment to hit that weakness. => {mon} ha elegido un buen momento para ir a esa debilidad.
+
+# liza · miss
+The miss puts more weight on the remaining actions. => El fallo da más peso a las acciones que quedan.
+When one move misses, the partner's ability to hold on matters more. => Cuando un movimiento falla, importa más que el compañero aguante.
+The turn now looks different. Let's see what comes next. => El turno se ve ahora de otra forma. A ver qué viene.
+It may be hard to rely on the same move right away. => Quizá cueste volver a confiar en el mismo movimiento.
+
+# liza · immune
+It has no effect on {target}. The other slot may be a different matchup. => No tiene efecto en {target}. El otro puesto puede ser distinto.
+That slot is immune. They can change the move or change the target. => Ese puesto es inmune. Pueden cambiar de movimiento o de objetivo.
+That had no effect. The remaining attacks matter more now. => No ha tenido efecto. Los ataques que quedan importan más.
+
+# liza · blocked
+{target} blocked it. Guarding one slot can give its partner time to act. => {target} lo ha bloqueado. Cubrir un puesto le da tiempo a su compañero.
+That block bought time. Let's watch the other slot. => Ese bloqueo ha ganado tiempo. Miremos el otro puesto.
+The attack was blocked. Next turn, the options open up again. => Ataque bloqueado. El próximo turno se abren otra vez las opciones.
+
+# liza · switch
+With {mon} in, {club} have a new pairing. Watch how the matchups change. => Con {mon}, {club} tiene nueva pareja. Fijaos en cómo cambian los emparejamientos.
+{club} are getting into position with a switch. => {club} se coloca con un cambio.
+How will {mon} work with the partner that stayed in? => ¿Cómo se entenderá {mon} con el compañero que sigue en el campo?
+Changing one slot can change how the pair supports each other. => Cambiar un puesto puede cambiar cómo se apoya la pareja.
+There's the switch. The next action may show why. => Ahí está el cambio. Quizá la próxima acción lo explique.
+
+# liza · intRead
+{mon} picks {move}, looking for {reason}. => {mon} elige {move}. Lo que busca: {reason}.
+{mon} went for {move}: {reason}. => {mon} ha ido con {move}: {reason}.
+{mon} chooses {move}. The read is {reason}. => {mon} elige {move}. Su lectura: {reason}.
+{reason}. That's what led {mon} to {move}. => {reason}. Eso ha llevado a {mon} a usar {move}.
+{mon} chose {move} for {reason}. Watch what its partner does as well. => {mon} ha elegido {move}. Motivo: {reason}. Mirad también qué hace su compañero.
+
+# liza · intSwitch
+{next} replaces {mon}: {reason}. => {next} sustituye a {mon}: {reason}.
+{club} are bringing in {next}. That's {reason}. => {club} saca a {next}. Motivo: {reason}.
+Out goes {mon}, in comes {next}: {reason}. => Sale {mon} y entra {next}: {reason}.
+
+# Copa Masters entre dos clubes de la misma liga
+The Masters Cup! {home} versus {away} — two clubs from the same league meet again on this stage! => ¡La Copa Masters! {home} contra {away}: ¡dos clubes de la misma liga se vuelven a ver en este escenario!
+{home} and {away}! Two sides we see every week in the league — but a Masters Cup crowd is something else! => ¡{home} y {away}! A los dos los vemos cada semana en la liga, ¡pero el público de la Copa Masters es otra cosa!
+A same-league clash! Will the surprise come from {home} or from {away}? => ¡Duelo entre equipos de la misma liga! ¿La sorpresa la dará {home} o {away}?
+{home} versus {away}, the {derby}! A derby on the Masters Cup stage — twice the heat! => ¡{home} contra {away}, el {derby}! Un derbi en la Copa Masters: ¡el doble de emoción!
+Today it's the {derby}! The derby we know from the league, now in the Masters Cup — chills! => ¡Hoy toca el {derby}! El derbi que conocemos de la liga, ahora en la Copa Masters. ¡Qué escalofríos!
+Here comes {mon}! A familiar face from the league, but tonight the stage is different! => ¡Aquí llega {mon}! Una cara conocida de la liga, ¡pero hoy el escenario es otro!
+{mon|poss} {move}, a critical hit! The whole arena is on its feet! => ¡{move} de {mon}, y es un golpe crítico! ¡Todo el estadio en pie!
+{club} seize the momentum with one critical hit! That was a flash! => ¡{club} se hace con el ritmo del partido con un solo crítico! ¡Ha sido un destello!
+{mon} gets the matchup right! Even against a side that knows them well, that deserves applause! => ¡{mon} acierta con el emparejamiento! Incluso contra un rival que le conoce bien, ¡eso merece un aplauso!
+{club} hit the weak spot clean! Prepared like it's the Masters Cup — because it is! => ¡{club} da de lleno en el punto débil! Se ha preparado como para una Copa Masters, ¡porque lo es!
+{target} is down! {club|poss} momentum just took a hit! => ¡{target} cae! ¡Buen golpe al impulso de {club}!
+{target} falls! But that's a name left on the Masters Cup stage! => ¡{target} cae! ¡Pero su nombre queda en la Copa Masters!
+No effect! {mon} knows this opponent well, yet that one got tangled! => ¡No hace efecto! {mon} conoce bien a este rival, ¡pero ahí se ha hecho un lío!
+{target} blocks it cold! Masters Cup-level reading! => ¡{target} lo bloquea en seco! ¡Una lectura a la altura de la Copa Masters!
+On the Masters Cup stage… {mon}, this is not the moment! => En plena Copa Masters… ¡{mon}, ahora no es el momento!
+In comes {mon}! A card we've seen in the league, but the timing is new! => ¡Entra {mon}! Una carta que ya hemos visto en la liga, ¡pero no en este momento!
+{mon} enters! {club} brought plenty of hidden cards for the Masters Cup! => ¡Entra {mon}! ¡{club} se ha traído muchas cartas escondidas a la Copa Masters!
+{reason}! {mon} — the whole arena saw that one coming! => ¡{reason}! {mon}, ¡eso lo ha visto venir todo el estadio!
+{next} for {mon}! Whoa — that switch stunned the stands! => ¡{next} por {mon}! Vaya, ¡ese cambio ha dejado muda a la grada!
+Set over, {winner}! The pride battle rolls on to the next set! => ¡Set para {winner}! ¡El duelo de orgullo sigue en el próximo!
+It's over! {winner} made their club's name shine on the Masters Cup stage! => ¡Se acabó! ¡{winner} ha hecho brillar el nombre de su club en la Copa Masters!
+{winner} win it! Applause for {home} and {away} alike! => ¡Gana {winner}! ¡Un aplauso para {home} y para {away}!
+{home} versus {away}. A knockout between same-league sides — plenty of data on each other. => {home} contra {away}. Eliminatoria entre equipos de la misma liga: los dos tienen muchos datos del otro.
+For a same-league tie the season's head-to-head is the baseline. {home} and {away}, we begin. => Entre equipos de la misma liga, la referencia son sus duelos de esta temporada. {home} y {away}, empezamos.
+The variable in the {derby} is the crowd. On the Masters Cup stage that variable only grows. => La variable del {derby} es el público. En la Copa Masters, esa variable no hace más que crecer.
+{mon} leads off. These sides know each other, so the existing data should hold. => Sale {mon}. Los dos equipos se conocen, así que los datos que tenemos deberían valer.
+{club} confirm the type edge. Familiar opponents, same type chart. => {club} confirma la ventaja de tipo. Rival conocido, misma tabla de tipos.
+Down. {club} seem to have slightly underrated a familiar opponent's firepower. => Debilitado. {club} parece haber subestimado un poco la pegada de un rival conocido.
+No effect. {mon} missed the ability data on an opponent they know. => No hace efecto. A {mon} se le ha escapado el dato de la habilidad de un rival al que conoce.
+A switch. {club} appear to have studied this season's head-to-head. => Cambio. Parece que {club} ha estudiado los duelos de esta temporada.
+{club|poss} {mon}: {reason}. A call that works on any stage. => {mon}, de {club}: {reason}. Una decisión que vale en cualquier escenario.
+Set over, {winner}. One more sample in the head-to-head. => Fin del set, para {winner}. Un dato más en sus duelos.
+{winner} take it. Between {home} and {away}, the numbers showed no gap in level. => Gana {winner}. Entre {home} y {away}, los números no muestran diferencia de nivel.

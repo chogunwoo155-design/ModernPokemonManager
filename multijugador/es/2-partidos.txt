@@ -1,0 +1,533 @@
+[match]
+playbackOptions: Opciones de reproducción
+sceneProgress: Escena {at} / {total}
+playbackProgress: Progreso del set
+logLatest: Última acción ↓
+noMatchInfo: No se encuentran los datos del partido.
+homeVs: En casa contra {opp}
+awayVs: Fuera contra {opp}
+importanceBadge: Importancia {stars} {label}
+later: Más tarde (cerrar)
+panelOpponent: Rival
+rowClub: Club
+rowLeague: Liga
+rowPosition: Posición
+positionValue: {pos}.º · {pts} pts
+rowTacticsStaff: Nuestro analista táctico
+revealOurs: Revela {count} de su convocatoria
+viewOppSquad: Ver plantilla rival
+openDetailTip: Ver detalles
+panelRevealed: Convocatoria rival conocida ({shown} / {size})
+revealedNote: Pokémon que inscribió primero (no indica su orden de salida)
+unknownYet: Aún no se sabe
+revealHint: Contrata un analista táctico para ver los primeros Pokémon que inscribió el rival (B: 1 · A: 2 · S: 3).
+recentTitle: Alineaciones recientes del rival (último partido) || Alineaciones recientes del rival (últimos {count} partidos)
+recentTitleAcademy: Alineaciones recientes del filial rival (último partido) || Alineaciones recientes del filial rival (últimos {count} partidos)
+noRecords: Sin registros.
+entryReplaced: Los Pokémon de tu convocatoria que no pueden jugar se sustituyen solos:
+entryReplacedBy: Juegan en su lugar:
+entryReplacedKeep: Tu convocatoria guardada no cambia; volverán a la alineación cuando estén disponibles.
+autofill: {count} hueco se completará solo al empezar el partido || {count} huecos se completarán solos al empezar el partido
+entryShort: No hay suficientes Pokémon disponibles: huecos vacíos {empty}; juegas con {n} de {size}.
+autofillPlanned:  (previstos: {names})
+megaStripped: En Muy difícil solo se permite una megaevolución por convocatoria, y la alineación automática añade otro Pokémon que puede megaevolucionar, así que {names} no lo hará en este partido. Para elegir quién megaevoluciona, completa tú los 6 huecos.
+resumeNote: Ya estabas viendo este partido ({count} set jugado). La convocatoria está bloqueada; puedes seguir donde lo dejaste. || Ya estabas viendo este partido ({count} sets jugados). La convocatoria está bloqueada; puedes seguir donde lo dejaste.
+inboxBlockedNote: Hay una decisión pendiente en el buzón y el partido no puede empezar. Resuélvela primero.
+entryAutoSaved: Los cambios se guardan al momento: es la misma convocatoria que en Club › Tácticas.
+entryAutoSavedAcademy: Los cambios se guardan al momento: es la misma convocatoria del filial que en Club › Tácticas.
+presetPickTip: Aplicar la plantilla {name}
+presetPickHint: Guarda o renombra las plantillas en Club › Tácticas.
+invalidEntry: La convocatoria no cumple las reglas. Mira los avisos de arriba. (Déjala vacía para usar la automática)
+btnQuick: Ir al resultado
+btnWatch: Ver partido
+btnResume: Seguir viendo
+startConfirmTitle: ¿Empezar el partido?
+startConfirmQuick: {match}: el partido se juega ahora y vas directamente al resultado.
+startConfirmWatch: {match}: el partido empieza ahora y lo ves.
+panelMatch: Partido
+noMatchToday: Hoy no hay ningún partido que jugar.
+setN: Set {n}
+scoreLine: Nosotros {mine} : {opp} Ellos
+skipTitle: Saltar el partido
+skipConfirm: Saltar y ver el resultado
+skipBody: Los sets que quedan se juegan solos con tu orden actual y vas al resultado. El resultado es el mismo en los dos casos.
+replayTitle: Repetición
+replaySetN: Repetir el set {n}
+replaySetNHelp: Vuelve a ver el set {n} y regresa después al set actual
+backToLiveSet: Volver al set {n}
+nextSet: Siguiente set
+lastSet: Era el último set.
+toResult: Al resultado
+backToResult: Volver al resultado
+backToResultHelp: Sale de la repetición y vuelve al resultado del partido.
+noReplay: No hay repetición guardada.
+matchLoadFail: No se pudo cargar el partido.
+toInbox: Ir al buzón
+setResultTitle: Resultado del set {n}
+setWon: Set ganado
+setLost: Set perdido
+setLeft: En pie {mine} : {opp} · {turns} turno || En pie {mine} : {opp} · {turns} turnos
+decisionAtN:  (decidido en el turno {n})
+setScore: Sets {mine} : {opp}
+btnFinish: Ver resultado del partido
+setOrderHint: Para el próximo set puedes cambiar el orden de salida y Fijar el orden, y meter a un suplente por un titular si llevaste alguno. Los objetos no se pueden cambiar.
+btnNextSet: Empezar el siguiente set
+panelCandidates: Candidatos ({count})
+sortHint: Haz clic en una cabecera para ordenar
+colName: Nombre
+colType: Tipo
+colCondition: Físico
+colStatus: Estado
+colItem: Objeto
+btnRemove: Quitar
+btnAdd: Añadir
+injuryDaysShort: {count} d
+injuryCapShort: Máx. {cap} % · {count} d
+panelLeadOrder: Orden de salida ({n} / {size}) — equipo y objetos bloqueados
+availablePlayers: Disponibles ({count})
+starterAddNamed: Añadir a {name} a los titulares
+speciesOnBench: Esa especie ya está en la suplencia.
+pickStarter: Titular
+pickSub: Suplente
+benchAddNamed: Añadir a {name} como suplente
+benchRemove: Quitar suplente
+benchRemoveNamed: Quitar a {name} de la suplencia
+benchPickFromList: Elige un suplente
+benchStarterPriority: Los titulares tienen prioridad. Estos suplentes no están disponibles en este partido: {names}.
+benchTitle: Suplentes {n} / {size} (opcional)
+benchNone: Sin suplentes: el partido se juega solo con la convocatoria.
+benchAdd: Añadir un suplente…
+benchNoOption: No se puede añadir ningún Pokémon (lesionado o de una especie ya convocada)
+benchHelp: Elige hasta dos suplentes antes del partido. El set 1 empieza con los titulares y los cambios se hacen entre sets. Los objetos no cambian en todo el partido.
+benchSwapTitle: Suplentes
+benchSwapPick: Cambiar por un titular…
+benchSwapWith: Cambiar a {name} por un titular
+benchSwapHelp: El titular que sale pasa a ser suplente.
+panelEntry: Convocatoria {n} / {size} (orden de salida)
+btnAuto: Alineación automática
+autoHelp: Completa una alineación válida con los Pokémon de mayor OVR
+btnClear: Vaciar
+slotEmpty: Vacío
+slotEmptyLead: Vacío (sale primero)
+slotAutoTag: (auto)
+slotAutoTip: Este hueco se completa solo al empezar el partido. Añade un Pokémon si prefieres otro.
+sulking: A disgusto en el club
+moveUp: Subir
+moveDown: Bajar
+orderHint: Cambia el orden con las flechas o arrastrando.
+entryHint: Cambia el orden arrastrando o con ▲▼. El n.º 1 sale primero. Si la dejas vacía, se completa sola al empezar el partido.
+sulkDlgTitle: Pokémon a disgusto en el club
+sulkDlgConfirm: Añadir igualmente
+sulkDlgBody: {name} está a disgusto en el club{reason}. En el partido puede retirarse sin motivo (sin respetar el orden) o usar movimientos inútiles. ¿Añadirlo igualmente?
+entryOk: ✔ La convocatoria cumple las reglas.
+fillAll: Completa los {count} huecos.
+panelTactics: Instrucciones del mánager
+lockOrder: Fijar el orden
+lockOrderFirst: Fijar el orden: primer equipo
+lockOrderAcademy: Fijar el orden: filial
+lockOrderFirstTip: Vale para los partidos del primer equipo: liga, copas, Copa Masters y amistosos.
+lockOrderAcademyTip: Vale solo para los partidos de liga del filial.
+lockOrderOnBadge: Orden fijado
+kindGrade: Grado de crecimiento
+kindEvolve: Evolución
+kindTwilight: Declive
+kindInjury: Lesión
+victory: ¡Victoria!
+defeat: Derrota…
+pointsGained: +{n} pts
+ticketIncome: Taquilla +{amount}
+derbyIncome: Ingresos por derbi +{amount}
+panelSets: Resultados por set
+thSet: Set
+thResult: Resultado
+thTurns: Turnos
+thLeft: En pie (nosotros : ellos)
+byDecision: Decidido en el turno {n}
+panelPerformance: Participación
+thSide: Equipo
+thMon: Pokémon
+thFieldTurns: Turnos en el campo
+thFainted: Debilitado
+thDamage: Daño causado
+koTip: Debilitados con un movimiento de ataque (no cuentan los caídos por habilidades, objetos o estados).
+sideMine: Nosotros
+sideOpp: Ellos
+mvpLine: KO {kos} · Daño causado {damage} · {turns} turnos en el campo
+mvpNoteMine: Más KO de nuestro equipo (si empatan, más daño causado).
+mvpNoteOpp: Más KO de su equipo (si empatan, más daño causado).
+panelGrowth: Crecimiento y cambios
+noChanges: No hay cambios destacables.
+btnReplay: Ver repetición
+turnN: Turno {n}
+turnEntry: Salida
+turnMax: máx. {n} turnos
+paused: En pausa
+btnPause: ⏸ Pausa
+btnPlay: ▶ Seguir
+ariaPause: Pausa
+ariaPlay: Seguir
+ariaSpeed: Velocidad
+skipTurn: Saltar turno
+skipTurnHelp: Salta la animación del turno actual
+skipSet: Saltar set
+skipSetHelp: Va al final de este set y muestra su resultado
+skipMatchHelp: Juega solos los sets que quedan (el resultado es el mismo)
+highlightsOnly: Solo lo destacado ({count})
+highlightsHelp: Solo KO, golpes críticos, evoluciones especiales, vuelcos de tipo, lecturas de INT 3, movimientos inútiles contra inmunes, gestos de disgusto y picos de daño
+damageNumbers: Cifras de daño
+damageNumbersHelp: Muestra el daño de cada golpe
+logOpen: Registro ▸
+logClosed: ◂ Registro
+logCollapse: Ocultar el registro
+logExpand: Mostrar el registro
+stBrn: QUE
+stPar: PAR
+stPsn: ENV
+stTox: GRV
+stSlp: DOR
+stFrz: CON
+dotsAria: Queda {count} Pokémon || Quedan {count} Pokémon
+chipSpecialEvo: Evolución especial
+chipGmax: Gigamax
+rpTeraHint: Tera {type}
+rankAcc: Pre
+rankEva: Eva
+rankAria: Cambios de características: {list}
+chipSulking: A disgusto: puede hacer de las suyas
+abilityOf: {name}:
+itemBarName: ¡{item}!
+fxCrit: ¡Golpe crítico!
+fxSuper: ¡Muy eficaz!
+fxResisted: Poco eficaz
+fxImmune: No le afecta
+fxMiss: ¡Falló!
+fxFail: ¡Sin efecto!
+fxStatAtk: Ataque
+fxStatDef: Defensa
+fxStatSpa: At. Esp.
+fxStatSpd: Def. Esp.
+fxStatSpe: Velocidad
+fxStatAcc: Precisión
+fxStatEva: Evasión
+biomeMarsh: Pantano
+biomeMeadow: Pradera
+biomeForest: Bosque
+biomeCity: Ciudad
+biomeBeach: Playa
+biomeRiver: Ribera
+biomeMountain: Montaña
+biomeDesert: Desierto
+biomePlains: Llanura del trueno
+biomeVolcano: Volcán
+biomeCave: Cueva
+biomeDeepsea: Fondo marino
+biomeSnow: Campo nevado
+biomeGraveyard: Cementerio
+biomeFactory: Fábrica
+biomeStadium: Estadio de la final
+biomeSpace: Espacio
+spectateLive: En directo
+spectateReplay: Repetición
+spectateIntro: Ya están las dos alineaciones. Verlo es opcional: si continúas, el partido se juega igual y la repetición queda en el Calendario.
+spectateReplayIntro: Este partido ya se ha jugado. Mira la repetición o ve directamente al resultado.
+spectateLineup: {team}: los seis titulares
+spectateOurClub: Nuestro club
+spectateMineLine: {count} Pokémon nuestro está en esta selección (titulares: {starting}) || {count} Pokémon nuestros están en esta selección (titulares: {starting})
+spectateStart: Ver
+spectateResultOnly: Solo el resultado
+spectateScore: {home} {h} : {a} {away}
+spectateSetLine: Set {n}: ganó {team} · {left} en pie · {turns} turnos
+spectateWinner: Gana {team}
+spectateResultTitle: Resultado final
+spectateSetEnd: {team} se lleva el set {n}
+spectateWatchAgain: Volver a ver
+spectatePendingNote: El resultado entra en la tabla cuando continúes.
+mSortLabel: Ordenar candidatos
+mSortDefault: Orden normal
+mEntryHint: Toca + para añadir y ▲▼ para ordenar. El n.º 1 sale primero. Si la dejas vacía, se completa sola al empezar el partido.
+mOrderHint: Cambia el orden con ▲▼.
+castLive: EN VIVO
+enterFullscreen: Pantalla completa
+exitFullscreen: Salir de pantalla completa
+castNoBroadcast: Esta liga no se retransmite en directo
+castIntFallback: {mon}: {reason}
+castCamAria: Cabina de comentaristas: {names}
+castReasonTypeCalc: ventaja de tipo
+castReasonRead: lectura del rival
+castReasonSureKo: KO seguro
+castReasonProtect: protección
+castReasonSetup: mejora de características
+castReasonStatus: ataque de estado
+castReasonRecover: recuperación
+castReasonOtherStatus: movimiento de estado
+castReasonMaxPower: potencia máxima
+castReasonRandom: elección al azar
+castReasonAvoidImmune: evitar la inmunidad
+castReasonAllImmune: sin movimientos eficaces
+castReasonStubborn: terquedad
+castReasonMatchupSwitch: cambio por emparejamiento
+castReasonDodgeKo: evitar un KO seguro
+oppLeadsTitle: Orden del rival en el set {n}
+oppLeadsHelp: El orden en que el rival sacó a sus Pokémon en el último set. Toca uno para ver detalles (no se muestran movimientos ni objetos).
+oppLeadKitHidden: No se muestran los movimientos ni el objeto del Pokémon rival.
+[battle]
+hlFaint: Debilitado
+hlCrit: Golpe crítico
+hlSpecialEvo: Evolución especial
+hlSwing: Vuelco del emparejamiento
+hlInt3: Decisión de INT 3
+hlImmuneWaste: Desperdiciado por inmunidad
+hlSulk: Gesto de disgusto
+hlBigRoll: Entre el 10 % de mayor daño
+stBrn: quemado
+stPar: paralizado
+stPsn: envenenado
+stTox: gravemente envenenado
+stSlp: dormido
+stFrz: congelado
+statAccuracy: precisión
+statEvasion: evasión
+statGeneric: características
+wxSandStart: ¡Se ha desatado una tormenta de arena!
+wxRainStart: ¡Ha empezado a llover!
+wxSunStart: ¡El sol brilla con fuerza!
+wxHailStart: ¡Ha empezado a granizar!
+wxSnowStart: ¡Ha empezado a nevar!
+wxHeavyRainStart: ¡Ha empezado a diluviar!
+wxHarshSunStart: ¡El sol abrasa con muchísima fuerza!
+wxWindsStart: ¡Unos vientos misteriosos protegen a los Pokémon de tipo Volador!
+wxSandEnd: La tormenta de arena ha amainado.
+wxRainEnd: Ha dejado de llover.
+wxSunEnd: El sol ha vuelto a brillar como siempre.
+wxHailEnd: Ha dejado de granizar.
+wxSnowEnd: Ha dejado de nevar.
+wxChanged: ¡Ha cambiado el tiempo!
+wxCleared: El tiempo ha vuelto a la normalidad.
+resPoison: ¡El veneno resta PS a {name}!
+resBurn: ¡{name} se resiente de las quemaduras!
+resSand: ¡La tormenta de arena zarandea a {name}!
+resHail: ¡El granizo golpea a {name}!
+resRecoil: ¡{name} también se ha hecho daño!
+resStealthRock: ¡Las piedras puntiagudas dañan a {name}!
+resSpikes: ¡Las púas dañan a {name}!
+resConfusion: ¡{name} está tan confuso que se hiere a sí mismo!
+resLeechSeed: ¡Las drenadoras restan PS a {name}!
+resCurse: ¡{name} sufre la maldición!
+resNightmare: ¡{name} está atrapado en una pesadilla!
+resGeneric: {name} ha recibido daño.
+resItem: ¡{name} se ha hecho daño con su objeto: {item}!
+resItemOf: ¡{name} se ha hecho daño con {item} de {holder}!
+terrElectric: ¡Una corriente eléctrica recorre el campo!
+terrGrassy: ¡El campo se ha cubierto de hierba!
+terrMisty: ¡Una niebla envuelve el campo!
+terrPsychic: ¡El campo se ha vuelto muy extraño!
+terrChanged: ¡El campo ha cambiado!
+terrEnd: El campo ha vuelto a la normalidad.
+sulkTurnsAway: {name} … (mira hacia otro lado)
+trollSwitchAway: [A disgusto] ¡{name} se marcha del campo sin motivo!
+trollPointlessMove: [A disgusto] {name} no se lo está tomando en serio…
+goMon: ¡Adelante, {name}!
+oppSentOut: ¡El rival saca a {name}!
+turnN: — Turno {n} —
+usedMove: ¡{name} ha usado {move}!
+moveOnly: ¡{move}!
+healed: ¡{name} ha recuperado PS!
+healedItem: ¡{name} ha recuperado algunos PS con {item}!
+fainted: ¡{name} se ha debilitado!
+illusionEnd: ¡La ilusión de {name} se ha desvanecido!
+crit: ¡Un golpe crítico!
+superEffective: ¡Es muy eficaz!
+notVeryEffective: No es muy eficaz…
+noEffectOn: No afecta a {name}…
+noEffect: No ha tenido efecto…
+missed: ¡El ataque ha fallado!
+failed: ¡Pero ha fallado!
+cantRecharge: ¡{name} necesita recuperar el aliento!
+cantPar: ¡{name} está paralizado y no se puede mover!
+cantSlp: {name} está dormido como un tronco.
+cantFrz: ¡{name} está congelado!
+cantMove: ¡{name} no se puede mover!
+cantFlinch: ¡{name} ha retrocedido y no puede moverse!
+cantAttract: ¡El enamoramiento impide moverse a {name}!
+cantTruant: ¡{name} está holgazaneando!
+cantTaunt: ¡{name} no puede usar ese movimiento tras la mofa!
+cantDisable: ¡El movimiento de {name} está anulado!
+missedHidden: ¡{name} ha esquivado el ataque!
+statusGot: ¡{name} está {status}!
+statusItem: ¡{name} está {status} por culpa de {item}!
+statusCured: ¡{name} se ha recuperado de su estado!
+boostNoHigher: ¡{stat} de {name} no puede subir más!
+boostNoLower: ¡{stat} de {name} no puede bajar más!
+boostSharply: ¡{stat} de {name} ha subido mucho!
+boostRose: ¡{stat} de {name} ha subido!
+boostHarshly: ¡{stat} de {name} ha bajado mucho!
+boostFell: ¡{stat} de {name} ha bajado!
+abilityShown: [{name}: {ability}]
+futureStart: ¡{name} ha previsto un ataque!
+futureStartDoom: ¡{name} ha dejado preparado Deseo Oculto!
+futureHit: ¡{name} ha recibido el ataque {move}!
+prepareSolar: ¡{name} ha absorbido luz!
+prepareSkyAttack: ¡Una luz intensa envuelve a {name}!
+prepareSkullBash: ¡{name} ha agachado la cabeza!
+prepareMeteorBeam: ¡{name} rebosa energía del espacio!
+prepareElectroShot: ¡{name} ha absorbido electricidad!
+prepareFly: ¡{name} ha volado muy alto!
+prepareBounce: ¡{name} ha dado un gran salto!
+prepareDig: ¡{name} se ha escondido bajo tierra!
+prepareDive: ¡{name} se ha sumergido!
+prepareVanish: ¡{name} ha desaparecido!
+prepareRazorWind: ¡{name} ha levantado un remolino!
+prepareFreezeShock: ¡Una luz gélida envuelve a {name}!
+prepareIceBurn: ¡Un aire gélido envuelve a {name}!
+prepareGeomancy: ¡{name} está absorbiendo energía!
+teamMine: tu equipo
+teamOpp: el equipo rival
+sideStealthRock: ¡Unas piedras puntiagudas flotan alrededor de {team}!
+sideStealthRockEnd: ¡Han desaparecido las piedras que rodeaban a {team}!
+sideSpikes: ¡El suelo que pisa {team} se ha llenado de púas!
+sideSpikesEnd: ¡Han desaparecido las púas que rodeaban a {team}!
+sideToxicSpikes: ¡El suelo que pisa {team} se ha llenado de púas tóxicas!
+sideToxicSpikesEnd: ¡Han desaparecido las púas tóxicas que rodeaban a {team}!
+sideStickyWeb: ¡Una red viscosa cubre el suelo que pisa {team}!
+sideStickyWebEnd: ¡Ha desaparecido la red viscosa que rodeaba a {team}!
+sideReflect: ¡Reflejo protege de los ataques físicos a {team}!
+sideReflectEnd: ¡Se ha acabado el Reflejo que protegía a {team}!
+sideLightScreen: ¡Pantalla de Luz protege de los ataques especiales a {team}!
+sideLightScreenEnd: ¡Se ha acabado la Pantalla de Luz que protegía a {team}!
+sideAuroraVeil: ¡Velo Aurora protege de los ataques físicos y especiales a {team}!
+sideAuroraVeilEnd: ¡Se ha acabado el Velo Aurora que protegía a {team}!
+sideTailwind: ¡Sopla viento a favor para {team}!
+sideTailwindEnd: ¡Ha dejado de soplar el viento a favor para {team}!
+sideSafeguard: ¡Un velo místico cubre a {team}!
+sideSafeguardEnd: ¡El velo místico ya no protege a {team}!
+sideMist: ¡La neblina envuelve a {team}!
+sideMistEnd: ¡La neblina ya no protege a {team}!
+sideGenericStart: ¡{effect} hace efecto en {team}!
+sideGenericEnd: ¡Se ha acabado {effect} en {team}!
+sideSwapped: ¡Los efectos de los dos lados del campo se han intercambiado!
+volSubstitute: ¡{name} ha creado un sustituto!
+volSubstituteHit: ¡El sustituto ha recibido el daño por {name}!
+volSubstituteEnd: ¡El sustituto de {name} ha desaparecido!
+volConfusion: ¡{name} está confuso!
+volConfusionNow: ¡{name} sigue confuso!
+volConfusionEnd: ¡{name} ya no está confuso!
+volLeechSeed: ¡Unas semillas han infectado a {name}!
+volTaunt: ¡{name} ha caído en la mofa!
+volTauntEnd: ¡{name} se ha librado de la mofa!
+volEncore: ¡{name} tiene que repetir su movimiento!
+volEncoreEnd: ¡{name} ya no tiene que repetir su movimiento!
+volDisable: ¡Se ha anulado {move} de {name}!
+volDisableEnd: ¡El movimiento de {name} ya no está anulado!
+volYawn: ¡{name} tiene sueño!
+volPerish: ¡La cuenta atrás de {name} baja a {n}!
+volCurse: ¡{source} sacrifica PS y maldice a {name}!
+volFocusEnergy: ¡{name} se está concentrando!
+volTorment: ¡{name} sufre el tormento!
+volTormentEnd: ¡{name} se ha librado del tormento!
+volIngrain: ¡{name} ha echado raíces!
+volAquaRing: ¡{name} se ha envuelto en un manto de agua!
+volAttract: ¡{name} se ha enamorado!
+volAttractEnd: ¡A {name} se le ha pasado el enamoramiento!
+volMagnetRise: ¡{name} levita con electromagnetismo!
+volMagnetRiseEnd: ¡Se ha acabado el electromagnetismo de {name}!
+volTypeChange: ¡{name} ha pasado a ser de tipo {type}!
+fieldTrickRoom: ¡{name} ha alterado las dimensiones!
+fieldTrickRoomEnd: ¡Las dimensiones han vuelto a la normalidad!
+fieldGravity: ¡La gravedad ha aumentado!
+fieldGravityEnd: ¡La gravedad ha vuelto a la normalidad!
+fieldMagicRoom: ¡En esta zona extraña los objetos pierden su efecto!
+fieldMagicRoomEnd: ¡Se ha acabado la Zona Mágica y los objetos vuelven a funcionar!
+fieldWonderRoom: ¡En esta zona extraña se intercambian Defensa y Def. Esp.!
+fieldWonderRoomEnd: ¡Se ha acabado la Zona Extraña; Defensa y Def. Esp. vuelven a la normalidad!
+stanceProtect: ¡{name} se ha protegido!
+stanceEndure: ¡{name} se prepara para aguantar!
+stanceDestinyBond: ¡{name} quiere llevarse por delante a su atacante!
+hitCount: ¡Ha recibido {n} golpes!
+condConfusion: Confuso
+condPerish: Cuenta {n}
+manualPick: Decisión propia
+coachCall: Decisión del entrenador
+prepareGeneric: ¡{name} está reuniendo energía!
+ateItem: ¡{name} se ha comido {item}!
+protected: ¡{name} se ha protegido!
+enduredItem: ¡{name} ha aguantado gracias a {item}!
+itemActivated: ¡{item} de {name} se ha activado!
+itemBalloonFloat: ¡{name} flota en el aire con {item}!
+itemBalloonPopped: ¡{item} de {name} ha estallado!
+itemWhiteHerb: ¡{name} ha recuperado sus características con {item}!
+itemMentalHerb: ¡{name} ha vuelto en sí gracias a {item}!
+itemPowerHerb: ¡{name} se ha cargado de energía con {item}!
+itemEjectButton: ¡{name} se retira por {item}!
+itemRedCard: ¡{name} ha sacado {item} a {target}!
+itemGem: ¡{item} ha reforzado {move}!
+itemQuickClaw: ¡{name} puede actuar antes gracias a {item}!
+itemProtected: ¡{item} protege a {name}!
+itemHeld: {name} lleva {item}.
+itemObtained: ¡{name} ha conseguido {item}!
+itemFrisked: ¡{name} ha cacheado a {target} y ha encontrado {item}!
+itemKnockedOff: ¡{holder} le ha tirado {item} a {name}!
+itemStoleAte: ¡{holder} le ha robado {item} a {name} y se lo ha comido!
+itemIncinerated: ¡{item} de {name} se ha quemado!
+itemCorroded: ¡{holder} ha corroído {item} de {name}!
+itemLost: ¡{name} ha perdido {item}!
+megaEvolvedMega: ¡{name} ha megaevolucionado!
+primalReverted: ¡{name} ha experimentado una regresión primigenia!
+megaEvolved: ¡{name} ha evolucionado de forma especial a {to}!
+ultraBurst: ¡Una luz intensa brota de {name}! ¡Ha recuperado su verdadero poder con el Ultraestallido!
+formeChangedAbility: ¡{name} se ha transformado en {to}!
+formeReverted: ¡{name} ha vuelto a su forma original!
+disguiseDecoy: ¡El disfraz ha hecho de señuelo!
+disguiseBusted: ¡El disfraz de {name} se ha roto!
+terastallized: ¡{name} se ha teracristalizado al tipo {type}!
+terastallizedStellar: ¡{name} se ha teracristalizado al tipo Astral!
+zMoveUsed: ¡{name} desata el movimiento Z {move}!
+gigantamaxed: ¡{name} se ha gigamaxizado!
+gigantamaxEnded: Se ha acabado el Gigamax de {name}.
+zStatusMoveName: {move} Z
+setEndHome: Fin del set (gana el local)
+setEndAway: Fin del set (gana el visitante)
+setEndNamed: Fin del set (gana {name})
+
+[gimmick]
+factorBadge: Factor Gigamax
+factorTip: Si el club tiene una Maximuñequera, activa Gigamax en un Pokémon que pueda usarlo. Se gigamaxiza al entrar (una vez por set).
+factorNoFormTip: Tiene el Factor Gigamax. Hace falta una forma de combate para usarlo.
+listMark: G
+listMarkTip: Tiene el Factor Gigamax
+togglesTitle: Recurso especial de combate
+gmaxLabel: Gigamax
+teraLabel: Teracristalización
+zLabel: Movimiento Z
+gmaxTip: Activado, este Pokémon se gigamaxiza en cuanto entra (una vez por set). Solo uno de los convocados puede tenerlo activado. Al empezar cada set solo se usa uno de los recursos activados: Gigamax > Teracristalización > Movimiento Z.
+teraTip: Activado, este Pokémon puede teracristalizarse; su INT decide cuándo (una vez por set). Solo uno de los convocados puede tenerlo activado. Al empezar cada set solo se usa uno de los recursos activados: Gigamax > Teracristalización > Movimiento Z. Si hay un convocado con Gigamax activado, nadie se teracristaliza en ese set.
+zNote: Movimiento Z: se activa al equipar un cristal Z (solo uno por convocatoria; hace falta una Pulsera Z).
+inactiveNote: Activado, pero ahora no se usa: {reason}
+turnedOn: {name}: {gimmick}, activado.
+turnedOff: {name}: {gimmick}, desactivado.
+whyGmaxOn: Tiene Gigamax activado: solo un recurso por Pokémon.
+whyTeraOn: Tiene la teracristalización activada: solo un recurso por Pokémon.
+errEquipZWhileOn: {name} tiene activado: {gimmick}. No puede llevar un cristal Z; desactívalo antes.
+errEquipMegaWhileOn: {name} tiene activado: {gimmick}. No puede llevar una megapiedra; desactívalo antes.
+dupGmax: {count} Pokémon tiene Gigamax activado: {names}. Déjalo solo en uno. || {count} Pokémon tienen Gigamax activado: {names}. Déjalo solo en uno.
+dupTera: {count} Pokémon tiene la teracristalización activada: {names}. Déjala solo en uno. || {count} Pokémon tienen la teracristalización activada: {names}. Déjala solo en uno.
+dupZ: {count} Pokémon lleva un cristal Z: {names}. Equípalo solo en uno. || {count} Pokémon llevan cristales Z: {names}. Equípalo solo en uno.
+megaHeldNote: Lleva una megapiedra: no puede usar Gigamax ni teracristalizarse.
+dropDuplicate: ese recurso ya está activado
+noOnGmax: Tienes una Maximuñequera, pero ningún Pokémon tiene Gigamax activado: actívalo en los detalles del Pokémon.
+noOnTera: Tienes un Orbe Teracristal, pero ningún Pokémon tiene la teracristalización activada: actívala en los detalles del Pokémon.
+noOnZ: Tienes una Pulsera Z, pero ningún Pokémon lleva un cristal Z: equípalo en los detalles del Pokémon.
+entryWillUse: Recurso de esta convocatoria: {gimmick} ({name}). Solo uno por set: Gigamax > Teracristalización > Movimiento Z.
+relatedZ: ★ Un cristal Z que puede usar uno de tus Pokémon
+
+[ai]
+gimmickLead: Recursos especiales (el primero): {move}
+
+[club]
+gimmickPolicy: Uso de recursos especiales
+policyAuto: Automático
+policyLead: El primero
+policyOff: No usar
+gimmickPolicyNeedsEquipment: Aún no hay equipamiento del club (Orbe Teracristal, Pulsera Z, Maximuñequera), así que por ahora no tiene efecto.
+
+[capture]
+screenshotSave: Guardar captura

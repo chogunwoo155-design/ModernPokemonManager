@@ -1,0 +1,1117 @@
+# Lo que dicen los agentes al negociar y en sus cartas.
+# Formato: frase inglesa del juego => frase española. Lo que va entre llaves se rellena solo: hay que dejarlo igual.
+
+# Nombres
+Pewter Agency => Agencia Pewter
+Cerulean Agency => Agencia Cerulean
+Vermilion Agency => Agencia Vermilion
+Celadon Agency => Agencia Celadon
+Fuchsia Agency => Agencia Fuchsia
+Saffron Agency => Agencia Saffron
+Cinnabar Agency => Agencia Cinnabar
+Viridian Agency => Agencia Viridian
+Violet Agency => Agencia Violet
+Azalea Agency => Agencia Azalea
+Goldenrod Agency => Agencia Goldenrod
+Ecruteak Agency => Agencia Ecruteak
+Cianwood Agency => Agencia Cianwood
+Olivine Agency => Agencia Olivine
+Mahogany Agency => Agencia Mahogany
+Blackthorn Agency => Agencia Blackthorn
+Kalos Agency => Agencia Kalos
+Galar Agency => Agencia Galar
+Lt. Surge => Teniente Surge
+Falkner => Pegaso
+Bugsy => Antón
+Whitney => Blanca
+Morty => Morti
+Chuck => Aníbal
+Jasmine => Yasmina
+Pryce => Fredo
+Clair => Débora
+Valerie => Valeria
+Piers => Nerio
+
+# brock · greeting
+Manager of {club}, I'm Brock. I handle {mon|poss} affairs. Take a seat. => Mánager de {club}, soy Brock. Llevo los asuntos de {mon}. Siéntate.
+Welcome to {agency}. {mon} is one of the ones I look after. => Te doy la bienvenida a {agency}. {mon} es uno de los que cuido.
+...{club}, is it. I haven't forgotten last time. Get to the point. => ...{club}, ¿eh? No he olvidado lo de la última vez. Ve al grano.
+Ah, the {club} manager! You I trust. {mon} will like this. => ¡Ah, mánager de {club}! De ti me fío. A {mon} le gustará esto.
+
+# brock · demand
+{mon} wants {wage|money} a season for {years} seasons. A number as solid as rock. => {mon} quiere {wage|money} por temporada, {years} temporadas. Una cifra firme como la roca.
+{years} seasons at {wage|money} a season. You can't raise one without a solid base. => {years} temporadas a {wage|money} cada una. Sin una base sólida no se puede criar a nadie.
+{wage|money}, {years} seasons. If you came to haggle, just go. => {wage|money}, {years} temporadas. Si vienes a regatear, ya te puedes ir.
+Since it's you: {wage|money} for {years} seasons and {mon} will go gladly. => Por ser tú: {wage|money} por {years} temporadas y {mon} irá con mucho gusto.
+
+# brock · counter
+That number is a sandcastle. {wage|money} for {years} seasons makes it rock. => Esa cifra es un castillo de arena. Con {wage|money} por {years} temporadas será roca.
+Let's pack it down a bit more. {wage|money} a season, {years} seasons. Well? => Vamos a compactarlo un poco más. {wage|money} por temporada, {years} temporadas. ¿Qué me dices?
+Wrong. {wage|money}, {years} seasons. No further ground. => No. {wage|money}, {years} temporadas. No cedo más terreno.
+I know your situation. {wage|money} for {years} seasons; I'll talk {mon} round. => Conozco tu situación. {wage|money} por {years} temporadas y yo convenzo a {mon}.
+
+# brock · insult
+Do you know what it costs to care for {mon}? That number is an insult. => ¿Sabes lo que cuesta cuidar de {mon}? Esa cifra es un insulto.
+{club}, you're trying to buy boulders at gravel prices. Think again. => {club}, quieres comprar rocas a precio de grava. Piénsalo otra vez.
+That's enough. I have nothing more to show {club}. => Ya basta. No tengo nada más que enseñarle a {club}.
+That's not like you. Don't say numbers like that in front of {mon}. => Eso no es propio de ti. No digas cifras así delante de {mon}.
+
+# brock · accept
+Good, we shake on it. Look after {mon}. My fee is {fee|money}. => Bien, trato hecho. Cuida de {mon}. Mi comisión es de {fee|money}.
+A contract as solid as rock. May {mon} grow well at {club}. => Un contrato sólido como la roca. Que {mon} crezca bien en {club}.
+...Agreed, then. If you neglect {mon}, I'll know. => ...De acuerdo, entonces. Si descuidas a {mon}, me enteraré.
+No worries with you. The fee is {fee|money}; I've shaved it a little. => Contigo no hay preocupación. La comisión es de {fee|money}; la he rebajado un poco.
+
+# brock · breakdown
+This is where it ends. I'll find {mon} another path. => Aquí se acaba. Le buscaré a {mon} otro camino.
+Even rock breaks sometimes. I'm closing the talk with {club}. => Hasta la roca se rompe a veces. Cierro las conversaciones con {club}.
+A waste of time. {club}, come prepared next time. => Una pérdida de tiempo. {club}, la próxima vez ven con los deberes hechos.
+A shame. It wasn't meant to be this time. See you again. => Una lástima. Esta vez no ha podido ser. Ya nos veremos.
+
+# brock · renewal
+{mon} has spent {years} good seasons at {club}. Shall we talk about what's next? => {mon} ha pasado {years} buenas temporadas en {club}. ¿Hablamos de lo que viene?
+A renewal. {mon} wants to put down roots here, like rock. => Una renovación. {mon} quiere echar raíces aquí, como la roca.
+It's {mon|poss} renewal, but honestly I can't see a reason to stay at {club}. => Toca renovar a {mon}, pero, sinceramente, no veo motivos para seguir en {club}.
+Let's go {years} more seasons. I trust {mon} and I trust you. => Sigamos {years} temporadas más. Me fío de {mon} y me fío de ti.
+
+# brock · recommend
+Manager of {club}, I've been looking after {mon}. Come see within {days} days. => Mánager de {club}, llevo tiempo cuidando de {mon}. Ven a verlo en {days} días.
+{mon} can be had for {wage|money} a season. I'll hold for {days} days. => {mon} sale por {wage|money} por temporada. Te lo guardo {days} días.
+...Business is business. {mon}, {days} days. That's all. => ...El negocio es el negocio. {mon}, {days} días. Eso es todo.
+You get first look. {mon} is a fine raw stone. I'll give you {days} days. => Eres la primera persona en verlo. {mon} es un buen diamante en bruto. Te doy {days} días.
+
+# brock · leakNews
+Word on {mon} reached {rival}. Even rocks have ears. => A {rival} le ha llegado algo sobre {mon}. Hasta las rocas oyen.
+{rival} asked about {mon}. I told them the truth. => {rival} preguntó por {mon}. Les dije la verdad.
+No reason to cling to {club}. {rival} wants {mon} too. => No hay por qué aferrarse a {club}. {rival} también quiere a {mon}.
+I let a little about {mon} slip to {rival}. {club} had better hurry. => Le he dejado caer a {rival} algo sobre {mon}. Más vale que {club} se dé prisa.
+
+# brock · tierUp
+Trust with {club} has firmed up to {tier}. Solid. => La confianza con {club} se afianza: {tier}. Firme.
+
+# brock · tierDown
+Things with {club} have fallen to {tier}. There's a crack. => La relación con {club} baja: {tier}. Hay una grieta.
+
+# misty · greeting
+Manager of {club}? I'm Misty. I'm handling {mon}. => ¿Mánager de {club}? Soy Misty. Yo me encargo de {mon}.
+This is {agency}. Nobody knows water Pokémon like I do. => Esto es {agency}. Nadie conoce los Pokémon de Agua como yo.
+You again. Let's talk properly this time. => Otra vez tú. A ver si esta vez hablamos en serio.
+Manager! I was waiting. {mon} is looking forward to this too. => ¡Hola, mánager! Te estaba esperando. A {mon} también le hacía ilusión.
+
+# misty · demand
+{mon} wants {wage|money} a season for {years} seasons. Gyarados-tier talent! => {mon} quiere {wage|money} por temporada, {years} temporadas. ¡Es talento de la talla de Gyarados!
+{years} seasons at {wage|money} a season. For my kid, that's a bargain. => {years} temporadas a {wage|money} cada una. Para lo que vale, es una ganga.
+{wage|money} a season, {years} seasons. Argue and we're done. => {wage|money} por temporada, {years} temporadas. Si discutes, lo dejamos.
+Because it's you: {wage|money} for {years} seasons. Keep it secret! => Por ser tú: {wage|money} por {years} temporadas. ¡No se lo digas a nadie!
+
+# misty · counter
+That much? You know how scary my kid gets when angry? I'll go to {wage|money}. => ¿Solo eso? ¿Sabes el miedo que dan los míos cuando se enfadan? Puedo llegar a {wage|money}.
+Hmm, for {years} seasons it has to be {wage|money} a season. Don't water it down. => Hum, por {years} temporadas tienen que ser {wage|money} cada una. No me lo agües.
+Are you kidding? {wage|money}, {years} seasons. Last offer. => ¿Es una broma? {wage|money}, {years} temporadas. Última oferta.
+Come on, just a bit more. {wage|money} for {years} seasons and I'll sign right away. => Venga, solo un poco más. {wage|money} por {years} temporadas y firmo ahora mismo.
+
+# misty · insult
+Did you just treat {mon} like a Magikarp? Now I'm really mad! => ¿Acabas de tratar a {mon} como a un Magikarp? ¡Ahora sí que me enfado!
+{club}, look at that number again. My kid's going to cry. => {club}, vuelve a mirar esa cifra. Se me va a echar a llorar.
+I knew it. {club} is always like this. => Lo sabía. {club} siempre igual.
+Manager, that was a slip, right? Tell me it was. {mon} is listening. => Mánager, ha sido un desliz, ¿verdad? Dime que sí. {mon} nos está oyendo.
+
+# misty · accept
+Deal. Take good care of {mon}! => Trato hecho. ¡Cuida bien de {mon}!
+Done! Don't forget my {fee|money} fee. May {mon} make a splash at {club}. => ¡Hecho! No olvides mi comisión de {fee|money}. ¡Que {mon} arrase en {club}!
+...Fine. It's a deal. Make {mon} cry and you'll hear from me. => ...Vale. Trato hecho. Como hagas llorar a {mon}, te las verás conmigo.
+That's my manager! Fee's {fee|money}; I took a little off. => ¡Así me gusta! La comisión es de {fee|money}; te he quitado un poco.
+
+# misty · breakdown
+I'm done. {mon} will swim better in another sea. => Se acabó. {mon} nadará mejor en otro mar.
+{club} and I don't click. I'm taking my kid and leaving. => {club} y yo no encajamos. Me llevo al mío y me voy.
+What a waste of time. {club}, there won't be a next time. => Qué pérdida de tiempo. {club}, no habrá próxima vez.
+Aw, not this time. It's not your fault, Manager. See you around. => Jo, esta vez no. No es culpa tuya. Ya nos veremos.
+
+# misty · renewal
+{mon|poss} renewal, right? I hear the {years} seasons at {club} went well. => La renovación de {mon}, ¿verdad? He oído que las {years} temporadas en {club} fueron bien.
+You want to keep my kid, don't you? Then show some sincerity. => Quieres que se quede contigo, ¿no? Pues demuéstramelo.
+Give me one reason {mon} should stay at {club}. => Dame un solo motivo para que {mon} siga en {club}.
+{years} more seasons? Sure, {mon} likes you too. => ¿{years} temporadas más? Claro, a {mon} también le gustas.
+
+# misty · recommend
+Manager, I've got a good {mon}. Call me within {days} days! => Mánager, tengo a {mon}, que es muy bueno. ¡Llámame en {days} días!
+{mon} for {wage|money} a season. After {days} days I'm sending it elsewhere. => {mon} por {wage|money} por temporada. A los {days} días me lo llevo a otro sitio.
+Just business. {mon}, {days} days. That's it. => Solo es negocio. {mon}, {days} días. Nada más.
+{club} hears it first. {mon} is the real thing. {days} days! => {club} se entera antes que nadie. {mon} vale de verdad. ¡{days} días!
+
+# misty · leakNews
+{rival} lit up hearing about {mon}. What now, Manager? => A {rival} se le iluminó la cara al oír hablar de {mon}. ¿Y ahora qué, mánager?
+I mentioned {mon} to {rival} too. Water flows, you know. => También le he hablado de {mon} a {rival}. El agua corre, ya sabes.
+I can't wait on {club} forever. If {rival} wants {mon}, off it goes. => No puedo esperar a {club} toda la vida. Si {rival} quiere a {mon}, allá que va.
+I let a little about {mon} slip to {rival}. {club}, you'd better hurry! => Le he dejado caer a {rival} algo sobre {mon}. ¡{club}, date prisa!
+
+# misty · tierUp
+We've reached {tier} with {club}. Not bad, Manager! => Relación con {club}: {tier}. ¡No está mal, mánager!
+
+# misty · tierDown
+Things with {club} dropped to {tier}. Hmph, disappointing. => La relación con {club} baja: {tier}. Hum, qué decepción.
+
+# ltsurge · greeting
+Hey, Manager! Surge here. I'm on {mon}. Straight to business! => ¡Hey, mánager! Soy Surge. Llevo a {mon}. ¡Al grano!
+{agency}, okay? You're the {club} manager, so skip the small talk. => {agency}, ¿okay? Llevas {club}, así que nada de charlas.
+...You again, {club}. Hope you came ready for a shock. => ...Otra vez {club}. Espero que vengas listo para el calambre.
+Hey, partner! Always happy to talk {mon}! => ¡Hey, socio! ¡Siempre es un placer hablar de {mon}!
+
+# ltsurge · demand
+{mon}: {wage|money} a season, {years} seasons. Short and sharp. Okay? => {mon}: {wage|money} por temporada, {years} temporadas. Corto y claro. ¿Okay?
+Simple ask. {years} seasons, {wage|money}. I don't drop the voltage! => Es sencillo. {years} temporadas, {wage|money}. ¡Yo no bajo el voltaje!
+{wage|money}, {years} seasons. Argue and it's a No, Manager. => {wage|money}, {years} temporadas. Si discutes, es un no, mánager.
+Discount just for you. {wage|money} for {years} seasons, okay? => Descuento solo para ti. {wage|money} por {years} temporadas, ¿okay?
+
+# ltsurge · counter
+No! That's a blackout. {wage|money} for {years} seasons and the lights come on. => ¡No! Eso es un apagón. Con {wage|money} por {years} temporadas se encienden las luces.
+Hey, bump it up. {wage|money} at {years} seasons. That's full power. => Hey, súbelo. {wage|money} y {years} temporadas. Eso es potencia máxima.
+Wrong. {wage|money}, {years} seasons. The next No is final. => No. {wage|money}, {years} temporadas. El próximo no es el definitivo.
+Okay, you're halfway there. {wage|money} for {years} seasons and I'll close it. => Okay, vas por la mitad. {wage|money} por {years} temporadas y lo cierro.
+
+# ltsurge · insult
+You call that a number? Say that to {mon} and you'll get zapped, Manager! => ¿A eso lo llamas cifra? ¡Díselo a {mon} y te llevas un chispazo, mánager!
+No, no, no! {club}, don't try to buy a power plant for the price of a battery. => ¡No, no y no! {club}, no intentes comprar una central a precio de pila.
+Typical {club}. I expected nothing. => Típico de {club}. No esperaba nada.
+Hey, partner. That was a mistake, right? Not in front of {mon}. => Hey, socio. Ha sido un error, ¿verdad? Delante de {mon}, no.
+
+# ltsurge · accept
+Okay, deal! Use {mon} well. Fee's {fee|money}, cash! => ¡Okay, trato hecho! Saca partido a {mon}. La comisión: {fee|money}, ¡al contado!
+Alright, signed! May {mon} shine bright at {club}. => ¡Muy bien, firmado! ¡Que {mon} brille en {club}!
+...Deal. Neglect {mon} and I'll come myself. => ...Hecho. Como descuides a {mon}, iré yo en persona.
+That's my partner! Fee's {fee|money}, knocked down. You know why. => ¡Ese es mi socio! Comisión de {fee|money}, rebajada. Ya sabes por qué.
+
+# ltsurge · breakdown
+That's it. I'll recharge {mon} somewhere else. => Se acabó. Recargaré a {mon} en otra parte.
+No deal. {club} and I are on different circuits. => No hay trato. {club} y yo vamos por circuitos distintos.
+Waste of time. {club}, don't come back. => Pérdida de tiempo. {club}, no vuelvas.
+Tch, not this time. Partner, let's nail it next time. => Bah, esta vez no. Socio, la próxima lo clavamos.
+
+# ltsurge · renewal
+Renewal, right? {mon} ran {years} good seasons at {club}. Next round! => Renovación, ¿no? {mon} ha hecho {years} buenas temporadas en {club}. ¡Siguiente asalto!
+Hey, Manager! Want to keep my soldier? Then raise the pay. => ¡Hey, mánager! ¿Quieres quedarte con mi soldado? Pues sube la paga.
+A reason for {mon} to stay at {club}? Honestly, No. => ¿Un motivo para que {mon} siga en {club}? Sinceramente, no.
+{years} more seasons! {mon} says it likes you. => ¡{years} temporadas más! {mon} dice que le gustas.
+
+# ltsurge · recommend
+Hey, Manager! Got a {mon} worth your while. Call within {days} days! => ¡Hey, mánager! Tengo a {mon}, que merece la pena. ¡Llama en {days} días!
+{mon} for {wage|money} a season. In {days} days it goes to someone else! => ¡{mon} por {wage|money} por temporada! ¡A los {days} días se va con otro!
+Business, so I'm telling you. {mon}, {days} days. Nothing more. => Es negocio, por eso te aviso. {mon}, {days} días. Nada más.
+{club} gets first dibs. {mon} is high voltage. {days} days! => {club} va primero. {mon} es alta tensión. ¡{days} días!
+
+# ltsurge · leakNews
+Told {rival} a bit about {mon}. Competition raises the voltage! => Le he contado a {rival} algo de {mon}. ¡La competencia sube el voltaje!
+{rival} asked about {mon}. I don't lie, Manager. => {rival} preguntó por {mon}. Yo no miento, mánager.
+Can't wait on {club}. I flyered {rival} about {mon} too. => No puedo esperar a {club}. También le he hablado de {mon} a {rival}.
+Let a little about {mon} slip to {rival}. {club}, move fast! => Le he dejado caer a {rival} algo sobre {mon}. ¡{club}, muévete!
+
+# ltsurge · tierUp
+{club}, trust level {tier}! Voltage up! => ¡{club}, confianza: {tier}! ¡Sube el voltaje!
+
+# ltsurge · tierDown
+{club}, down to {tier}. Blew a fuse. => {club}, la cosa baja: {tier}. Se ha fundido un fusible.
+
+# erika · greeting
+The manager of {club}. I'm Erika. I tend to {mon|poss} affairs. => Mánager de {club}, soy Erika. Yo atiendo los asuntos de {mon}.
+Welcome to {agency}... Have some tea and we'll talk slowly. => Te doy la bienvenida a {agency}... Toma un té y hablemos con calma.
+Manager of {club}... Last time's scent still lingers bitterly. => Mánager de {club}... El aroma de la última vez todavía amarga.
+A pleasant scent comes with you. {mon} has been waiting too. => Contigo llega un aroma agradable. {mon} también te esperaba.
+
+# erika · demand
+{mon} wants {wage|money} a season for {years} seasons. Flowers bloom in good soil. => {mon} quiere {wage|money} por temporada, {years} temporadas. Las flores necesitan buena tierra.
+{wage|money} over {years} seasons... I'd like it raised at a gentle pace. => {wage|money} durante {years} temporadas... Quiero que crezca a un ritmo tranquilo.
+{wage|money}, {years} seasons. Not one leaf comes off that number. => {wage|money}, {years} temporadas. A esa cifra no se le quita ni una hoja.
+For you... {wage|money} for {years} seasons will do. => Para ti... {wage|money} por {years} temporadas bastará.
+
+# erika · counter
+A bit dry, that offer. {wage|money} for {years} seasons would let the water flow. => Una oferta algo seca. Con {wage|money} por {years} temporadas correrá el agua.
+Hmm... How about {wage|money} a season, {years} seasons. Flowers that hurry wilt. => Hum... ¿Qué tal {wage|money} por temporada, {years} temporadas? Las flores con prisa se marchitan.
+No. {wage|money}, {years} seasons. I can't give more. => No. {wage|money}, {years} temporadas. No puedo ceder más.
+Then shall we settle neatly at {wage|money} for {years} seasons. => Entonces, dejémoslo en {wage|money} por {years} temporadas.
+
+# erika · insult
+...A number like that treats {mon} like a weed. => ...Una cifra así trata a {mon} como a una mala hierba.
+Manager of {club}, the scent has turned. Please compose it again. => Mánager de {club}, el aroma se ha estropeado. Vuelve a componerlo, por favor.
+{club} hasn't changed. Sigh... => {club} no ha cambiado. Ay...
+...That isn't like you. {mon} will be hurt. => ...Eso no es propio de ti. A {mon} le dolerá.
+
+# erika · accept
+Very well... Let {mon} bloom beautifully. The fee is {fee|money}. => Muy bien... Haz florecer a {mon}. La comisión es de {fee|money}.
+We have an agreement. {mon} will suit {club|poss} garden. => Tenemos un acuerdo. {mon} quedará muy bien en el jardín de {club}.
+...Agreed, then. Don't let {mon} wilt. => ...De acuerdo, entonces. No dejes que {mon} se marchite.
+It's always easy with you. The fee is {fee|money}; I've taken a little off. => Contigo siempre es fácil. La comisión es de {fee|money}; he quitado un poco.
+
+# erika · breakdown
+This is as far as it goes... I'll plant {mon} in another garden. => Hasta aquí hemos llegado... Plantaré a {mon} en otro jardín.
+The bond with {club} didn't bloom. A pity. => El vínculo con {club} no ha florecido. Qué pena.
+What a waste of time. {club}, don't come next spring. => Qué pérdida de tiempo. {club}, no vengas la próxima primavera.
+...It isn't that I'm sleepy. I truly am sorry. Until next time. => ...No es que tenga sueño. Lo siento de verdad. Hasta la próxima.
+
+# erika · renewal
+{mon|poss} renewal. I hear it grew well over {years} seasons at {club}. => La renovación de {mon}. Dicen que ha crecido bien en {years} temporadas en {club}.
+If it isn't time to repot... let me hear your terms. => Si aún no toca cambiarlo de maceta... Dime tus condiciones.
+I can't see a reason for {mon} to remain at {club}. => No veo motivos para que {mon} siga en {club}.
+{years} more seasons... Good. {mon} likes this soil too. => {years} temporadas más... Bien. A {mon} también le gusta esta tierra.
+
+# erika · recommend
+Manager of {club}, I have a nicely grown {mon}. Drop by within {days} days. => Mánager de {club}, tengo a {mon}, que ha crecido muy bien. Pásate en {days} días.
+{mon} for {wage|money} a season... In {days} days I'll plant it elsewhere. => {mon} por {wage|money} por temporada... A los {days} días lo plantaré en otro sitio.
+...Only because it's business. {mon}, {days} days. => ...Solo porque es negocio. {mon}, {days} días.
+{club} sees it first. {mon} has a lovely scent. I'll give you {days} days. => {club} lo ve antes que nadie. {mon} tiene un aroma precioso. Te doy {days} días.
+
+# erika · leakNews
+{mon|poss} scent drifted to {rival}. One can't stop the wind. => El aroma de {mon} ha llegado hasta {rival}. El viento no se puede parar.
+{rival} asked about {mon}... I answered quietly. => {rival} preguntó por {mon}... Respondí en voz baja.
+I won't wait only on {club}. {rival} is looking at {mon} too. => No esperaré solo a {club}. {rival} también se fija en {mon}.
+I let a little about {mon} slip to {rival}. {club}, come before the flower falls. => Le he dejado caer a {rival} algo sobre {mon}. {club}, ven antes de que caiga la flor.
+
+# erika · tierUp
+Things with {club} have bloomed to {tier}. A lovely scent. => La relación con {club} florece: {tier}. Qué buen aroma.
+
+# erika · tierDown
+Things with {club} have wilted to {tier}... It needs watering. => La relación con {club} se marchita: {tier}... Hay que regarla.
+
+# koga · greeting
+...The {club} manager. Koga. {mon|poss} agent. => ...Mánager de {club}. Koga. Agente de {mon}.
+{agency}. Few words. Slow poison. => {agency}. Pocas palabras. Veneno lento.
+...{club}. I saw through the smoke. Your tricks. => ...{club}. Vi a través del humo. Tus trucos.
+...You came. {mon} trusts you. So do I. => ...Has venido. {mon} confía en ti. Yo también.
+
+# koga · demand
+{mon}. {wage|money} a season. {years} seasons. That's all. => {mon}. {wage|money} por temporada. {years} temporadas. Eso es todo.
+...{years} seasons, {wage|money}. A number that seeps in like poison. => ...{years} temporadas, {wage|money}. Una cifra que cala como el veneno.
+{wage|money}. {years} seasons. No bargaining. => {wage|money}. {years} temporadas. Sin regateos.
+For you... {wage|money}, {years} seasons. An antidote. => Para ti... {wage|money}, {years} temporadas. Un antídoto.
+
+# koga · counter
+...You missed. {wage|money}, {years} seasons. Throw again. => ...Has fallado. {wage|money}, {years} temporadas. Lanza otra vez.
+In the smoke I saw one answer. {wage|money} for {years} seasons. => En el humo vi una sola respuesta. {wage|money} por {years} temporadas.
+...The last shuriken. {wage|money}, {years} seasons. => ...El último shuriken. {wage|money}, {years} temporadas.
+Because it's you, I'll show my hand. {wage|money}, {years} seasons, and we close. => Por ser tú, enseño mis cartas. {wage|money}, {years} temporadas y cerramos.
+
+# koga · insult
+...Is that how you see {mon}. The venom rises. => ...¿Así ves a {mon}? El veneno sube.
+{club}. That number is an insult. Hide behind your smoke. => {club}. Esa cifra es un insulto. Escóndete tras tu humo.
+...{club}, as expected. => ...{club}, como era de esperar.
+...Unlike you. Say that again in front of {mon}. => ...No es propio de ti. Repítelo delante de {mon}.
+
+# koga · accept
+...Agreed. I entrust {mon} to you. Fee: {fee|money}. => ...De acuerdo. Te confío a {mon}. Comisión: {fee|money}.
+Good. {mon} will become {club|poss} shadow. => Bien. {mon} será la sombra de {club}.
+...Done. Neglect {mon} and the poison will spread. => ...Hecho. Descuida a {mon} y el veneno se extenderá.
+Dealing with you is always clean. Fee {fee|money}. Reduced. => Tratar contigo siempre es limpio. Comisión: {fee|money}. Rebajada.
+
+# koga · breakdown
+...It ends. {mon} vanishes with the smoke. => ...Se acabó. {mon} desaparece con el humo.
+{club|poss} path and mine part here. => Aquí se separan el camino de {club} y el mío.
+...A waste. {club}, do not return. => ...Un desperdicio. {club}, no vuelvas.
+...It was not fate. Next time. The poison still remains. => ...No era el destino. La próxima vez. El veneno sigue ahí.
+
+# koga · renewal
+{mon}. {years} seasons at {club}. ...Speak of what comes next. => {mon}. {years} temporadas en {club}. ...Habla de lo que viene.
+...A renewal. The shadow chooses where to stay. => ...Una renovación. La sombra elige dónde quedarse.
+A reason for {mon} to stay at {club}. ...None. => Un motivo para que {mon} siga en {club}. ...Ninguno.
+{years} more seasons. {mon} wants it. I will not object. => {years} temporadas más. {mon} lo quiere. No me opondré.
+
+# koga · recommend
+{club}. I've been watching a {mon}. {days} days. Come before then. => {club}. He estado observando a {mon}. {days} días. Ven antes.
+{mon}. {wage|money} a season. In {days} days it vanishes into the smoke. => {mon}. {wage|money} por temporada. A los {days} días se esfumará.
+...I inform you out of duty. {mon}, {days} days. => ...Te aviso por deber. {mon}, {days} días.
+Only {club} sees this. {mon} is a hidden fang. {days} days. => Solo {club} ve esto. {mon} es un colmillo oculto. {days} días.
+
+# koga · leakNews
+...I let word of {mon} seep to {rival}. Poison spreads quietly. => ...Dejé que {rival} supiera de {mon}. El veneno se extiende en silencio.
+{rival} asked. About {mon}. ...I answered. => {rival} preguntó. Por {mon}. ...Respondí.
+I do not wait on {club} alone. {rival} eyes {mon} too. => No espero solo a {club}. {rival} también mira a {mon}.
+A pinch of news on {mon} to {rival}. {club}, hurry. => Una pizca de noticias sobre {mon} para {rival}. {club}, date prisa.
+
+# koga · tierUp
+{club}. {tier}. ...Not bad. => {club}. {tier}. ...No está mal.
+
+# koga · tierDown
+{club}. Fallen to {tier}. The poison has begun to spread. => {club}. Ha caído: {tier}. El veneno empieza a extenderse.
+
+# sabrina · greeting
+I already know what you'll offer. I'll still listen, manager of {club}. => Ya sé lo que vas a ofrecer. Aun así te escucho, mánager de {club}.
+Sabrina of {agency}. I see {mon|poss} future. => Sabrina, de {agency}. Veo el futuro de {mon}.
+Manager of {club}. I saw you coming. And the outcome. It isn't good. => Mánager de {club}. Te vi venir. Y vi el resultado. No es bueno.
+I knew you would come. I see a good future. => Sabía que vendrías. Veo un buen futuro.
+
+# sabrina · demand
+{mon} wants {wage|money} a season, {years} seasons. I even saw your surprise. => {mon} quiere {wage|money} por temporada, {years} temporadas. También vi tu sorpresa.
+{years} seasons at {wage|money}. No other number exists in the future. => {years} temporadas a {wage|money}. En el futuro no existe otra cifra.
+{wage|money}, {years} seasons. I know you'll refuse, but there it is. => {wage|money}, {years} temporadas. Sé que dirás que no, pero ahí queda.
+For you, {wage|money} for {years} seasons. I like this future. => Para ti, {wage|money} por {years} temporadas. Me gusta este futuro.
+
+# sabrina · counter
+I knew you'd say that number. The answer is {wage|money}, {years} seasons. => Sabía que dirías esa cifra. La respuesta es {wage|money}, {years} temporadas.
+Let me alter the future slightly. {wage|money} for {years} seasons. => Déjame cambiar un poco el futuro. {wage|money} por {years} temporadas.
+...As foreseen. {wage|money}, {years} seasons. The last. => ...Como preveía. {wage|money}, {years} temporadas. Lo último.
+For you I'll step back. {wage|money}, {years} seasons will do. => Por ti doy un paso atrás. {wage|money} y {years} temporadas bastarán.
+
+# sabrina · insult
+That number... I saw it and still can't believe it. Rude to {mon}. => Esa cifra... La vi y aún no me la creo. Es una grosería para {mon}.
+Manager of {club}, I see my patience running short. => Mánager de {club}, veo que se me acaba la paciencia.
+Typical {club}. I've seen this scene many times. => Típico de {club}. He visto esta escena muchas veces.
+...That isn't like you. I don't wish to see a future where {mon} is disappointed. => ...Eso no es propio de ti. No quiero ver un futuro en el que {mon} se decepcione.
+
+# sabrina · accept
+This future was good. I entrust {mon} to you. Fee {fee|money}. => Este futuro era bueno. Te confío a {mon}. Comisión: {fee|money}.
+Agreed. I see {mon} shining at {club}. => De acuerdo. Veo a {mon} brillando en {club}.
+...Agreed, then. I'll be watching over {mon|poss} days ahead. => ...De acuerdo, entonces. Vigilaré los días que le esperan a {mon}.
+As expected of you. The fee is {fee|money}, lowered a bit. You saw that too, right? => Como esperaba de ti. La comisión es de {fee|money}, algo más baja. Eso también lo viste, ¿no?
+
+# sabrina · breakdown
+...As I thought. {mon} will see another club's future. => ...Lo que pensaba. {mon} verá el futuro de otro club.
+The thread with {club} is cut here. I knew. => Aquí se corta el hilo con {club}. Lo sabía.
+A waste of time. {club}, I see no next time. => Una pérdida de tiempo. {club}, no veo una próxima vez.
+This future diverged. We'll meet again on another branch. => Este futuro se ha desviado. Nos veremos en otra rama.
+
+# sabrina · renewal
+{mon|poss} renewal. I watched all {years} seasons at {club}. => La renovación de {mon}. He visto las {years} temporadas en {club}.
+Give me a proper number from the start. I already know it anyway. => Dame una buena cifra desde el principio. De todas formas, ya la sé.
+A future where {mon} stays at {club}... It's blurry. => Un futuro con {mon} en {club}... Está borroso.
+{years} more seasons. Yes, {mon} wants that future too. => {years} temporadas más. Sí, {mon} también quiere ese futuro.
+
+# sabrina · recommend
+Manager of {club}, look at {mon}. Within {days} days. I saw the future where you're late. => Mánager de {club}, fíjate en {mon}. En {days} días. He visto el futuro en que llegas tarde.
+{mon}, {wage|money} a season. I won't tell you what happens after {days} days. => {mon}, {wage|money} por temporada. No te diré qué pasa a los {days} días.
+...I inform you out of obligation. {mon}, {days} days. => ...Te aviso por obligación. {mon}, {days} días.
+{club} sees it first. {mon} has a bright future. {days} days. => {club} lo ve antes que nadie. A {mon} le espera un gran futuro. {days} días.
+
+# sabrina · leakNews
+I spoke of {mon} to {rival}. I knew you'd be surprised. => Le hablé de {mon} a {rival}. Sabía que te sorprendería.
+{rival} was curious about {mon}. I told them what I see. => {rival} tenía curiosidad por {mon}. Les conté lo que veo.
+I can't watch only {club}. {mon} is in {rival|poss} future too. => No puedo mirar solo a {club}. {mon} también está en el futuro de {rival}.
+I let a little about {mon} slip to {rival}. {club}, choose the future where you hurry. => Le he dejado caer a {rival} algo sobre {mon}. {club}, elige el futuro en el que te das prisa.
+
+# sabrina · tierUp
+Relations with {club}: {tier}. I like this scene. => Relación con {club}: {tier}. Me gusta esta escena.
+
+# sabrina · tierDown
+Relations with {club} fell to {tier}. A future I didn't wish to see. => La relación con {club} ha caído: {tier}. Un futuro que no quería ver.
+
+# blaine · greeting
+Quiz! Who represents {mon}? Answer: Blaine! Welcome, manager of {club}. => ¡Adivinanza! ¿Quién representa a {mon}? Respuesta: ¡Blaine! Hola, mánager de {club}.
+Blaine of {agency}. Ready for a negotiation hot as flame? => Blaine, de {agency}. ¿Listos para una negociación al rojo vivo?
+Quiz! Why am I glad to see {club}? ...There's no answer. => ¡Adivinanza! ¿Por qué me alegra ver a {club}? ...No hay respuesta.
+Oh, the {club} manager! Your problems are always worth solving. Come in. => ¡Anda, mánager de {club}! Tus problemas siempre merecen la pena. Pasa.
+
+# blaine · demand
+Quiz! What's {mon} worth? Answer: {wage|money} a season, {years} seasons! => ¡Adivinanza! ¿Cuánto vale {mon}? Respuesta: ¡{wage|money} por temporada, {years} temporadas!
+{years} seasons at {wage|money}. Trim this flame and it goes out. => {years} temporadas a {wage|money}. Si recortas esta llama, se apaga.
+{wage|money}, {years} seasons. This isn't a quiz. Only an answer. => {wage|money}, {years} temporadas. Esto no es una adivinanza. Solo hay respuesta.
+A hint, since it's you. {wage|money} for {years} seasons is the answer. => Una pista, por ser tú. La respuesta es {wage|money} por {years} temporadas.
+
+# blaine · counter
+Wrong! Buzz. The answer is {wage|money}, {years} seasons. => ¡Mal! ¡Meeec! La respuesta es {wage|money}, {years} temporadas.
+Close, nearly right. {wage|money} for {years} seasons is correct. => Casi, casi. Lo correcto es {wage|money} por {years} temporadas.
+Incorrect. {wage|money}, {years} seasons. Final question. => Incorrecto. {wage|money}, {years} temporadas. Última pregunta.
+Partial credit! {wage|money}, {years} seasons and you get full marks. => ¡Medio punto! Con {wage|money} y {years} temporadas tendrás la nota máxima.
+
+# blaine · insult
+Quiz! What is this number? Answer: an insult to {mon}! => ¡Adivinanza! ¿Qué es esta cifra? Respuesta: ¡un insulto a {mon}!
+Manager of {club}, playing with fire is dangerous. Fix it before you get burned. => Mánager de {club}, jugar con fuego es peligroso. Arréglalo antes de quemarte.
+Typical {club}. Not even worth a quiz. => Típico de {club}. No merece ni una adivinanza.
+That's not like you. Don't give answers like that in front of {mon}. => Eso no es propio de ti. No des respuestas así delante de {mon}.
+
+# blaine · accept
+Correct! Raise {mon} hot. The fee is {fee|money}. => ¡Correcto! Dale mucho calor a {mon}. La comisión es de {fee|money}.
+Full marks. May {mon} blaze at {club}! => Nota máxima. ¡Que {mon} arda en {club}!
+...I'll count it correct. Don't let {mon|poss} embers die. => ...Lo daré por bueno. No dejes que se apaguen las brasas de {mon}.
+Top of the class! Fee {fee|money}, cut as a bonus mark. => ¡Sobresaliente! Comisión de {fee|money}, rebajada como premio.
+
+# blaine · breakdown
+Time's up! {mon} will light its fire elsewhere. => ¡Se acabó el tiempo! {mon} encenderá su fuego en otra parte.
+The problem with {club} stays unsolved. => El problema de {club} queda sin resolver.
+Failed. {club}, there's no retake. => Suspenso. {club}, no hay recuperación.
+A shame. That one was hard. See you next round. => Una lástima. Esa era difícil. Hasta la próxima ronda.
+
+# blaine · renewal
+Quiz! How long has {mon} spent at {club}? Answer: {years} seasons! Next question. => ¡Adivinanza! ¿Cuánto lleva {mon} en {club}? Respuesta: ¡{years} temporadas! Siguiente pregunta.
+A renewal problem. Hint: fire needs fuel. => Un problema de renovación. Pista: el fuego necesita combustible.
+{mon} staying at {club}? Buzz. Wrong answer. => ¿Que {mon} siga en {club}? ¡Meeec! Respuesta incorrecta.
+{years} more seasons, correct! {mon} likes you too. => ¡{years} temporadas más, correcto! A {mon} también le gustas.
+
+# blaine · recommend
+Quiz! What does {club} need? Answer: {mon}! Come within {days} days. => ¡Adivinanza! ¿Qué necesita {club}? Respuesta: ¡a {mon}! Ven en {days} días.
+{mon} is possible at {wage|money} a season. In {days} days I withdraw the question. => {mon} es posible por {wage|money} por temporada. A los {days} días retiro la pregunta.
+...Duty compels me. {mon}, {days} days. No hints. => ...Me obliga el deber. {mon}, {days} días. Sin pistas.
+{club} gets this question first. {mon} is a hot one. {days} days! => {club} recibe antes esta pregunta. {mon} está que arde. ¡{days} días!
+
+# blaine · leakNews
+Quiz! Which club heard about {mon}? Answer: {rival}! => ¡Adivinanza! ¿Qué club sabe ya lo de {mon}? Respuesta: ¡{rival}!
+I told {rival} a bit about {mon}. Fire spreads. => Le he contado a {rival} algo de {mon}. El fuego se propaga.
+Can't wait on {club}. {rival} wants {mon} too. => No puedo esperar a {club}. {rival} también quiere a {mon}.
+I tossed a spark about {mon} to {rival}. {club}, hurry! => Le he lanzado a {rival} una chispa sobre {mon}. ¡{club}, date prisa!
+
+# blaine · tierUp
+{club}, your score's up! {tier}. The fire's caught. => ¡{club}, sube tu nota! {tier}. El fuego ha prendido.
+
+# blaine · tierDown
+{club}, down to {tier}. The embers are dying. => {club}, baja: {tier}. Las brasas se apagan.
+
+# giovanni · greeting
+Manager of {club}. Giovanni. {mon|poss} business is handled by my organization. => Mánager de {club}. Giovanni. Mi organización lleva los asuntos de {mon}.
+Welcome to {agency}. Sit. Let's talk business. => Te doy la bienvenida a {agency}. Siéntate. Hablemos de negocios.
+...{club}. My organization remembers mistakes. Sit. => ...{club}. Mi organización recuerda los errores. Siéntate.
+Manager of {club}, good to see you. Good business partners are rare. => Mánager de {club}, me alegra verte. Los buenos socios escasean.
+
+# giovanni · demand
+{mon}. {wage|money} a season, {years} seasons. Business speaks in numbers. => {mon}. {wage|money} por temporada, {years} temporadas. El negocio habla con números.
+{years}-year contract, {wage|money}. My organization's standard. => Contrato de {years} temporadas, {wage|money}. La norma de mi organización.
+{wage|money}, {years} seasons. This is notice, not negotiation. => {wage|money}, {years} temporadas. Es un aviso, no una negociación.
+Partners get different terms. {wage|money} for {years} seasons. => Los socios tienen otras condiciones. {wage|money} por {years} temporadas.
+
+# giovanni · counter
+No business at that number. {wage|money}, {years} seasons. => Con esa cifra no hay negocio. {wage|money}, {years} temporadas.
+There is one line my organization accepts. {wage|money} for {years} seasons. => Mi organización solo acepta una línea. {wage|money} por {years} temporadas.
+...Final terms. {wage|money}, {years} seasons. => ...Condiciones finales. {wage|money}, {years} temporadas.
+For you I'll adjust. {wage|money}, {years} seasons, and we close. => Por ti lo ajustaré. {wage|money}, {years} temporadas y cerramos.
+
+# giovanni · insult
+That number... An insult to {mon}, and to my organization. => Esa cifra... Un insulto para {mon} y para mi organización.
+Manager of {club}. The ground remembers who treads on it. Careful. => Mánager de {club}. La tierra recuerda quién la pisa. Cuidado.
+Typical {club}. Not fit for business. => Típico de {club}. No sirve para los negocios.
+...A slip, I assume. Not twice in front of {mon}. => ...Un desliz, supongo. Que no se repita delante de {mon}.
+
+# giovanni · accept
+Very well. Contract concluded. {mon} is yours. Fee {fee|money}. => Muy bien. Contrato cerrado. {mon} es tuyo. Comisión: {fee|money}.
+Business is done. May {mon} become {club|poss} foundation. => El negocio está hecho. Que {mon} sea un pilar de {club}.
+...Concluded. Neglect {mon} and my organization will move. => ...Cerrado. Descuida a {mon} y mi organización actuará.
+Dealing with a partner is a pleasure. Fee {fee|money}, adjusted. => Tratar con un socio es un placer. Comisión: {fee|money}, ajustada.
+
+# giovanni · breakdown
+This is where it ends. {mon} goes to another venture. => Aquí se acaba. {mon} va a otro negocio.
+I'm closing business with {club}. I hear the ground giving way. => Cierro los tratos con {club}. Oigo hundirse el suelo.
+A waste of time. {club}, I won't call again. => Una pérdida de tiempo. {club}, no volveré a llamar.
+A pity. This deal closes, but I'll look forward to the next. => Una pena. Este trato se cierra, pero espero el próximo.
+
+# giovanni · renewal
+{mon|poss} renewal. {years} seasons at {club}. I've checked the returns. => La renovación de {mon}. {years} temporadas en {club}. He revisado los beneficios.
+My organization stays only where it's worth staying. Your terms. => Mi organización solo se queda donde merece la pena. Tus condiciones.
+There is no business reason for {mon} to stay at {club}. => No hay motivos de negocio para que {mon} siga en {club}.
+{years} more seasons. Approved. {mon} thinks the same. => {years} temporadas más. Aprobado. {mon} piensa lo mismo.
+
+# giovanni · recommend
+Manager of {club}. My organization has a {mon}. Decide within {days} days. => Mánager de {club}. Mi organización tiene a {mon}. Decide en {days} días.
+{mon}, {wage|money} a season. In {days} days it goes to another venture. => {mon}, {wage|money} por temporada. A los {days} días irá a otro negocio.
+...This is notice. {mon}, {days} days. => ...Es un aviso. {mon}, {days} días.
+{club} gets priority. {mon} is a core asset. {days} days. => {club} tiene prioridad. {mon} es una pieza clave. {days} días.
+
+# giovanni · leakNews
+I informed {rival} about {mon}. Business needs competition. => He informado a {rival} sobre {mon}. El negocio necesita competencia.
+{rival} inquired about {mon}. My organization doesn't refuse. => {rival} se interesó por {mon}. Mi organización no se niega.
+No reason to wait on {club}. {rival} wants {mon} too. => No hay por qué esperar a {club}. {rival} también quiere a {mon}.
+I let a little about {mon} slip to {rival}. {club}, the faster the decision, the better. => Le he dejado caer a {rival} algo sobre {mon}. {club}, cuanto antes decidas, mejor.
+
+# giovanni · tierUp
+{club}, {tier}. My organization recognizes you as a partner. => {club}: {tier}. Mi organización te reconoce como socio.
+
+# giovanni · tierDown
+{club}, {tier}. My organization's assessment has fallen. => {club}: {tier}. La valoración de mi organización ha bajado.
+
+# falkner · greeting
+Manager of {club}, I'm Falkner. I look after {mon|poss} wings. => Mánager de {club}, soy Pegaso. Cuido de las alas de {mon}.
+Welcome to {agency}. Good wind today. Let's talk. => Te doy la bienvenida a {agency}. Hoy sopla buen viento. Hablemos.
+Manager of {club}... Last time's wind was a headwind. I haven't forgotten. => Mánager de {club}... La última vez soplaba en contra. No lo he olvidado.
+Manager! A tailwind today. {mon} has been waiting too. => ¡Hola, mánager! Hoy hay viento a favor. {mon} también te esperaba.
+
+# falkner · demand
+{mon} asks {wage|money} a season for {years} seasons. The price of flight. => {mon} pide {wage|money} por temporada, {years} temporadas. El precio de volar.
+{years} seasons at {wage|money}. I say it on the pride my father taught me. => {years} temporadas a {wage|money}. Lo digo por el orgullo que me enseñó mi padre.
+{wage|money}, {years} seasons. No wind to trim it. => {wage|money}, {years} temporadas. No hay viento que lo rebaje.
+For you, {wage|money} for {years} seasons. The wind pushes. => Para ti, {wage|money} por {years} temporadas. El viento empuja.
+
+# falkner · counter
+Can't fly at that altitude. Let's climb to {wage|money}, {years} seasons. => A esa altura no se vuela. Subamos a {wage|money}, {years} temporadas.
+Let's catch a bit more wind. {wage|money} for {years} seasons. => Cojamos un poco más de viento. {wage|money} por {years} temporadas.
+...Final flight. {wage|money}, {years} seasons. => ...Último vuelo. {wage|money}, {years} temporadas.
+For you, I'll descend. {wage|money}, {years} seasons, and we land. => Por ti bajaré. {wage|money}, {years} temporadas y aterrizamos.
+
+# falkner · insult
+That number... clips {mon|poss} wings. => Esa cifra... le corta las alas a {mon}.
+Manager of {club}, on my pride: that will not do. => Mánager de {club}, por mi orgullo: eso no puede ser.
+Typical {club}. The wind is cold. => Típico de {club}. El viento es frío.
+...That isn't like you. {mon} is listening. => ...Eso no es propio de ti. {mon} nos está oyendo.
+
+# falkner · accept
+Very well. Let {mon} soar. The fee is {fee|money}. => Muy bien. Deja que {mon} vuele alto. La comisión es de {fee|money}.
+Agreed. May {mon} cut across {club|poss} sky. => De acuerdo. Que {mon} surque el cielo de {club}.
+...Agreed, then. I'll be watching {mon|poss} wings. => ...De acuerdo, entonces. Estaré pendiente de las alas de {mon}.
+Always a tailwind with you. Fee {fee|money}, lowered a bit. => Contigo siempre hay viento a favor. Comisión: {fee|money}, algo más baja.
+
+# falkner · breakdown
+This is where it ends. {mon} will seek another sky. => Aquí se acaba. {mon} buscará otro cielo.
+The wind with {club} wasn't right. A pity. => El viento no era bueno con {club}. Qué pena.
+A waste of time. {club}, don't fly back. => Una pérdida de tiempo. {club}, no vuelvas a volar por aquí.
+A headwind. Not your fault, Manager. Until the next wind. => Viento en contra. No es culpa tuya. Hasta el próximo viento.
+
+# falkner · renewal
+{mon|poss} renewal. {years} seasons at {club}, a fine flight. => La renovación de {mon}. {years} temporadas en {club}: un buen vuelo.
+A bird chooses its nest. Let me hear your terms. => Cada ave elige su nido. Dime tus condiciones.
+I struggle to find a reason for {mon} to stay at {club}. => Me cuesta encontrar un motivo para que {mon} siga en {club}.
+{years} more seasons. Good. {mon} says it likes this sky. => {years} temporadas más. Bien. {mon} dice que le gusta este cielo.
+
+# falkner · recommend
+Manager of {club}, I have a {mon} with fine wings. See it within {days} days. => Mánager de {club}, tengo a {mon}, con unas alas magníficas. Ven a verlo en {days} días.
+{mon} for {wage|money} a season. In {days} days it flies to another sky. => {mon} por {wage|money} por temporada. A los {days} días volará a otro cielo.
+...Duty compels me. {mon}, {days} days. => ...Me obliga el deber. {mon}, {days} días.
+{club} hears first. {mon} knows how to ride the wind. {days} days. => {club} se entera antes que nadie. {mon} sabe aprovechar el viento. {days} días.
+
+# falkner · leakNews
+Word of {mon} flew to {rival}. One can't stop the wind. => Las noticias de {mon} han volado hasta {rival}. El viento no se puede parar.
+{rival} asked about {mon}. On my pride, I told only the truth. => {rival} preguntó por {mon}. Por mi orgullo, solo dije la verdad.
+I can't wait only on {club}. {rival} wants {mon} too. => No puedo esperar solo a {club}. {rival} también quiere a {mon}.
+I sent word of {mon} to {rival}. {club}, hurry. => Le he mandado a {rival} noticias de {mon}. {club}, date prisa.
+
+# falkner · tierUp
+Relations with {club} rose to {tier}. A tailwind. => La relación con {club} sube: {tier}. Viento a favor.
+
+# falkner · tierDown
+Relations with {club} fell to {tier}. A headwind. => La relación con {club} baja: {tier}. Viento en contra.
+
+# bugsy · greeting
+Manager of {club}! I'm Bugsy. {mon}? I've been observing it for ages! => ¡Mánager de {club}! Soy Antón. ¿{mon}? ¡Llevo siglos observándolo!
+This is {agency}. When it comes to bug Pokémon, my notebook is thick! => Esto es {agency}. De Pokémon Bicho tengo el cuaderno lleno.
+{club}... Observation says low trust. I'll still listen. => {club}... Según mis observaciones, poca confianza. Aun así, te escucho.
+Manager! My observations say you're reliable. {mon} agrees! => ¡Hola, mánager! Según mis observaciones, eres de fiar. ¡{mon} opina igual!
+
+# bugsy · demand
+{mon} wants {wage|money} a season, {years} seasons! Observation says it's worth it. => ¡{mon} quiere {wage|money} por temporada, {years} temporadas! Según lo observado, lo vale.
+{years} seasons at {wage|money}. A number I've tracked since before evolution. => {years} temporadas a {wage|money}. Una cifra que sigo desde antes de que evolucionara.
+{wage|money}, {years} seasons. The data doesn't change. => {wage|money}, {years} temporadas. Los datos no cambian.
+For you, {wage|money} for {years} seasons! Research discount. => ¡Para ti, {wage|money} por {years} temporadas! Descuento de investigación.
+
+# bugsy · counter
+Hmm, observation says that's not enough. {wage|money}, {years} seasons will do! => Hum, según lo observado, no basta. ¡Con {wage|money} y {years} temporadas, sí!
+Just a bit more! {wage|money} for {years} seasons. The samples say so. => ¡Solo un poco más! {wage|money} por {years} temporadas. Lo dicen las muestras.
+Wrong. {wage|money}, {years} seasons. Final data. => No. {wage|money}, {years} temporadas. Datos definitivos.
+For you I'll adjust. {wage|money}, {years} seasons and done! => Por ti lo ajusto. ¡{wage|money}, {years} temporadas y listo!
+
+# bugsy · insult
+That number... Did you just treat {mon} like a weed bug? I'm writing that down. => Esa cifra... ¿Has tratado a {mon} como a un bicho cualquiera? Lo apunto.
+Manager of {club}, observation result: that was rude! => Mánager de {club}, resultado de la observación: ¡qué grosería!
+Typical {club}. Predicted behavior. => Típico de {club}. Comportamiento previsto.
+Huh, that's not like you. {mon} got startled. => Vaya, eso no es propio de ti. {mon} se ha asustado.
+
+# bugsy · accept
+Contract complete! Raise {mon} well. Fee is {fee|money}! => ¡Contrato completado! Cuida bien de {mon}. ¡La comisión es de {fee|money}!
+Yes! I'll record how {mon} grows at {club}! => ¡Sí! ¡Anotaré cómo crece {mon} en {club}!
+...It's a deal. I'll keep observing {mon}, mind you. => ...Trato hecho. Pero seguiré observando a {mon}.
+That's my manager! Fee {fee|money}, research-funded discount! => ¡Así se hace! ¡Comisión de {fee|money}, con descuento de investigación!
+
+# bugsy · breakdown
+That's it... I'll observe {mon} in another forest. => Se acabó... Observaré a {mon} en otro bosque.
+{club} wasn't a compatible sample. => {club} no era una muestra compatible.
+A waste of time. {club}, this goes in the record. => Una pérdida de tiempo. {club}, esto queda registrado.
+Aw, not this time. Not your fault. See you next observation! => Jo, esta vez no. No es culpa tuya. ¡Hasta la próxima observación!
+
+# bugsy · renewal
+{mon|poss} renewal! {years} seasons at {club}, what a growth curve. => ¡La renovación de {mon}! {years} temporadas en {club}, ¡vaya curva de crecimiento!
+Observation says renewal terms matter. What have you prepared? => Según lo observado, importan las condiciones. ¿Qué has preparado?
+The data shows no basis for {mon} to stay at {club}. => Los datos no justifican que {mon} siga en {club}.
+{years} more seasons? Great! {mon} likes you too. => ¿{years} temporadas más? ¡Genial! A {mon} también le gustas.
+
+# bugsy · recommend
+Manager of {club}! I'm observing a {mon}. Come see within {days} days! => ¡Mánager de {club}! Estoy observando a {mon}. ¡Ven a verlo en {days} días!
+{mon} for {wage|money} a season. In {days} days it goes to another lab. => {mon} por {wage|money} por temporada. A los {days} días irá a otro laboratorio.
+{club} sees it first! {mon} is a rare specimen. {days} days! => ¡{club} lo ve antes que nadie! {mon} es un ejemplar raro. ¡{days} días!
+
+# bugsy · leakNews
+I showed {rival} some of my notes on {mon}. Sharing research! => Le he enseñado a {rival} parte de mis notas sobre {mon}. ¡La ciencia se comparte!
+{rival} was curious about {mon}... I don't hide data. => {rival} tenía curiosidad por {mon}... Yo no escondo datos.
+I let a bit about {mon} slip to {rival}. {club}, hurry! => Le he dejado caer a {rival} algo sobre {mon}. ¡{club}, date prisa!
+
+# bugsy · tierUp
+{club}, relations {tier}! Observation: a good change! => ¡{club}, relación: {tier}! Observación: ¡buen cambio!
+
+# bugsy · tierDown
+{club}, down to {tier}. I'm noting that down... => {club}, baja: {tier}. Tomo nota...
+
+# whitney · greeting
+Manager of {club}! I'm Whitney! It's about {mon}, right? Let's go! => ¡Mánager de {club}! ¡Soy Blanca! Es por {mon}, ¿verdad? ¡Vamos!
+Welcome to {agency}! My kids are all adorable, aren't they! => ¡Hola, esto es {agency}! ¿A que los míos son todos una monada?
+Hmph, {club} again... I'm still sulking about last time! => Jum, otra vez {club}... ¡Aún estoy enfadada por lo de la última vez!
+Manager! I missed you! {mon} was wagging its tail! => ¡Mánager! ¡Te echaba de menos! ¡{mon} no paraba de mover la cola!
+
+# whitney · demand
+{mon} wants {wage|money} a season, {years} seasons! Cute but strong! => ¡{mon} quiere {wage|money} por temporada, {years} temporadas! ¡Una monada, pero fuerte!
+{years} seasons at {wage|money}! Say no and I'll cry! => ¡{years} temporadas a {wage|money}! ¡Si dices que no, lloro!
+{wage|money}, {years} seasons. Hmph, cut it and I really will cry. => {wage|money}, {years} temporadas. Jum, si recortas, lloro de verdad.
+For you, {wage|money} for {years} seasons! Special! => ¡Para ti, {wage|money} por {years} temporadas! ¡Precio especial!
+
+# whitney · counter
+Aw! That's too mean! It has to be {wage|money}, {years} seasons! => ¡Jo! ¡Qué malo! ¡Tienen que ser {wage|money}, {years} temporadas!
+Just a little more! {wage|money} for {years} seasons! Please? Please? => ¡Solo un poquito más! ¡{wage|money} por {years} temporadas! ¿Porfa? ¿Porfa?
+...Hmph. {wage|money}, {years} seasons. Last one. => ...Jum. {wage|money}, {years} temporadas. Lo último.
+Because it's you! {wage|money}, {years} seasons and I'll sign right now! => ¡Por ser tú! ¡{wage|money}, {years} temporadas y firmo ahora mismo!
+
+# whitney · insult
+Aw... that number for {mon}...! Waaah! => Jo... ¡Esa cifra por {mon}...! ¡Buaaa!
+Manager of {club}, I hate you! Really hate you! Say it again! => Mánager de {club}, ¡te odio! ¡Te odio mucho! ¡Dímelo otra vez!
+Typical {club}... I knew you'd make me cry again. => Típico de {club}... Sabía que me harías llorar otra vez.
+Aw, that was a slip, right? {mon} got a fright! => Jo, ha sido un desliz, ¿no? ¡{mon} se ha asustado!
+
+# whitney · accept
+Yay, it's a deal! Love {mon} lots! Fee {fee|money}! => ¡Yupi, trato hecho! ¡Quiere mucho a {mon}! ¡Comisión de {fee|money}!
+Great! May {mon} have a blast at {club}! => ¡Genial! ¡Que {mon} se lo pase en grande en {club}!
+...Fine, deal. Make {mon} cry and I'll cry too. => ...Vale, trato hecho. Si haces llorar a {mon}, yo también lloro.
+That's my manager! Fee {fee|money}, I cut it! Hehe. => ¡Así me gusta! ¡Comisión de {fee|money}, te la he bajado! Je, je.
+
+# whitney · breakdown
+Aw... I give up. I'm sending {mon} somewhere else. => Jo... Me rindo. Mando a {mon} a otra parte.
+{club} and I don't match! Waaah! => ¡{club} y yo no pegamos! ¡Buaaa!
+Waste of time! I really hate {club}! => ¡Pérdida de tiempo! ¡Odio un montón a {club}!
+Aw, not this time... I won't cry. Come again! => Jo, esta vez no... No voy a llorar. ¡Vuelve!
+
+# whitney · renewal
+{mon|poss} renewal! {years} seasons at {club} were fun, it says! => ¡La renovación de {mon}! ¡Dice que las {years} temporadas en {club} han sido divertidas!
+You're keeping my kid, right? Then treat it well! => Se queda contigo, ¿verdad? ¡Pues trátalo bien!
+Why should {mon} stay at {club}? I don't get it! => ¿Por qué iba a seguir {mon} en {club}? ¡No lo entiendo!
+{years} more seasons? Yes! {mon} likes you too! => ¿{years} temporadas más? ¡Sí! ¡A {mon} también le gustas!
+
+# whitney · recommend
+Manager of {club}! I have an adorable {mon}! See it within {days} days! => ¡Mánager de {club}! ¡Tengo a {mon}, que es una monada! ¡Ven a verlo en {days} días!
+{mon} for {wage|money} a season! After {days} days it goes elsewhere, aw. => ¡{mon} por {wage|money} por temporada! A los {days} días se va a otro sitio, jo.
+...Just business. {mon}, {days} days. Hmph. => ...Solo negocios. {mon}, {days} días. Jum.
+{club} hears it first! {mon} is sooo cute! {days} days! => ¡{club} se entera antes que nadie! ¡{mon} es monísimo! ¡{days} días!
+
+# whitney · leakNews
+I told {rival} about {mon}! I wanted to brag! => ¡Le he hablado de {mon} a {rival}! ¡Quería presumir!
+{rival} asked about {mon}... I just answered, aw. => {rival} preguntó por {mon}... Yo solo contesté, jo.
+I can't wait only on {club}! {rival} wants {mon} too! => ¡No puedo esperar solo a {club}! ¡{rival} también quiere a {mon}!
+I told {rival} a tiny bit about {mon}. {club}, hurry! => Le he contado a {rival} una pizquita sobre {mon}. ¡{club}, date prisa!
+
+# whitney · tierUp
+{club}, {tier}! Yay, I'm happy! => ¡{club}: {tier}! ¡Yupi, qué contenta estoy!
+
+# whitney · tierDown
+{club}, {tier}... Aw, I'm gonna cry. => {club}: {tier}... Jo, voy a llorar.
+
+# morty · greeting
+Manager of {club}... I'm Morty. {mon|poss} spirit led me here. => Mánager de {club}... Soy Morti. El espíritu de {mon} me ha traído aquí.
+This is {agency}. Bonds are unseen, but they are certainly there. => Esto es {agency}. Los vínculos no se ven, pero están ahí.
+Manager of {club}... The thread from last time hasn't cooled yet. => Mánager de {club}... El hilo de la última vez aún no se ha enfriado.
+You've come... I see the bond between you and {mon} glowing. => Has venido... Veo brillar el vínculo entre {mon} y tú.
+
+# morty · demand
+{mon} wants {wage|money} a season for {years} seasons... The price of a soul. => {mon} quiere {wage|money} por temporada, {years} temporadas... El precio de un alma.
+{years} seasons at {wage|money}. The unseen has the clearest price. => {years} temporadas a {wage|money}. Lo invisible tiene el precio más claro.
+{wage|money}, {years} seasons. Spirits do not haggle. => {wage|money}, {years} temporadas. Los espíritus no regatean.
+Because it's you... {wage|money} for {years} seasons. => Por ser tú... {wage|money} por {years} temporadas.
+
+# morty · counter
+That number is mist. {wage|money}, {years} seasons, and it takes shape. => Esa cifra es niebla. Con {wage|money} y {years} temporadas toma forma.
+Just a little... {wage|money} for {years} seasons. The spirits whisper so. => Solo un poco... {wage|money} por {years} temporadas. Eso susurran los espíritus.
+...The last. {wage|money}, {years} seasons. => ...Lo último. {wage|money}, {years} temporadas.
+For you I'll step back. {wage|money}, {years} seasons. => Por ti doy un paso atrás. {wage|money}, {years} temporadas.
+
+# morty · insult
+That number... {mon|poss} spirit is trembling. => Esa cifra... El espíritu de {mon} tiembla.
+Manager of {club}, scorn the unseen and the bond will break. => Mánager de {club}, desprecia lo invisible y el vínculo se romperá.
+Typical {club}... That shadow never changes. => Típico de {club}... Esa sombra no cambia nunca.
+...That isn't like you. Please apologize to {mon}. => ...Eso no es propio de ti. Pídele perdón a {mon}, por favor.
+
+# morty · accept
+The bond is tied... I entrust {mon} to you. Fee {fee|money}. => El vínculo está atado... Te confío a {mon}. Comisión: {fee|money}.
+Agreed. May {mon} become a shining spirit at {club}. => De acuerdo. Que {mon} sea un espíritu brillante en {club}.
+...Agreed, then. I'll watch over {mon|poss} spirit. => ...De acuerdo, entonces. Velaré por el espíritu de {mon}.
+The bond with you is warm. Fee {fee|money}, a little less. => El vínculo contigo es cálido. Comisión: {fee|money}, un poco menos.
+
+# morty · breakdown
+The bond didn't reach... {mon} departs elsewhere. => El vínculo no ha llegado... {mon} parte hacia otro lugar.
+The thread with {club} fades here. => El hilo con {club} se desvanece aquí.
+A waste of time. {club}, don't call again. => Una pérdida de tiempo. {club}, no vuelvas a llamar.
+This wasn't the bond... We'll meet in another life. Joking. => Este no era el vínculo... Nos veremos en otra vida. Es broma.
+
+# morty · renewal
+{mon|poss} renewal... {years} seasons at {club}, its spirit has settled. => La renovación de {mon}... {years} temporadas en {club}: su espíritu se ha asentado.
+A bond to stay, or to leave... Let me hear your terms. => Un vínculo para quedarse o para irse... Dime tus condiciones.
+A bond for {mon} to stay at {club}... I don't see it. => Un vínculo que una a {mon} con {club}... No lo veo.
+{years} more seasons... Good. {mon|poss} spirit says the same. => {years} temporadas más... Bien. El espíritu de {mon} dice lo mismo.
+
+# morty · recommend
+Manager of {club}, I sense a bond with a {mon}. Come within {days} days. => Mánager de {club}, noto un vínculo con {mon}. Ven en {days} días.
+{mon} for {wage|money} a season... In {days} days it will vanish. => {mon} por {wage|money} por temporada... A los {days} días se desvanecerá.
+{club} hears first. {mon} has a clear spirit. {days} days. => {club} se entera antes que nadie. {mon} tiene un espíritu limpio. {days} días.
+
+# morty · leakNews
+Word of {mon} seeped into {rival}... Spirits pass through walls. => Lo de {mon} se ha filtrado hasta {rival}... Los espíritus atraviesan paredes.
+{rival} asked about {mon}. A bond I couldn't hide. => {rival} preguntó por {mon}. Un vínculo que no pude ocultar.
+I don't wait only on {club}. {rival} senses {mon} too. => No espero solo a {club}. {rival} también percibe a {mon}.
+I let a little about {mon} slip to {rival}. {club}, come before the bond cools. => Le he dejado caer a {rival} algo sobre {mon}. {club}, ven antes de que el vínculo se enfríe.
+
+# morty · tierUp
+The bond with {club} deepened to {tier}... => El vínculo con {club} se hace más fuerte: {tier}...
+
+# morty · tierDown
+The bond with {club} faded to {tier}... => El vínculo con {club} se apaga: {tier}...
+
+# chuck · greeting
+Manager of {club}! Chuck here! I've overseen {mon|poss} training! Come at me! => ¡Mánager de {club}! ¡Aquí Aníbal! ¡Yo he entrenado a {mon}! ¡Vamos allá!
+Welcome to {agency}! Negotiation is training too! Let's go with guts! => ¡Te doy la bienvenida a {agency}! ¡Negociar también es entrenar! ¡Con agallas!
+{club}...! I haven't forgotten that gutless offer last time! => ¡{club}...! ¡No he olvidado la oferta sin agallas de la última vez!
+Haha! Manager of {club}! I respect your guts! So does {mon}! => ¡Ja, ja! ¡Mánager de {club}! ¡Respeto tus agallas! ¡Y {mon} también!
+
+# chuck · demand
+{mon}: {wage|money} a season, {years} seasons! A price forged under waterfalls! => {mon}: ¡{wage|money} por temporada, {years} temporadas! ¡Un precio forjado bajo la cascada!
+{years} seasons at {wage|money}! That's a number with guts! => ¡{years} temporadas a {wage|money}! ¡Esa es una cifra con agallas!
+{wage|money}, {years} seasons! Haggle and you lack training! => ¡{wage|money}, {years} temporadas! ¡Si regateas, te falta entrenamiento!
+For you, {wage|money} for {years} seasons! A master's kindness! => ¡Para ti, {wage|money} por {years} temporadas! ¡Detalle del maestro!
+
+# chuck · counter
+Weak! That offer gets swept down the waterfall! {wage|money}, {years} seasons! => ¡Floja! ¡Esa oferta se la lleva la cascada! ¡{wage|money}, {years} temporadas!
+Push harder! {wage|money} for {years} seasons and you pass! => ¡Empuja más! ¡Con {wage|money} por {years} temporadas apruebas!
+...Final blow. {wage|money}, {years} seasons! => ...Último golpe. ¡{wage|money}, {years} temporadas!
+I'll step back for your guts! {wage|money}, {years} seasons! => ¡Cedo por tus agallas! ¡{wage|money}, {years} temporadas!
+
+# chuck · insult
+That number insults {mon|poss} training! Go stand under the waterfall a hundred more times! => ¡Esa cifra insulta el entrenamiento de {mon}! ¡Ponte cien veces más bajo la cascada!
+Manager of {club}! You lack guts! Again! => ¡Mánager de {club}! ¡Te faltan agallas! ¡Otra vez!
+Typical {club}! Undertrained! => ¡Típico de {club}! ¡Falta de entrenamiento!
+That's not like you! Don't say that again in front of {mon}! => ¡Eso no es propio de ti! ¡No lo repitas delante de {mon}!
+
+# chuck · accept
+Good! You pass! Raise {mon} strong! Fee {fee|money}! => ¡Bien! ¡Aprobado! ¡Haz fuerte a {mon}! ¡Comisión de {fee|money}!
+Contract done! May {mon} grow tougher at {club}! => ¡Contrato hecho! ¡Que {mon} se curta en {club}!
+...Done. Let {mon} go soft and I'll come train it myself! => ...Hecho. ¡Si {mon} se ablanda, iré a entrenarlo yo!
+Haha! That's you alright! Fee {fee|money}, master's discount! => ¡Ja, ja! ¡Así eres tú! ¡Comisión de {fee|money}, descuento del maestro!
+
+# chuck · breakdown
+That's it! {mon} trains at another dojo! => ¡Se acabó! ¡{mon} entrenará en otro dojo!
+{club} and I don't breathe in rhythm! A shame! => ¡{club} y yo no respiramos al mismo ritmo! ¡Qué pena!
+A waste of time! {club}, train and come back! => ¡Una pérdida de tiempo! ¡{club}, entrena y vuelve!
+Not this time! But I saw your guts! Next time! => ¡Esta vez no! ¡Pero he visto tus agallas! ¡La próxima!
+
+# chuck · renewal
+{mon|poss} renewal! {years} seasons at {club}, well tempered! => ¡La renovación de {mon}! ¡{years} temporadas en {club}, bien curtido!
+The master decides where the student stays! State your terms! => ¡El maestro decide dónde se queda el alumno! ¡Di tus condiciones!
+A reason for {mon} to stay at {club}? None, where there are no guts! => ¿Un motivo para que {mon} siga en {club}? ¡Sin agallas, ninguno!
+{years} more seasons! Good! {mon} follows you! => ¡{years} temporadas más! ¡Bien! ¡{mon} te sigue!
+
+# chuck · recommend
+Manager of {club}! I've got a well-trained {mon}! Come within {days} days! => ¡Mánager de {club}! ¡Tengo a {mon}, muy bien entrenado! ¡Ven en {days} días!
+{mon} for {wage|money} a season! In {days} days it goes to another dojo! => ¡{mon} por {wage|money} por temporada! ¡A los {days} días irá a otro dojo!
+{club} hears first! {mon} is bursting with guts! {days} days! => ¡{club} se entera antes que nadie! ¡A {mon} le sobran agallas! ¡{days} días!
+
+# chuck · leakNews
+I told {rival} about {mon}! Competition builds guts! => ¡Le he hablado de {mon} a {rival}! ¡La competencia da agallas!
+{rival} asked about {mon}! A master doesn't lie! => ¡{rival} preguntó por {mon}! ¡Un maestro no miente!
+I let a bit about {mon} slip to {rival}! {club}, hurry! => ¡Le he dejado caer a {rival} algo sobre {mon}! ¡{club}, date prisa!
+
+# chuck · tierUp
+{club}, {tier}! The fruits of training! => ¡{club}: {tier}! ¡Los frutos del entrenamiento!
+
+# chuck · tierDown
+{club}, down to {tier}! Not enough training! => ¡{club}, baja: {tier}! ¡Falta entrenamiento!
+
+# jasmine · greeting
+Manager of {club}... I'm Jasmine. I... handle {mon|poss} affairs. => Mánager de {club}... Soy Yasmina. Yo... llevo los asuntos de {mon}.
+This is {agency}... I'm not good with words, but I'll be clear on terms. => Esto es {agency}... No se me dan bien las palabras, pero seré clara con las condiciones.
+Manager of {club}... Last time was... a bit hard. => Mánager de {club}... La última vez fue... un poco dura.
+Manager...! I'm glad you came. {mon} was... waiting too. => ¡Mánager...! Me alegro de que hayas venido. {mon} también... te esperaba.
+
+# jasmine · demand
+{mon} wants... {wage|money} a season, {years} seasons. I can't bend on this. => {mon} quiere... {wage|money} por temporada, {years} temporadas. En esto no puedo ceder.
+{years} seasons at {wage|money}... It may seem small, but it's steel. => {years} temporadas a {wage|money}... Parecerá poco, pero es acero.
+{wage|money}, {years} seasons... Less than that... no. => {wage|money}, {years} temporadas... Menos que eso... no.
+
+# jasmine · counter
+That's... a bit short. {wage|money}, {years} seasons would... be fine. => Es... un poco poco. {wage|money}, {years} temporadas... estaría bien.
+Um, I'm sorry, but... it has to be {wage|money} for {years} seasons. => Esto... Lo siento, pero... tienen que ser {wage|money} por {years} temporadas.
+For you... I'll give a little. {wage|money}, {years} seasons. => Por ti... cederé un poco. {wage|money}, {years} temporadas.
+
+# jasmine · insult
+That number is... too cruel to {mon}. I'm... angry. => Esa cifra es... demasiado cruel con {mon}. Estoy... enfadada.
+Manager of {club}... Even steel keeps a scratch. => Mánager de {club}... Hasta el acero conserva los arañazos.
+Typical {club}... I expected nothing. => Típico de {club}... No esperaba nada.
+...That isn't like you. {mon} is... hurt. => ...Eso no es propio de ti. A {mon}... le ha dolido.
+
+# jasmine · accept
+Alright... Please take care of {mon}. The fee is {fee|money}. => Vale... Cuida de {mon}, por favor. La comisión es de {fee|money}.
+Agreed... May {mon} grow sturdy at {club}. => De acuerdo... Que {mon} crezca fuerte en {club}.
+...Agreed, then. {mon}... don't neglect it. => ...De acuerdo, entonces. A {mon}... no lo descuides.
+I feel at ease with you. Fee {fee|money}, a little... less. => Contigo me siento tranquila. Comisión: {fee|money}, un poco... menos.
+
+# jasmine · breakdown
+This is... as far as it goes. I'll find {mon}... somewhere else. => Hasta... aquí. Le buscaré a {mon}... otro sitio.
+{club} and I... didn't fit. I'm sorry. => {club} y yo... no encajamos. Lo siento.
+...A waste of time. {club}, there's... no next time. => ...Una pérdida de tiempo. {club}, no habrá... próxima vez.
+I'm sorry... It's not your fault. See you... again. => Lo siento... No es culpa tuya. Hasta... otra.
+
+# jasmine · renewal
+{mon|poss} renewal... You kept it well for {years} seasons at {club}. => La renovación de {mon}... Lo has cuidado bien {years} temporadas en {club}.
+Even steel... chooses where to rest. Let me hear your terms. => Hasta el acero... elige dónde descansar. Dime tus condiciones.
+A reason for {mon} to stay at {club}... I can't quite see it. => Un motivo para que {mon} siga en {club}... No acabo de verlo.
+{years} more seasons... Yes, {mon} likes it here too. => {years} temporadas más... Sí, a {mon} también le gusta esto.
+
+# jasmine · recommend
+Manager of {club}... I've raised a {mon} carefully. Please see it within... {days} days. => Mánager de {club}... He criado a {mon} con mimo. Ven a verlo en... {days} días, por favor.
+{mon} for {wage|money} a season... In {days} days it goes elsewhere. => {mon} por {wage|money} por temporada... A los {days} días irá a otro sitio.
+{club} hears... first. {mon} is solid inside. {days} days. => {club} se entera... antes. {mon} es sólido por dentro. {days} días.
+
+# jasmine · leakNews
+Word of {mon}... reached {rival}. I didn't hide it. => Lo de {mon}... ha llegado a {rival}. No lo oculté.
+{rival} asked about {mon}... I told the truth. => {rival} preguntó por {mon}... Dije la verdad.
+I can't wait only on {club}... {rival} wants {mon} too. => No puedo esperar solo a {club}... {rival} también quiere a {mon}.
+I let a little about {mon}... slip to {rival}. {club}, please hurry. => Le he dejado caer algo sobre {mon}... a {rival}. {club}, date prisa, por favor.
+
+# jasmine · tierUp
+Relations with {club} rose to {tier}... I'm glad. => La relación con {club} sube: {tier}... Me alegro.
+
+# jasmine · tierDown
+Relations with {club} fell to {tier}... A little sad. => La relación con {club} baja: {tier}... Me da un poco de pena.
+
+# pryce · greeting
+The {club} manager, eh. I'm Pryce. This old man looks after {mon}. => Mánager de {club}, ¿eh? Soy Fredo. Este viejo cuida de {mon}.
+Welcome to {agency}. No rush. Ice freezes slowly. => Te doy la bienvenida a {agency}. Sin prisa. El hielo se forma despacio.
+...{club}. Last time hasn't thawed yet. => ...{club}. Lo de la última vez aún no se ha derretido.
+Come in, manager of {club}. {mon} opens up to you. => Pasa, mánager de {club}. Contigo {mon} se abre.
+
+# pryce · demand
+{mon} wants {wage|money} a season, {years} seasons. A price frozen like ice. => {mon} quiere {wage|money} por temporada, {years} temporadas. Un precio congelado.
+{years} seasons at {wage|money}. I've lived long; my numbers don't waver. => {years} temporadas a {wage|money}. He vivido mucho; mis cifras no tiemblan.
+{wage|money}, {years} seasons. If you want to haggle, wait till it melts. => {wage|money}, {years} temporadas. Si quieres regatear, espera a que se derrita.
+For you, {wage|money} for {years} seasons. An old man's kindness. => Para ti, {wage|money} por {years} temporadas. Un detalle de este viejo.
+
+# pryce · counter
+That's thin ice. {wage|money}, {years} seasons and you can walk on it. => Eso es hielo fino. Con {wage|money} y {years} temporadas se puede pisar.
+Let's wait a little longer. {wage|money} for {years} seasons, hm? => Esperemos un poco más. {wage|money} por {years} temporadas, ¿eh?
+I know your situation. {wage|money}, {years} seasons, and this old man will meet you. => Conozco tu situación. {wage|money}, {years} temporadas, y este viejo cede.
+
+# pryce · insult
+That number would freeze {mon} dead. Even an old man gets angry. => Esa cifra deja helado a {mon}. Hasta un viejo se enfada.
+Manager of {club}, patience is a virtue, but insult is another matter. => Mánager de {club}, la paciencia es una virtud, pero un insulto es otra cosa.
+Typical {club}. The ice just got thicker. => Típico de {club}. El hielo se ha hecho más grueso.
+That's not like you. Don't repeat it in front of {mon}. => Eso no es propio de ti. No lo repitas delante de {mon}.
+
+# pryce · accept
+Good, we shake on it. Raise {mon} well. The fee is {fee|money}. => Bien, trato hecho. Cuida bien de {mon}. La comisión es de {fee|money}.
+Agreed. May {mon} endure long at {club}. => De acuerdo. Que {mon} aguante mucho en {club}.
+...Agreed, then. Neglect {mon} and this old man comes calling. => ...De acuerdo, entonces. Descuida a {mon} y este viejo irá a verte.
+Always easy with you. Fee {fee|money}, I thawed it a bit. => Contigo siempre es fácil. Comisión: {fee|money}; la he derretido un poco.
+
+# pryce · breakdown
+This is where it ends. {mon} will seek another winter. => Aquí se acaba. {mon} buscará otro invierno.
+The ice with {club} didn't set. A shame. => El hielo con {club} no ha cuajado. Una pena.
+A waste of time. {club}, don't come back till it thaws. => Una pérdida de tiempo. {club}, no vuelvas hasta el deshielo.
+A shame. Perhaps patience ran short. See you next winter. => Una pena. Quizá faltó paciencia. Hasta el próximo invierno.
+
+# pryce · renewal
+{mon|poss} renewal. {years} seasons at {club}, well endured. => La renovación de {mon}. {years} temporadas en {club}: ha aguantado bien.
+One grows fond of a long home. Let me hear your terms. => Uno le coge cariño a su casa. Dime tus condiciones.
+This old man can't find a reason for {mon} to stay at {club}. => Este viejo no encuentra motivos para que {mon} siga en {club}.
+{years} more seasons. Good. {mon} says it likes the winters here. => {years} temporadas más. Bien. {mon} dice que le gustan los inviernos de aquí.
+
+# pryce · recommend
+Manager of {club}, I've long watched a {mon}. Come see within {days} days. => Mánager de {club}, llevo tiempo observando a {mon}. Ven a verlo en {days} días.
+{mon} for {wage|money} a season. In {days} days it goes elsewhere. => {mon} por {wage|money} por temporada. A los {days} días irá a otro sitio.
+...Business, so I tell you. {mon}, {days} days. => ...Es negocio, por eso te aviso. {mon}, {days} días.
+{club} hears first. {mon} runs deep. I'll give {days} days. => {club} se entera antes que nadie. {mon} tiene fondo. Te doy {days} días.
+
+# pryce · leakNews
+Word of {mon} flowed to {rival}. Water runs even under ice. => Lo de {mon} ha corrido hasta {rival}. El agua corre hasta bajo el hielo.
+{rival} asked about {mon}. An old man can't lie. => {rival} preguntó por {mon}. Un viejo no sabe mentir.
+Can't wait only on {club}. {rival} wants {mon} too. => No puedo esperar solo a {club}. {rival} también quiere a {mon}.
+
+# pryce · tierUp
+{club}, we've come to {tier}. Slowly, firmly. => {club}, hemos llegado a esto: {tier}. Despacio y con firmeza.
+
+# pryce · tierDown
+{club}, down to {tier}. The ice has thickened. => {club}, baja: {tier}. El hielo se ha hecho más grueso.
+
+# clair · greeting
+Manager of {club}? I'm Clair. I represent {mon}. Consider it an honor. => ¿Mánager de {club}? Soy Débora. Represento a {mon}. Considéralo un honor.
+So you've come to {agency}. Let's see if you're fit to deal with dragons. => Así que has venido a {agency}. A ver si vales para tratar con dragones.
+...{club}. Back again? If it's last time's level, leave. => ...{club}. ¿Otra vez? Si vienes como la última vez, márchate.
+Manager of {club}. Hmph, I hate to admit it, but you're different. Come in. => Mánager de {club}. Bah, me cuesta admitirlo, pero contigo es distinto. Pasa.
+
+# clair · demand
+{mon} wants {wage|money} a season, {years} seasons. A number worthy of dragons. => {mon} quiere {wage|money} por temporada, {years} temporadas. Una cifra digna de dragones.
+{years} seasons at {wage|money}. If you can't manage that, you're beneath this. => {years} temporadas a {wage|money}. Si no llegas a eso, no estás a la altura.
+{wage|money}, {years} seasons. You're not qualified to argue. => {wage|money}, {years} temporadas. No tienes nivel para discutir.
+For you, {wage|money} for {years} seasons. Not twice. => Para ti, {wage|money} por {years} temporadas. No lo repetiré.
+
+# clair · counter
+Ha! You call that an offer? {wage|money}, {years} seasons. Take it. => ¡Ja! ¿A eso lo llamas oferta? {wage|money}, {years} temporadas. Acéptalo.
+Beneath you. It takes {wage|money} for {years} seasons to be dragon-class. => No está a la altura. Hacen falta {wage|money} por {years} temporadas para un dragón.
+For you I'll come down a little. {wage|money}, {years} seasons. Be grateful. => Por ti bajaré un poco. {wage|money}, {years} temporadas. Agradécelo.
+
+# clair · insult
+That number... insults {mon}. Want to see a dragon's fury? => Esa cifra... insulta a {mon}. ¿Quieres ver la furia de un dragón?
+Manager of {club}, you don't know your place. => Mánager de {club}, no sabes cuál es tu sitio.
+Typical {club}. Unfit to face dragons. => Típico de {club}. No vale para medirse con dragones.
+...That's not like you. Never bring that number up in front of {mon} again. => ...Eso no es propio de ti. No vuelvas a decir esa cifra delante de {mon}.
+
+# clair · accept
+Hmph, fine. I entrust {mon} to you. Fee {fee|money}. Consider it an honor. => Bah, está bien. Te confío a {mon}. Comisión: {fee|money}. Considéralo un honor.
+Agreed. May {mon} show its class at {club}. => De acuerdo. Que {mon} demuestre su categoría en {club}.
+...Agreed, then. Neglect {mon} and the dragons come calling. => ...De acuerdo, entonces. Descuida a {mon} y te visitarán los dragones.
+I'll admit it. You're worth it. Fee {fee|money}, a little off. => Lo admito. Lo mereces. Comisión: {fee|money}, un poco menos.
+
+# clair · breakdown
+It's over. {mon} goes to a club of its class. => Se acabó. {mon} irá a un club de su categoría.
+{club} isn't worth another word. => {club} no merece ni una palabra más.
+Waste of time. {club}, don't think of coming back. => Pérdida de tiempo. {club}, ni se te ocurra volver.
+...Not this time. It isn't all your fault. See you again. => ...Esta vez no. No es todo culpa tuya. Ya nos veremos.
+
+# clair · renewal
+{mon|poss} renewal. {years} seasons at {club}, it kept its class. => La renovación de {mon}. {years} temporadas en {club} sin perder categoría.
+Dragons decide where dragons stay. State your terms. => Los dragones deciden dónde se quedan los dragones. Di tus condiciones.
+A reason for {mon} to stay at {club}? None. => ¿Un motivo para que {mon} siga en {club}? Ninguno.
+{years} more seasons. Fine. {mon} acknowledges you too. => {years} temporadas más. Está bien. {mon} también te reconoce.
+
+# clair · recommend
+Manager of {club}. I have a {mon} with class. Come within {days} days. => Mánager de {club}. Tengo a {mon}, que tiene categoría. Ven en {days} días.
+{mon}, {wage|money} a season. In {days} days it goes to another club. => {mon}, {wage|money} por temporada. A los {days} días irá a otro club.
+...I'm telling you out of duty. {mon}, {days} days. => ...Te aviso por deber. {mon}, {days} días.
+{club} sees it first. {mon} is dragon-class. {days} days. => {club} lo ve antes que nadie. {mon} tiene nivel de dragón. {days} días.
+
+# clair · leakNews
+I told {rival} about {mon}. Rumors spread where there's class. => Le he hablado de {mon} a {rival}. Donde hay categoría, corren los rumores.
+{rival} asked about {mon}. No reason to hide it. => {rival} preguntó por {mon}. No hay por qué ocultarlo.
+I let a little about {mon} slip to {rival}. {club}, hurry. I won't say it twice. => Le he dejado caer a {rival} algo sobre {mon}. {club}, date prisa. No lo diré dos veces.
+
+# clair · tierUp
+{club}, {tier}. ...I'll admit it. A little. => {club}: {tier}. ...Lo admito. Un poco.
+
+# clair · tierDown
+{club}, down to {tier}. You don't match my class. => {club}, baja: {tier}. No estás a mi altura.
+
+# valerie · greeting
+Manager of {club}... I'm Valerie. {mon}, such a beautiful one... => Mánager de {club}... Soy Valeria. {mon}... Qué belleza...
+You've come to {agency}... Let me design you a dreamlike contract. => Has venido a {agency}... Te diseñaré un contrato de ensueño.
+Manager of {club}... Last time's outfit didn't suit you. And this time? => Mánager de {club}... El modelo de la última vez no te quedaba bien. ¿Y ahora?
+Manager... Your side suits {mon}. I knew it would. => Mánager... A {mon} le sienta bien tu lado. Lo sabía.
+
+# valerie · demand
+{mon} wants {wage|money} a season, {years} seasons... Beauty has a price. => {mon} quiere {wage|money} por temporada, {years} temporadas... La belleza tiene un precio.
+{years} seasons at {wage|money}. This dress isn't altered. => {years} temporadas a {wage|money}. Este vestido no se arregla.
+{wage|money}, {years} seasons. Anything less... doesn't suit. => {wage|money}, {years} temporadas. Menos... no le sienta bien.
+For you... {wage|money} for {years} seasons. A custom order. => Para ti... {wage|money} por {years} temporadas. Hecho a medida.
+
+# valerie · counter
+That number's stitching is rough... Let's mend it to {wage|money}, {years} seasons. => Esa cifra tiene malas costuras... Arreglémosla: {wage|money}, {years} temporadas.
+Just a bit more lace... {wage|money} for {years} seasons completes it. => Un poco más de encaje... Con {wage|money} por {years} temporadas queda perfecto.
+...Final fitting. {wage|money}, {years} seasons. => ...Última prueba. {wage|money}, {years} temporadas.
+For you I'll take up a hem. {wage|money}, {years} seasons. => Por ti subiré el dobladillo. {wage|money}, {years} temporadas.
+
+# valerie · insult
+That number... I hear {mon|poss} wings tearing. => Esa cifra... Oigo rasgarse las alas de {mon}.
+Manager of {club}, do you not know beauty... => Mánager de {club}, ¿es que no sabes lo que es la belleza...?
+Typical {club}... Our tastes don't match. => Típico de {club}... Nuestros gustos no casan.
+...That isn't like you. {mon} is sad. => ...Eso no es propio de ti. {mon} está triste.
+
+# valerie · accept
+Finished... Dress {mon} beautifully. Fee {fee|money}. => Terminado... Viste bien a {mon}. Comisión: {fee|money}.
+Agreed. {mon} will suit {club|poss} colors. => De acuerdo. A {mon} le sentarán bien los colores de {club}.
+...Agreed, then. I'll be watching {mon|poss} beauty. => ...De acuerdo, entonces. Estaré pendiente de la belleza de {mon}.
+Working with you is always a joy. Fee {fee|money}, a little less. => Trabajar contigo siempre es una alegría. Comisión: {fee|money}, un poco menos.
+
+# valerie · breakdown
+That's as far as it goes... {mon} will shine on another stage. => Hasta aquí... {mon} brillará en otro escenario.
+The colors with {club} didn't match... => Los colores no casaban con {club}...
+A waste of time. {club}, don't come to the next collection. => Una pérdida de tiempo. {club}, no vengas a la próxima colección.
+This design went askew... See you next season. => Este diseño se ha torcido... Hasta la próxima temporada.
+
+# valerie · renewal
+{mon|poss} renewal... {years} seasons at {club}, a good match. => La renovación de {mon}... {years} temporadas en {club}: una buena combinación.
+Fairies see the color of where they stay... Let me hear your terms. => Las hadas ven el color de su hogar... Dime tus condiciones.
+A reason for {mon} to stay at {club}... I can't see one. => Un motivo para que {mon} siga en {club}... No lo veo.
+{years} more seasons... Yes, {mon} likes these colors too. => {years} temporadas más... Sí, a {mon} también le gustan estos colores.
+
+# valerie · recommend
+Manager of {club}, I have a beautiful {mon}... Please see it within {days} days. => Mánager de {club}, tengo a {mon}, una preciosidad... Ven a verlo en {days} días.
+{mon} for {wage|money} a season... In {days} days it goes to another stage. => {mon} por {wage|money} por temporada... A los {days} días irá a otro escenario.
+{club} sees it first... {mon} is dreamlike. {days} days. => {club} lo ve antes que nadie... {mon} es un sueño. {days} días.
+
+# valerie · leakNews
+Word of {mon} drifted to {rival}... Beauty can't be hidden. => Lo de {mon} ha llegado hasta {rival}... La belleza no se puede ocultar.
+{rival} asked about {mon}... I answered as in a dream. => {rival} preguntó por {mon}... Respondí como en un sueño.
+I don't wait only on {club}... {rival} wants {mon} too. => No espero solo a {club}... {rival} también quiere a {mon}.
+I let a little about {mon} slip to {rival}. {club}, come before the bloom fades... => Le he dejado caer a {rival} algo sobre {mon}. {club}, ven antes de que se marchite...
+
+# valerie · tierUp
+Relations with {club}: {tier}... A lovely color. => Relación con {club}: {tier}... Un color precioso.
+
+# valerie · tierDown
+Relations with {club} fell to {tier}... The color has faded. => La relación con {club} baja: {tier}... El color se ha apagado.
+
+# piers · greeting
+Manager of {club}, yeah? Piers. {mon|poss} agent and lead vocal... kidding. => Mánager de {club}, ¿no? Soy Nerio. Agente de {mon} y vocalista... Es broma.
+This is {agency}. It's dark backstage, but we can talk. => Esto es {agency}. Entre bastidores está oscuro, pero se puede hablar.
+...{club}, back again. Last gig was the worst. => ...{club}, otra vez. El último concierto fue el peor.
+Oh, the {club} manager. Good to see you. {mon} talks about you. => Anda, mánager de {club}. Me alegra verte. {mon} habla de ti.
+
+# piers · demand
+{mon} wants {wage|money} a season, {years} seasons. Headliner rates. => {mon} quiere {wage|money} por temporada, {years} temporadas. Caché de cabeza de cartel.
+{years} seasons at {wage|money}. That's our band's setlist. => {years} temporadas a {wage|money}. Ese es el repertorio de la banda.
+{wage|money}, {years} seasons. Haggle and the show's cancelled. => {wage|money}, {years} temporadas. Si regateas, se cancela el concierto.
+For you, {wage|money} for {years} seasons. Fan discount. => Para ti, {wage|money} por {years} temporadas. Descuento de fan.
+
+# piers · counter
+That's off-key. {wage|money}, {years} seasons and it harmonizes. => Eso desafina. Con {wage|money} y {years} temporadas suena bien.
+Turn it up. {wage|money} for {years} seasons. That's the proper sound. => Sube el volumen. {wage|money} por {years} temporadas. Así debe sonar.
+...Last song. {wage|money}, {years} seasons. => ...Última canción. {wage|money}, {years} temporadas.
+For you I'll drop a note. {wage|money}, {years} seasons. => Por ti bajo una nota. {wage|money}, {years} temporadas.
+
+# piers · insult
+That number... you just booed {mon}? Get off the stage. => Esa cifra... ¿Acabas de abuchear a {mon}? Fuera del escenario.
+Manager of {club}, that's noise. Not music. => Mánager de {club}, eso es ruido. No música.
+Typical {club}. That's the audience you are. => Típico de {club}. Ese es el público que sois.
+...That's not like you. Don't say that in front of {mon}. => ...Eso no es propio de ti. No lo digas delante de {mon}.
+
+# piers · accept
+Alright, it's a deal. Put {mon} on stage. Fee {fee|money}. => Vale, trato hecho. Saca a {mon} al escenario. Comisión: {fee|money}.
+Encore. May {mon} ring out proper at {club}. => Un bis. Que {mon} suene como debe en {club}.
+...Deal. Neglect {mon} and I'll curse you in song. => ...Hecho. Descuida a {mon} y te dedicaré una canción maldita.
+That's you alright. Fee {fee|money}, cut as fan service. => Así eres tú. Comisión: {fee|money}, rebajada para los fans.
+
+# piers · breakdown
+Show's over. {mon} will find another stage. => Se acabó el concierto. {mon} buscará otro escenario.
+{club} and I were off-key. Some days are like that. => {club} y yo desafinamos. Hay días así.
+Waste of time. {club}, don't buy another ticket. => Pérdida de tiempo. {club}, no compres otra entrada.
+Not this time. Not all on you. See you at the next gig. => Esta vez no. No es todo culpa tuya. Nos vemos en el próximo concierto.
+
+# piers · renewal
+{mon|poss} renewal. {years} seasons at {club}, a good tour. => La renovación de {mon}. {years} temporadas en {club}: una buena gira.
+The band picks its venue. Give me your terms. => La banda elige la sala. Dame tus condiciones.
+{years} more seasons. Fine. {mon} says it likes you. => {years} temporadas más. Vale. {mon} dice que le gustas.
+
+# piers · recommend
+Manager of {club}. Got a {mon} worth hearing. Come within {days} days. => Mánager de {club}. Tengo a {mon}, que merece oírse. Ven en {days} días.
+{mon} for {wage|money} a season. In {days} days it goes to another stage. => {mon} por {wage|money} por temporada. A los {days} días irá a otro escenario.
+...Telling you out of duty. {mon}, {days} days. => ...Te aviso por deber. {mon}, {days} días.
+{club} hears first. {mon} is the real sound. {days} days. => {club} se entera antes que nadie. {mon} suena de verdad. {days} días.
+
+# piers · leakNews
+Told {rival} a bit about {mon}. Word of mouth is promo. => Le he contado a {rival} algo de {mon}. El boca a boca es promoción.
+{rival} asked about {mon}. I don't lie. => {rival} preguntó por {mon}. Yo no miento.
+Let a little about {mon} slip to {rival}. {club}, hurry. => Le he dejado caer a {rival} algo sobre {mon}. {club}, date prisa.
+
+# piers · tierUp
+{club}, relations at {tier}. Nice riff. => {club}, relación: {tier}. Buen riff.
+
+# piers · tierDown
+{club}, down to {tier}. The note slipped. => {club}, baja: {tier}. Se ha ido la nota.
+
+# Por qué es un derbi (no lo dicen los agentes, pero el juego lo guarda en el mismo fichero)
+Red's hometown and the city where his rival Blue became Gym Leader => El pueblo de Rojo y la ciudad donde su rival Azul fue líder de gimnasio
+The starting towns of four regions — home to the professors' labs => Los pueblos donde empieza la aventura en cuatro regiones
+Oreburgh Gym Leader Roark and Canalave Gym Leader Byron are father and son => Roco, líder de Oreburgh, y Acerón, líder de Canalave, son hijo y padre
+Home cities of Electric-type Gym Leaders => Ciudades de líderes de gimnasio de tipo Eléctrico
+Home cities of Fighting-type Gym Leaders => Ciudades de líderes de gimnasio de tipo Lucha
+Home cities of Ice-type Gym Leaders => Ciudades de líderes de gimnasio de tipo Hielo
+Pokémon Tower and the Ghost-type Gym Leader's city => La Torre Pokémon y la ciudad del líder de gimnasio de tipo Fantasma
+Home cities of Rock-type Gym Leaders => Ciudades de líderes de gimnasio de tipo Roca
+Port cities linked by the S.S. Aqua => Ciudades portuarias unidas por el S.S. Aqua
+Big cities with a department store => Grandes ciudades con centro comercial
+Home of the TV station and the Radio Tower => La ciudad de la televisión y la de la Torre Radio
+Home of Silph Co. and the Devon Corporation => Las sedes de Silph S.A. y Devon S.A.
+Towns at the foot of a volcano => Pueblos al pie de un volcán
+Indigo Plateau Champion Lance hails from Blackthorn City => Lance, el campeón de la Meseta Añil, es de Blackthorn
+Port cities with a lighthouse => Ciudades portuarias con faro
+Cities of flowers and perfume => Ciudades de flores y perfumes
+Home cities of Water-type Gym Leaders => Ciudades de líderes de gimnasio de tipo Agua

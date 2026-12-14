@@ -1,0 +1,220 @@
+# Avisos cuando una acción no se puede hacer.
+[err]
+cheapSigningListLocked: Fichado como agente libre por menos de la mitad de su valor: no se puede poner en venta hasta el final de la temporada {n} (aunque sí pueden llegar ofertas).
+clubNotFound: No se ha encontrado el club.
+presetSlotUnknown: Ese equipo guardado no existe.
+presetEmptySlot: Ese equipo guardado está vacío.
+notOwned: Ese Pokémon no es tuyo.
+pokemonNotFound: No se ha encontrado el Pokémon.
+captainLocked: Ya has nombrado capitán esta temporada: el brazalete no puede cambiar hasta que acabe la temporada {season}.
+captainFirstTeamOnly: Solo puede ser capitán un Pokémon inscrito en el primer equipo.
+cannotProcess: No se puede hacer.
+unknownMessage: Mensaje desconocido.
+messageAlreadyHandled: Ya has respondido a este mensaje.
+lotNotFound: No se ha encontrado el lote.
+auctionClosed: Esa subasta ya ha terminado.
+cannotBid: No puedes pujar (no te llega el dinero o ya vas ganando).
+megaItemLimit: Vende el objeto Mega que tienes antes de comprar otro. (Muy difícil: solo uno a la vez)
+keyItemOwned: El club ya tiene esto: {item}. Solo uno por club.
+keyItemLimit: En Muy difícil solo puedes tener un equipamiento del club a la vez. Vende el que tienes antes de comprar otro.
+keyItemLockedInMatch: No se puede comprar ni vender equipamiento del club durante un partido.
+keyItemUseFacilityShop: El equipamiento del club se compra en su propia sección de la tienda.
+gimmickPolicyUnavailable: El uso de recursos especiales solo existe en partidas con recursos especiales de combate.
+gimmickPolicyLocked: No se puede cambiar el uso de recursos especiales durante un partido.
+gimmickPolicyUnknown: Opción desconocida.
+notUnderContract: Ese Pokémon no tiene contrato con nosotros.
+renewalRefusedSulking: {name} está a disgusto en el club y no quiere hablar de renovar.
+contractLengthRange: Los contratos duran entre {min} y {max} temporadas.
+renewalCooldown: Tras romperse la negociación, {name} no volverá a hablar de renovar hasta el {until}.
+enterWage: Escribe un sueldo.
+renewalTalksEnded: A {name} no le convencen las condiciones: ha roto la negociación y no hablará de renovar en 2 semanas.
+wageInsulted: La oferta es ridícula y {name} se ha ofendido. Pide {wage} por temporada.
+wageWants: {name} quiere un sueldo de {wage} por temporada.
+refuseLowerDivision: {name} no quiere hablar con un club de una liga inferior. Busca un escenario más grande.
+refuseLoyal: {name} quiere seguir en su club y no negociará.
+sellOnOptions: Elige un porcentaje de futura venta: {options}.
+registrationWeekly: Con el mercado cerrado solo puedes cambiar las listas una vez por semana.
+registrationIncomplete: Inscribe antes una plantilla válida: entre {min} y {max} Pokémon en el primer equipo y como mucho {academyMax} en el filial (Club › Todos).
+registrationLocked: Ahora no puedes cambiar las listas.
+notOwnedNames: Estos Pokémon no son tuyos: {names}.
+legendRegisterDivisionNames: Los Pokémon legendarios solo se pueden inscribir en {div}.ª División (los singulares, en cualquiera): {names}.
+legendRegisterDivision: Los Pokémon legendarios solo se pueden inscribir en {div}.ª División (los singulares, en cualquiera).
+firstMax: En el primer equipo cabe como mucho {count} Pokémon. || En el primer equipo caben como mucho {count} Pokémon.
+academyMax: En el filial cabe como mucho {count} Pokémon. || En el filial caben como mucho {count} Pokémon.
+firstMin: El primer equipo necesita al menos {count} Pokémon. || El primer equipo necesita al menos {count} Pokémon.
+academyMin: El filial necesita al menos {count} Pokémon (un Pokémon puede estar en las dos listas).
+regConfirmNeeded: Revisa la plantilla de esta temporada y pulsa [Inscribir tal cual] para seguir.
+regConfirmFirstMin: El primer equipo tiene {n}: inscribe al menos {min}.
+regConfirmFirstMax: El primer equipo tiene {n}: caben como mucho {max}.
+regConfirmAcademyMin: El filial tiene {n}: inscribe al menos {min} (un Pokémon puede estar en las dos listas).
+regConfirmAcademyMax: El filial tiene {n}: caben como mucho {max}.
+regConfirmOwnedMax: Tienes {n} Pokémon y el límite es {max}. Antes tienes que vender o rescindir a alguno.
+notSulking: Ese Pokémon no está a disgusto en el club.
+talkWeekly: Solo puedes tener una charla a solas por semana.
+talkLocked: Aún no se le puede hacer cambiar de opinión hablando.
+notEnoughMoney: No tienes dinero suficiente (hacen falta {price}).
+auctionFundsCommitted: Si se aparta lo que pujas en otros lotes ({committed}), no te llega el dinero (hacen falta {price}).
+notSoldInShop: La tienda no vende ese objeto.
+notThisMonthsSpecial: Ese objeto de evolución especial no es de los de este mes.
+battleItemNotInStock: Ese objeto de combate no está ahora a la venta o ya se ha vendido.
+noCandy: No tienes Caramelos Sabiduría.
+candyUsed: Ese Pokémon ya ha comido un caramelo.
+candyInt3: Un Pokémon con INT 3 no puede usar caramelos.
+noYouthCandy: No tienes esto: {name}.
+youthCandyUsed: Ese Pokémon ya lo ha comido: {name} (una vez en la vida).
+youthCandyNotFinal: Solo pueden comerlo Pokémon evolucionados del todo.
+youthCandyZeroTwilight: Su declive es del 0 %, así que no tendría efecto.
+squadFullEgg: Tienes {count} Pokémon, el máximo, y no puedes comprar un huevo.
+itemLockedInMatch: No se pueden cambiar los objetos equipados durante un partido.
+itemNoneLeft: No te queda ninguno de esos objetos.
+sellCountInvalid: La cantidad a vender debe ser un número entero de al menos 1.
+sellNotOwned: No tienes esto: {item}.
+sellNoPrice: Este objeto no tiene precio en la tienda y no se puede vender: {item}.
+sellAllHeld: Todas tus unidades las llevan Pokémon ({item}): antes quítasela a alguno.
+sellTooMany: Puedes vender como mucho {n} ({item}); las demás las llevan Pokémon.
+noSuchDrive: Ese Disco de movimiento no existe.
+driveNotInStock: Ese Disco de movimiento no está ahora a la venta o ya se ha vendido.
+driveIncompatible: Este Pokémon no puede aprender ese movimiento.
+driveNotFinal: Solo los Pokémon evolucionados del todo pueden usar Discos de movimiento (al evolucionar se sortean de nuevo todos los movimientos).
+driveKnown: Ya conoce ese movimiento.
+driveSignatureLocked: Los movimientos exclusivos no se pueden sustituir.
+driveLocked: No se pueden cambiar movimientos durante un partido.
+candyNotInStock: Este mes no hay en la tienda: {item}.
+noSpecialCandy: No tienes esto: {item}.
+candyOncePerMon: Este Pokémon ya lo ha comido: {item}.
+pureCandyNotFinal: Solo los Pokémon evolucionados del todo pueden comer un Caramelo Puro. Al evolucionar se sortean de nuevo los movimientos, así que mejor espera.
+memoryCandyNotSold: El Caramelo Recuerdo solo se vende en partidas de dificultad Imposible.
+noMemoryCandy: No tienes ningún Caramelo Recuerdo.
+memoryCandyNotTurned: Solo se le puede dar a un Pokémon renegado.
+chaosCandyNoChange: No se pueden redistribuir las características de este Pokémon.
+candyLocked: No se puede dar un caramelo a un Pokémon durante su partido.
+shinyEggAlreadyBought: Ya has comprado el Huevo Resplandeciente en esta partida.
+drivePickMove: Elige el movimiento que quieres sustituir.
+driveBadReplace: No se ha encontrado el movimiento que quieres sustituir.
+noDriveOwned: No tienes ese Disco de movimiento.
+noFiveDrive: No tienes ningún Disco de cinco.
+fiveDriveUsed: Este Pokémon ya ha usado un Disco de cinco.
+fiveDriveNotOffered: Ese movimiento no es uno de los que se ofrecen.
+noMint: No tienes ninguna Menta.
+mintLocked: No se puede cambiar la naturaleza durante un partido.
+mintBadNature: Naturaleza desconocida.
+mintSameNature: Ya tiene esa naturaleza.
+staffRoleTaken: Ya tienes a alguien en este puesto: {role}. Despídele antes de contratar a otra persona.
+staffCap: Un club de {div}.ª División puede tener como mucho {count} personas contratadas.
+unknownStaff: No se ha encontrado a esa persona.
+staffTaken: Ya trabaja en otro club.
+notOurStaff: No trabaja en nuestro club.
+listingClosed: Ese anuncio ya está cerrado.
+windowClosed: El mercado está cerrado. Solo puedes fichar agentes libres.
+ownListing: Ese anuncio es de tu propio club.
+transferBanned: No puedes fichar por la crisis económica del club.
+banFreeAgent: Con la prohibición de fichar tampoco se puede contratar a agentes libres.
+squadFull: Ya tienes {count} Pokémon, el máximo.
+sGap: Los clubes {gap} o más divisiones por debajo del vendedor no pueden comprar a un Pokémon de rango S.
+divisionOrAboveOnly: Solo pueden negociar clubes de {div}.ª División o superior.
+division1Only: Solo pueden negociar clubes de 1.ª División.
+noOwnerClub: Ese Pokémon no pertenece a ningún club.
+ownMon: Ese Pokémon ya es tuyo.
+legendSpecialOnlyDiv: Solo se puede negociar por un legendario cuando su club lo anuncia como venta especial, y solo desde la {div}.ª División.
+legendSpecialOnly1: Solo se puede negociar por un legendario cuando su club lo anuncia como venta especial, y solo desde la 1.ª División.
+mythicalSpecialOnly: Solo se puede negociar por un singular cuando su club lo anuncia como venta especial; entonces puede hacerlo un club de cualquier división.
+legendSpecialOnly: Solo se puede negociar por un legendario cuando sale como venta especial.
+legendSpecialOnly015: Los Pokémon legendarios y singulares (grado L) nunca salen al mercado normal. Llegan por ventas especiales, ofertas de agentes, como agentes libres y similares. Se pueden fichar, inscribir y alinear en todas las divisiones, hasta {entry} por convocatoria y {own} por club.
+sellerKeyPlayer: {club}: es un jugador clave y no se vende.
+sellerRivalKept: {club}: no se vende hasta el final de la temporada {season}.
+sellerThinSquad: {club}: tienen muy poca plantilla para vender a un Pokémon del primer equipo.
+negFailedThisWindow: La negociación ya se ha roto en este periodo de fichajes.
+negAlreadyFailed: Esa negociación ya se ha roto.
+notFeeStage: Ahora no se está negociando el traspaso.
+enterFee: Escribe el precio del traspaso.
+noCounter: No hay ninguna contraoferta que aceptar.
+signingFeeNonNegative: La prima de fichaje debe ser 0 o más.
+notWageStage: Ahora no se está negociando el sueldo.
+notFreeAgent: Ese Pokémon no es agente libre.
+faCooldown: Tras romperse la negociación, {name} no volverá a hablar hasta el {until}.
+faTalksEnded: A {name} no le convencen las condiciones: ha roto la negociación y no hablará en 2 semanas.
+unknownOffer: Oferta desconocida.
+offerHandled: Esa oferta ya está resuelta.
+noClub: No tiene club.
+notOurMon: Ese Pokémon no es tuyo.
+listUntransferable: Este Pokémon no se puede traspasar esta temporada.
+listInMatch: No se puede poner en venta a un Pokémon que está jugando.
+alreadyListed: Ya está en venta.
+askingRaisePromise: Le prometiste dejarle salir, así que solo puedes bajar el precio. Si lo quitas de la venta, rompes la promesa.
+askingPositive: El precio debe ser mayor que 0.
+notListed: Ese Pokémon no está en venta.
+alreadyRetired: Esta partida ya terminó con tu retirada
+notRetired: Solo puedes continuar una partida después de su final
+retireLocked: Solo puedes retirarte después de ganar la 1.ª División y estas copas: {red}, {oak} y {ketchum}
+retireLockedMasters: Solo puedes retirarte después de ganar la 1.ª División y estas copas: {red}, {oak}, {ketchum} y {masters}
+retireLockedTitles: Para retirarte, gana todas las competiciones de la lista de Carrera.
+noLiveMatch: No se está viendo ningún partido.
+notTypeCupMatch: Ese partido no es de la {cup}.
+matchAlreadyPlayed: Ese partido ya se ha jugado: mira la repetición.
+typeCupNotToday: Ese partido no es hoy.
+noTypeCupReplay: No se ha guardado la repetición de este partido.
+matchOver: El partido ha terminado.
+betweenSetsOrderOnly: Entre sets solo se puede cambiar el orden, no los Pokémon que participan.
+noPlayerMatchToday: Tu club no juega hoy.
+unknownClubId: Club desconocido: {id}
+retiredReadOnly: Esta partida terminó con tu retirada (solo lectura)
+noGame: No hay ninguna partida empezada
+inboxBlocking: Hay una carta en el buzón que necesita tu decisión
+watchNoteNotWatched: Añade al Pokémon a tu lista de seguimiento antes de escribir una nota
+watchOwnMon: No puedes seguir a tus propios Pokémon
+unsupportedCommand: Esa acción aún no está disponible
+entryMaxSixUnique: Una convocatoria tiene como mucho 6 Pokémon distintos
+entryMaxUnique: Una convocatoria tiene como mucho {n} Pokémon distintos
+entryOwnOnly: Solo puedes convocar a tus Pokémon
+refuseOwnOnly: Solo puedes rechazar convocatorias de tus Pokémon
+finishMatchFirst: Termina antes el partido en curso
+emptySlot: Ese hueco de guardado está vacío: {slot}
+saveTooOld: Esta partida es de una versión antigua y no se puede cargar: empieza una nueva.
+saveTooNew: Esta partida es de una versión más reciente ({version}). Actualiza el juego.
+saveFormatN: formato de guardado {n}
+lookPickGender: Elige un género
+lookNoStyle: Ese aspecto no existe
+lookWrongGender: Ese aspecto no corresponde al género elegido
+legendApproachClosed: Esta oferta ya no está disponible.
+legendEventNoNegotiation: Esta oferta urgente tiene condiciones fijas: no se negocia.
+legendApproachGone: {name} ya no está disponible.
+legendCapReached: Un club puede tener como mucho {count} Pokémon legendarios o singulares.
+legendNeedsDivision1: Los Pokémon legendarios y singulares solo se unen a clubes de {div}.ª División.
+legendBonusMoney: No tienes {fee} para la prima de fichaje.
+legendSaleLocked: Se unió a ti por voluntad propia esta temporada: no se puede vender hasta la próxima.
+acquiredSaleLocked: Los Pokémon fichados esta temporada no se pueden vender hasta la próxima.
+freeAgentSaleLocked: Fichado como agente libre: se puede vender desde la temporada {n}
+legendTalksEnded: {name} ha roto la negociación y ha vuelto a la naturaleza.
+arrivalAgreedElsewhere: Este Pokémon ya ha acordado irse a otro club.
+arrivalAlreadyMine: Este Pokémon ya ha acordado venir con nosotros: míralo en Por llegar, en el mercado.
+offerWithdrawn: {club} ya no puede cerrar esta operación ({reason}) y se ha retirado la oferta. El Pokémon se queda contigo.
+offerReasonMoney: no le queda presupuesto para el traspaso y el sueldo
+offerReasonSquad: no le quedan plazas en la plantilla
+offerReasonBan: tiene prohibido fichar
+offerReasonLegend: no puede inscribir a otro Pokémon legendario o singular
+offerReasonGone: el club o el Pokémon ya no están
+fundsCommitted: Si se aparta el dinero de los fichajes pendientes y de las pujas, no te llega (hacen falta {need} y tienes {have}).
+arrivalNotFound: Ese fichaje pendiente ya no existe.
+noRivalBid: No hay ninguna oferta rival que responder.
+rivalNotBeaten: No basta para superar la oferta de {club|poss}: con estas condiciones hacen falta al menos {wage}/temporada.
+noSuchEvoStone: Esa piedra evolutiva no existe.
+signatureNotInStock: El disco de {move} no está a la venta. Los discos de movimientos exclusivos llegan con la reposición de la tienda mientras uno de nuestros Pokémon pueda aprender el movimiento.
+evoStoneNotInStock: No está a la venta: {stone}. Llega en la próxima reposición de la tienda mientras haya un Pokémon esperándola.
+noEvoStoneOwned: No tienes esta piedra: {stone}.
+evoStoneLocked: No se puede usar una piedra en un Pokémon que está jugando un partido.
+evoStoneWrong: Esta piedra no sirve: {stone}. Este Pokémon solo puede evolucionar por la línea que se muestra en su línea evolutiva, que necesita: {need}.
+evoStoneNotReady: Este Pokémon aún no está listo: usa la piedra cuando su evolución llegue al 100 %.
+evoStoneNotNeeded: Este Pokémon no evoluciona con una piedra evolutiva.
+nicknameTooLong: El nombre puede tener como mucho {max} caracteres.
+nicknameInvalid: El nombre no puede tener saltos de línea ni caracteres de control.
+nicknameCalledUp: Este Pokémon está convocado para la Copa Next: cámbiale el nombre cuando acabe el torneo.
+releaseInMatch: No se puede rescindir a un Pokémon que está jugando hasta que acabe su último set.
+releaseCalledUp: Este Pokémon está convocado para la Copa Next: no se le puede rescindir hasta que acabe el torneo.
+releaseUntransferable: A este Pokémon no se le puede rescindir.
+releaseLegendLocked: Se unió a ti por voluntad propia esta temporada: no se puede vender ni rescindir hasta la próxima.
+releaseAcquiredLocked: A los Pokémon fichados esta temporada no se les puede vender ni rescindir hasta la próxima.
+releaseFeeShort: Rescindir ahora cuesta {fee} de indemnización (tienes {have}).
+retirementAdviceUnavailable: A este Pokémon no se le puede aconsejar la retirada.
+retirementScheduled: Este Pokémon ha aceptado retirarse al final de la temporada.
+releaseEndNotExpiring: Su contrato llega hasta la temporada {n}: dejarle ir al final solo vale para contratos que acaban esta temporada. Usa Rescindir ahora.
+releaseEndScheduled: Ya está decidido que se vaya cuando acabe su contrato, al final de la temporada.

@@ -1,0 +1,207 @@
+# Tienda, subasta mensual y Discos de movimiento.
+[shop]
+departments: Secciones de la tienda
+deptBattle: Objetos de combate
+deptBerries: Bayas
+deptCandy: Caramelos y mentas
+deptClub: Equipamiento del club
+deptEvolution: Evolución y movimientos
+deptEggs: Huevos
+deptSpecial: Objetos especiales
+personalBattle: Objetos de combate
+personalSpecial: Objetos de evolución especial
+personalBasic: Bayas y artículos habituales
+personalHelp: Elige objetos y movimientos para tus Pokémon. Antes de comprar, compara tus ahorros con la ayuda del club.
+openPersonal: Ver objetos y movimientos
+personalDriveLearnable: Tu Pokémon puede aprender este movimiento
+personalOptions: Opciones de compra
+personalDriveSearch: Buscar por movimiento, tipo o efecto
+clearPersonalSearch: Borrar búsqueda
+personalNoClub: Pago del club · sin contrato
+personalConsumables: Consumibles personales
+personalAuction: En esta subasta pujan los clubes. Como deportista puedes seguir los lotes y sus precios.
+personalEnded: Este deportista se ha retirado. Ya no se puede comprar.
+personalCandyConfirm: El declive baja del {now} % al {after} %. Se paga con tus ahorros y se usa al momento. Solo se puede una vez en la vida.
+personalLocked: Disponible cuando termine el partido.
+pageSub: Los objetos son para siempre · para que varios Pokémon lleven el mismo hacen falta varias unidades
+tabShop: Tienda
+tabDrives: Discos de movimiento
+tabAuction: Subasta mensual
+funds: Dinero: {amount|money}
+discountShop: Descuento en tienda por personal de economía: −{pct} %
+discountAuction: Descuento en subasta por personal de economía: −{pct} %
+listPrices: Precio de catálogo
+owned: Tienes {n}
+ownedCount: Tienes {n}
+buy: Comprar
+soldOut: Agotado
+cantAfford: No te llega
+cantBuy: No disponible
+notEnoughFunds: No tienes dinero suficiente.
+buyWithPrice: Comprar ({price|money})
+confirmBuyTitle: Confirmar compra
+confirmBuyBody: Vas a comprar {label} por {price|money}.
+keyItemsTitle: Equipamiento del club
+keyItemOwned: Ya lo tienes
+keyItemOwnedTip: Solo uno por club.
+keyItemsNote: Uno por club, vale para todos los partidos · se activa en los detalles de cada Pokémon (Z: equipa un cristal Z) · una vez por set para todo el equipo, y solo uno de estos: Gigamax > Teracristalización > Movimiento Z · un Pokémon por recurso en cada convocatoria · quien lleva su megapiedra o un cristal Z no puede usar Gigamax ni teracristalizarse
+zBundle: Cristales Z
+soldMonthly: Ya lo has comprado de esta remesa. Espera a la próxima reposición.
+soldDisplay: Ya lo has comprado de este surtido. Espera a la próxima reposición.
+relatedItem: ★ Un objeto de evolución especial que puede usar uno de tus Pokémon
+relatedBoost: ★ Potencia los movimientos de tipo {type} de tus Pokémon (p. ej., {mon})
+boughtItem: Has comprado {name}
+boughtEgg: Has comprado {name}. Eclosiona en {days}.
+boughtCandy: Has comprado un Caramelo Sabiduría
+boughtDrive: Has comprado {name}. Úsalo en Club › Inventario.
+monthlySTitle: Objetos de evolución especial (S): {count} nuevos cada día de subasta (1 de cada)
+monthlySEmpty: No quedan objetos de evolución especial.
+monthlySNote: Quien lleva un objeto de evolución especial evoluciona en cuanto entra al combate. Los que pueden usar tus Pokémon salen más a menudo.
+eggsTitle: Huevos: la cantera de tu club
+eggTopShare: Mejor {n} % de OVR de su especie
+eggTopShareTip: El Pokémon que nazca estará, con seguridad, en ese porcentaje de mejor OVR entre los recién nacidos de su especie.\nOVR = valores individuales (suma B′) + INT×50 + DET.
+eggNoLimit: Sin calidad mínima
+eggInfo: Eclosiona {days} después de la compra · Pokémon de primera fase · contrato hasta el final de la temporada siguiente a la eclosión
+eggRoster: Tienes {n} / {max} (con huevos: {total})
+eggPending: Por eclosionar: {list}
+eggNote: Fíjate en las fechas de eclosión. En cuanto nace, el Pokémon cuenta en la plantilla.
+candyTitle: Caramelos (consumibles · siempre disponibles)
+specialCandyTitle: Caramelos especiales (pueden llegar cada mes)
+specialCandyStockNote: En cada reposición mensual, cada caramelo tiene un {base} % de probabilidad de llegar ({upper} % desde la {div}.ª División), con un máximo de uno de cada. También pueden salir en la subasta.
+specialCandyNotStocked: Este mes no hay
+specialCandyResale: Reventa: {price}
+shinyEgg: Huevo Resplandeciente
+shinyEggDesc: Un huevo del que nace un Pokémon de otro color. Será de una especie que puede megaevolucionar, con un OVR en el mejor 1 % de su especie. Solo se puede comprar uno por partida. Tarda en eclosionar lo mismo que un Huevo prémium.
+shinyEggShopNote: Uno por partida: después de comprarlo no vuelve a aparecer.
+shinyEggBought: Has comprado el Huevo Resplandeciente. No volverá a aparecer en esta partida.
+shinyEggTraits: Variocolor · Mega · mejor {n} % de OVR
+fixedPriceNote: Precio fijo: no se aplican los descuentos del personal.
+eggHighNote: De los Huevos prémium solo nacen líneas con una forma final fuerte.
+auctionDriveOwned: Tienes ×{n}
+auctionDriveLot: Disco de movimiento: {move} ({tier})
+auctionDriveNote: Lote de la subasta de este mes. Se muestran el nivel y el movimiento.
+listPriceMega: Megapiedra
+wisdomCandy: Caramelo Sabiduría
+candyDesc: Consumible que sube 1 punto la INT.
+candyTarget: (Elige a quién dárselo en Club.)
+berriesTitle: Bayas (siempre disponibles)
+battleTitle: Objetos de combate: {count} en este surtido (1 de cada)
+itemSearchPh: Buscar por nombre o efecto
+itemSearchAria: Buscar objetos
+battleRefresh: Cada día de subasta (el 1 de cada mes del juego) llegan {size} objetos de combate nuevos
+currentDisplay: (surtido actual: {date})
+nextRefresh: Próxima reposición:
+noResults: Sin resultados.
+auctionPast: Mes pasado ·
+auctionSettled:  · cerrada
+auctionCloses: Cierre: {date}
+auctionClosed: Pujas cerradas: {date}
+auctionTitle: Subasta de este mes: abre el 1 de cada mes durante {days} días (bayas {b} · objetos de combate {a} · evolución especial {s} · Discos de movimiento {drive}{candy})
+auctionTitleCandy:  · caramelos {n}
+auctionTitleCandyMaybe: , a veces un caramelo
+auctionOldRuleNote: La subasta de este mes se abrió con las reglas anteriores (bayas {b} · objetos de combate {a} · evolución especial {s} · Discos de movimiento {drive}{candy}). Desde el mes que viene tendrá el doble: bayas {nb} · objetos de combate {na} · evolución especial {ns} · Discos de movimiento {nd}{ncandy}.
+auctionOldDrivePriceNote: Los Discos de movimiento de este mes salieron a subasta con las reglas anteriores y al precio de catálogo de entonces. Por eso su salida ({startPct} %) y su tope ({capPct} %) se calculan con ese precio y no con el actual de la tienda: {lots}. Desde el mes que viene se usará el precio de la tienda.
+auctionOldDrivePriceLot: {name}: catálogo {list} → salida {start} · tope {cap}
+lotOldDrivePrice: Precio de catálogo de las reglas anteriores: {list} (ahora en tienda: {now})
+auctionNotOpen: La subasta de este mes aún no ha abierto. Abre el 1 de cada mes del juego y los lotes se anuncian en el buzón.
+auctionNote: El precio de salida es el 20 % del de catálogo (el 50 % en los Discos de movimiento) y el tope es el 120 % en todos los lotes. Puedes abrir un lote y empezar a pujar cualquier día hasta el cierre. En cada ronda eliges [Subir la puja] o [Mirar] y después deciden los demás clubes. Si nadie sube en dos rondas seguidas, el lote se vende; si se llega al tope, se vende al momento. Los lotes en los que participas se resuelven a la mañana siguiente (se descuenta el precio y el objeto va a tu inventario); los demás van a clubes de la IA la mañana después del cierre.
+leaderYou: Vas ganando la puja
+leaderYourClub: Tu club va ganando
+leaderAi: Va ganando otro club
+leaderNone: Sin pujas
+lotStart: Salida
+lotStep: Incremento
+lotCap: Tope
+lotCurrent: Actual
+lotRound: Ronda
+lotRoundValue: {round} · rondas sin pujas {quiet}/{max}
+lotWon: ¡Ganado! {paid|money} (se paga a la mañana siguiente)
+lotWonByYourClub: Tu club lo ha ganado por {paid|money}
+lotLostTo: Lo ha ganado otro club por {price|money}
+lotUnsold: Sin vender
+lotRelated: ★ ¡Un objeto de evolución especial que puede usar uno de tus Pokémon!
+btnRaise: Subir la puja
+btnWatch: Mirar
+btnWatchToEnd: Mirar hasta el final
+restConfirmTitle: ¿Mirar hasta el final?
+restConfirmBody: Dejarás de pujar por este lote: las rondas que quedan se juegan solas, sin más pujas tuyas. Si otro club sube, NO responderás, así que puedes perder el lote aunque ahora vayas ganando. Usa [Mirar] para ir ronda a ronda.
+restConfirmOk: Mirar hasta el final
+btnWatchToEndTip: Dejar de subir y terminar las rondas
+driveTitle: Discos de movimiento: {count} en este surtido
+drivePrices: Precio
+driveSearchPh: Nombre del movimiento
+driveSearchPhKo: Nombre del movimiento
+driveSearchAria: Buscar Discos de movimiento
+allTypes: Todos los tipos
+allCategories: Todas las categorías
+allTiers: Todos los niveles
+ariaType: Tipo
+ariaCategory: Categoría
+ariaTier: Nivel
+ariaSort: Ordenar
+sortTier: Por nivel
+sortPower: Por potencia
+sortName: Por nombre
+driveRefresh: Cada día de subasta (el 1 de cada mes del juego) llegan {count} nuevos
+driveOnePer: 1 de cada
+driveViewTip: Ver quién puede aprenderlo
+driveViewBtn: Compatibles
+driveLearnable: ★ Pueden aprenderlo {count} de tus Pokémon
+driveNoneLearn: Ninguno de tus Pokémon puede aprenderlo
+driveOnlyUnevolved: Solo podrían aprenderlo Pokémon tuyos sin evolucionar ({count}): tienen que estar evolucionados del todo
+driveNoMatch: Ningún Disco de movimiento cumple los filtros.
+driveNoStock: Ahora no hay Discos de movimiento.
+driveFooter: Un Disco de movimiento se gasta al usarlo. Después de comprarlo, haz clic en él en Club › Inventario, o abre los detalles de un Pokémon y pulsa Enseñar movimiento; luego elige cuál sustituir. Solo pueden usarlo los Pokémon evolucionados del todo (al evolucionar se sortean de nuevo todos los movimientos).
+driveTierTip: Nivel del Disco de movimiento
+driveStats: {category} · Potencia {power} · Prec. {acc}
+hasOpenSlot: (hueco libre)
+useOnThis: Usar en este Pokémon
+canLearn: Puede aprenderlo
+alreadyKnows: Ya lo conoce
+inMatch: En un partido
+notFinal: Sin evolucionar del todo
+searchNotFinal: … pero solo cuando haya evolucionado del todo
+searchLabel: ¿Pueden aprenderlo otros Pokémon? (busca por nombre, p. ej., {example})
+searchNoMatch: Ningún Pokémon coincide.
+searchCanLearn: ✔ Puede aprenderlo
+searchCannotLearn: ✘ No puede aprenderlo
+searchMore: y {count} más: escribe algo más para acotar.
+dialogTitle: Compatibilidad del disco
+dialogOwned: Tienes {n}
+dialogNote: Se gasta al usarlo. El movimiento nuevo cambia el valor del Pokémon por su puntuación de movimientos; el sueldo actual sigue igual hasta que renueve.
+signatureLock: Exclusivo · bloqueado
+signatureMark: Exclusivo
+pickMove: : elige el movimiento que sustituirá
+addToSlot: Añadir en un hueco libre
+pickOther: Elegir otro Pokémon
+squadHeading: Tus Pokémon compatibles ({count}): solo los evolucionados del todo
+squadEmpty: Ninguno de tus Pokémon puede aprender este movimiento.
+colName: Nombre
+colSquad: Lista
+colType: Tipo
+colMoves: Movimientos actuales
+incompatible: Pokémon tuyos que no pueden aprenderlo: {count}
+taught: {mon} ha aprendido {move}
+confirmUseTitle: Usar Disco de movimiento
+confirmTeach: Enseñar
+addLine: Añadir {move} en un hueco libre
+valueLine: Valor {before|money} → {after|money} · el sueldo actual no cambia.
+singleUse: El Disco de movimiento se gasta al usarlo y el cambio no se puede deshacer.
+stonesTitle: Piedras evolutivas: para Pokémon que esperan evolucionar
+stonesNote: Cuando uno de nuestros Pokémon llega al 100 % de evolución y necesita una piedra, la tienda la trae en la próxima reposición (día de subasta). Se usa en Club › Inventario.
+stonesNone: Ahora ningún Pokémon espera una piedra.
+stonePending: {name} espera esta piedra: {stone}. Llegará en la próxima reposición ({date}).
+stoneLeft: Quedan {n}
+stoneFor: Para: {names}
+signaturesTitle: Movimientos exclusivos: para Pokémon que pueden aprenderlos
+signaturesNote: Un movimiento exclusivo solo lo puede aprender su propia línea evolutiva. Mientras uno de nuestros Pokémon evolucionados del todo pueda aprender uno que no conoce, su disco llega aquí en cada reposición (día de subasta), aparte de los demás Discos de movimiento. Se enseña igual, desde Club › Inventario o los detalles del Pokémon.
+signaturesNone: Ahora no hay discos de movimientos exclusivos.
+boughtSignature: Has comprado {name}. Enséñalo en Club › Inventario o en los detalles del Pokémon.
+boughtStone: Has comprado {name}. Úsala en Club › Inventario.
+learnableMore: +{count}
+monDriveTitle: Enseñar un movimiento: {name}
+monDriveHeading: Discos de movimiento que tienes y puede aprender ({count})
+monDrivePick: Elegir…
+pickOtherDrive: Elegir otro disco
+monNoDrives: No tienes Discos de movimiento. Cómpralos en Tienda › Discos de movimiento.
+monNoLearnable: Este Pokémon no puede aprender ninguno de los Discos de movimiento que tienes (no es compatible o ya conoce el movimiento).

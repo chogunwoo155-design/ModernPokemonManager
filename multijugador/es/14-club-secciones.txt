@@ -1,0 +1,519 @@
+# Afición, ligas extranjeras, temporada, centro de entrenamiento, patrocinadores, prensa, charlas y fuera de temporada.
+[fans]
+mood: Ánimo de la afición
+moodValue: {mood} · {stage}
+moodHelp: Ánimo de la afición, de 0 a 100. Cambia con los grandes resultados, los partidos contra rivales, los fichajes clave y el final de la temporada. De él dependen la taquilla de la temporada y la moral extra en casa.
+moodWhy: Cada partido de liga o copa lo cambia en +{win} si ganas y {loss} si pierdes; los grandes partidos, derbis, rachas, títulos, ascensos, descensos y ventas de jugadores clave lo mueven más. Al final de cada temporada vuelve un {regress} % hacia {start}, así que tras una gran caída ni siquiera una buena racha lo recupera deprisa.
+moodRecentTitle: Cambios recientes
+moodRecentLine: {date} · {what} · {from} → {to}
+stageAnger: Furiosa
+stageUnhappy: Descontenta
+stageNeutral: Tranquila
+stageContent: Contenta
+stageEcstatic: Eufórica
+effectTicket: Taquilla de la temporada ×{mult}
+effectHome: Moral en casa +{n}
+effectHomeNone: Sin moral extra en casa
+effectsTitle: Efecto actual
+keyPlayersTitle: Jugadores clave
+keyPlayersHelp: Los favoritos de la afición: los 3 mejores del primer equipo por índice de combate, el capitán y los Pokémon de un solo club con 3 o más temporadas aquí, pero solo mientras estén entre los {apps} de la plantilla con más partidos en el primer equipo (los empates cuentan). Vender a uno baja el ánimo de la afición (más si va a un rival) y la moral del primer equipo; que se vaya gratis también perjudica.
+keyTop: Top 3
+keyCaptain: Capitán
+keyOneClub: De un solo club
+keyApps: Partidos con el primer equipo: {n} ({rank}.º)
+noKeyPlayers: Ahora no hay jugadores clave.
+empty: Aún no hay nada en la prensa. Cuando pase algo importante, aquí opinarán los periodistas y la afición (como mucho, un resumen por semana).
+earlier: Anteriores
+moodChange: Ánimo de la afición {from} → {to}
+moodChangeWeek: Ánimo de la afición en la última semana {from} → {to}
+moodQuietLine: También esta semana: {list}
+quietMatch: partidos normales {d}
+quietPress: respuestas en rueda de prensa {d}
+quietBoast: promesas a la prensa sin cumplir {d}
+quietRegression: vuelta hacia {start} al final de la temporada {d}
+minutesAgo: hace {n} min
+likes: ♥ {n}
+replyMark: Respuesta
+openTab: Leer las reacciones
+lobbyLatest: Lo último: {headline}
+inboxBody: Todo el mundo habla de {what}. Ánimo de la afición {from} → {to}. Lee el artículo y los comentarios en Club › Prensa y afición.
+inboxBodyWeek: Todo el mundo habla de {what}. Ánimo de la afición en la última semana {from} → {to}. Lee el artículo y los comentarios en Club › Prensa y afición.
+forcedSaleBacklashTitle: La afición culpa a las cuentas del club
+what_bigWin: la gran victoria contra {opp}
+what_bigLoss: la derrota contra {opp} en un gran partido
+what_derbyWin: la victoria en el derbi contra {opp}
+what_derbyLoss: la derrota en el derbi contra {opp}
+what_cupFinalWin: la victoria en la final de la {cup}
+what_cupFinalLoss: la derrota en la final de la {cup}
+what_title: el título de la {div}
+what_promotion: el ascenso a la {div}
+what_relegation: el descenso a la {div}
+what_winStreak: la racha de {n} victorias
+what_loseStreak: la racha de {n} derrotas
+what_keySale: la venta de {mon} a {buyer}
+what_bigSigning: el fichaje de {mon}
+what_keyLeftFree: la marcha de {mon} gratis
+what_hallOfFame: la entrada de {mon} en el Salón de la Fama
+what_shinyJoin: {mon}, variocolor
+what_awardMvp: {mon}, MVP de la {div}
+what_forcedSale: la venta forzosa de {mon} por las deudas del club
+settingNotify: Cartas de prensa y afición
+settingNotifyHelp: Desactivado: dejan de llegar al buzón los resúmenes semanales de prensa y afición. El ánimo sigue funcionando y en Club › Prensa y afición siguen todos los resúmenes.
+
+[overseas]
+bigDealTitle: Fichaje internacional: {name} → {to}
+bigDealBody: {name} ha pasado de {from} a {to} por {fee}. Los traspasos con el extranjero tienen un recargo del {pct} %.
+badgeOverseas: {region}
+badgeOverseasTip: Club extranjero ({league}). Los traspasos con clubes extranjeros tienen un recargo del {pct} %, y un Pokémon que llega de fuera gana lealtad al club más despacio en su primera temporada (al {slow} %) mientras se adapta.
+premiumNote: extranjero +{pct} %
+filterLeague: Liga
+filterLeagueAll: Todas
+filterLeagueDomestic: Nacionales
+filterLeagueOverseas: Extranjeras
+filterLeagueSister: Club hermano
+faOrigin: ex-{club} ({region})
+faBadge: Libre extranjero
+faBadgeTip: Agente libre extranjero: lo dejó libre un club de {region}. Solo pueden ficharlo clubes de {div}.ª División o superior. Pide el sueldo igual que los nacionales: {demand} por temporada con la duración que prefiere. Sin traspaso.
+filterLeagueOverseasFa: Agentes libres extranjeros
+filterLeagueLocked: Extranjeras: desde la {div}.ª División
+lockedNote: Se abre desde la {div}.ª División
+newsBigDeal: Fichaje sonado
+offerOverseasNote: Oferta del extranjero (incluye un recargo del {pct} %)
+tableTitle: {league}: temporada {season}
+divisionName: {league}, {n}.ª División
+academyName: {league}, filiales de {n}.ª División
+divisionPill: {n}.ª Div.
+athleteTableNote: Puedes seguir los partidos de tu equipo y elegir movimientos cuando juegas. Los demás partidos de liga se simulan.
+tableNote: En las ligas extranjeras el resultado depende de la fuerza de los equipos (no se juegan combates).
+tableNoteMasters: Los {n} primeros van a la Copa Masters en las semanas de cierre.
+colStrength: Fuerza
+colStrengthHelp: Suma de los seis mejores OVR del primer equipo tal como se ven (con crecimiento; los lesionados, al final).
+roundsTitle: Resultados por jornada
+roundN: Jornada {n}
+roundPending: Jornada {n} · {date}
+noLeague: Esta partida no tiene liga extranjera (solo partidas nuevas desde la 0.1.2).
+lastChampion: Campeón de la temporada pasada: {club}
+profileLeader: Líder de gimnasio local: {leader} ({type})
+profileRegion: {league} · club extranjero
+
+[season]
+btnDeleteSave: Borrar
+deleteSaveHelp: Borrar la partida de este hueco
+deleteSaveTitle: Borrar partida
+deleteSaveBody: ¿Borrar la partida del hueco {n} ({info})? No se puede deshacer.
+deleteSaveNote: No afecta a la partida que estás jugando: solo se borra la copia guardada en este hueco.
+deleteSaveConfirm: Borrar
+toastSaveDeleted: Partida borrada
+toastSaveDeleteFail: No se ha podido borrar la partida
+slotInfo: {club} · {season} · {date}
+autoSave: Guardado automático: {date}
+autoSaveCareer: Guardado automático de esta partida: {date}. El progreso se guarda aquí solo (los de otras partidas se conservan).
+activeSlotNote: Cargada del hueco {n}: [Guardar] escribe en el hueco {n}. Hasta entonces, sigue como estaba.
+retireConfirmTitle: Retirarse
+retireConfirmLabel: Retirarme
+retireConfirm1: Si te retiras, termina tu carrera.
+retireConfirm2: Después del final puedes ver la plantilla definitiva o elegir [Continuar carrera] al acabar los créditos para seguir con esta partida. ¿Continuar?
+creditsFast: Clic · Más rápido
+creditsContinue: Haz clic para ver la plantilla final
+creditsFastTap: Toca · Más rápido
+creditsContinueTap: Toca para ver la plantilla final
+btnContinueCareer: Continuar carrera
+continueCareerHelp: Sigue al frente de este club en la misma partida, desde el día siguiente. Tu marca y tus logros quedan como estaban en el primer final.
+toastCareerContinued: Tu carrera continúa.
+finalSquadTitle: Plantilla final
+retiredSub: Retirada · Temporada {season} · {date}
+panelFinalManager: Mánager
+kvOwned: Pokémon
+panelCareerTitles: Títulos
+seasonsList: Temporada {seasons}
+btnReplayEnding: Ver otra vez el final
+finalNote: Elige un Pokémon para ver sus rasgos ocultos exactos y las evoluciones y formas especiales que tenía sorteadas. (Solo se revela en una carrera terminada)
+finalMeta: OVR {ovr} · {rarity} · {matches} · KO {kos}
+finalDetailTitle: Detalles del Pokémon: revelados al retirarte
+transferNote: Pasa una partida del PC al móvil, o al revés, con un archivo.
+exportSave: Exportar
+exportSavedDownloads: Guardada en la carpeta Descargas: {name}
+exportHelp: Guardar esta partida en un archivo .mpmsave
+exportDone: Exportada: {file}.
+importSave: Importar
+importHelp: Cargar un archivo .mpmsave en un hueco de guardado
+importTitle: Importar partida
+importVersion: Versión del juego
+importFormat: formato de guardado {n}
+importMigrateNote: Es de una versión anterior: se actualizará al formato actual al cargarla.
+importPickSlot: Importar en
+importConfirm: Importar
+importOverwrite: Sustituir el hueco {n}
+importOverwriteWarn: Se sustituirá la partida de este hueco.
+importDone: Importada en el hueco {slot}.
+importNotSave: Ese archivo no es una partida de Modern Pokémon Manager (.mpmsave).
+
+[training]
+intro: Los clubes de {max}.ª División o superior pueden enviar fuera toda una temporada a entre 1 y {maxT} Pokémon sin evolucionar del todo (alumnos) y exactamente a un mentor evolucionado del todo. Esa temporada no juegan partidos oficiales y no se les puede vender ni rescindir. Al acabar, cada alumno llega al 100 % de evolución y gana tantos puntos de crecimiento como la suma de grados del mentor ÷ {div}, repartidos al azar entre sus características. Cuando un alumno evoluciona, se sortean de nuevo sus cuatro movimientos, como siempre. El filial hace crecer a las formas finales; el centro de entrenamiento, a tus jóvenes, y da a los veteranos un nuevo papel como mentores.
+unavailable: Tu club está en {div}.ª División. El centro de entrenamiento es para clubes de {max}.ª División o superior (cuenta la división al empezar la temporada).
+deadline: Fin del plazo: {date} (el mismo que para inscribir la plantilla).
+deadlineToday: El plazo acaba hoy ({date}): para continuar, inscribe a alguien o elige no enviar a nadie.
+skippedThisSeason: En la temporada {season} no has enviado a nadie al centro de entrenamiento.
+notSent: En la temporada {season} no hay nadie en el centro de entrenamiento.
+inCenterTitle: En el centro de entrenamiento: temporada {season}
+roleTrainee: Alumno
+roleMentor: Mentor
+evoShort: Evo. {n} %
+growthSumShort: crecimiento total {n}
+givesEach: +{points} a cada uno
+pointsEach: Al final de la temporada, cada alumno evoluciona (100 % de evolución) y gana +{points} puntos de crecimiento (crecimiento total del mentor, {sum}, ÷ {div}).
+lockNote: Hasta el final de la temporada {season}, estos Pokémon no juegan partidos de liga, copa ni filial, no se les puede inscribir ni convocar para la Copa Next, y tampoco vender ni rescindir.
+noneAvailable: Esta temporada no se puede enviar a nadie: hacen falta al menos un alumno y un mentor válidos.
+clubConditionsOk: Tu club: {div}.ª División. Cumple la condición del centro ({max}.ª División o superior). Fin del plazo: {date}.
+noneReasonsHelp: Cada Pokémon muestra por qué no puede ir (primero, el motivo principal).
+traineesTitle: Alumnos ({n}/{max})
+traineesHelp: Pokémon que aún pueden evolucionar. Dejan todas las listas durante la temporada.
+mentorTitle: Mentor (1)
+mentorHelp: Un Pokémon evolucionado del todo. Cada alumno gana la suma de sus grados de crecimiento ÷ {div}. Un Pokémon solo puede ser mentor una vez.
+summary: Alumnos {n}/{max} · Mentor: {mentor}
+summaryPoints: +{points} de crecimiento por alumno
+noMentor: ninguno
+needBoth: Elige entre {min} y {max} alumnos y exactamente un mentor.
+register: Enviar al centro de entrenamiento
+update: Guardar cambios
+clear: Cancelar la inscripción
+sendNobody: No enviar a nadie
+skipConfirmTitle: ¿No enviar a nadie?
+skipConfirmBody: No has enviado a nadie al centro de entrenamiento. ¿Continuar sin usarlo esta temporada?
+skipConfirmOk: Continuar
+emptyList: No hay Pokémon.
+starterWarn: Titular del primer equipo: se perderá toda la temporada
+listedNote: Está en una lista: se le quitará de ella
+saved: Has enviado a {count} alumno y un mentor al centro de entrenamiento. || Has enviado a {count} alumnos y un mentor al centro de entrenamiento.
+cleared: Inscripción en el centro de entrenamiento cancelada.
+itemsUnequippedEntry: {name} ({item})
+savedWithItems: {saved} {items}
+skippedToast: Esta temporada no va nadie al centro de entrenamiento.
+lockedTitle: En el centro de entrenamiento hasta el final de la temporada {season}: no se le puede inscribir
+badgeTrainee: Centro · alumno
+badgeMentor: Centro · mentor
+letterOpen: Abrir el centro de entrenamiento
+letterAuto: Elegir automáticamente
+resultLine: • {name}: +{points} de crecimiento ({stats}){discarded}. {evo}
+resultNoTrainees: No quedaba ningún alumno en el club.
+linesJoin: {a}\n{b}
+statPlus: {stat} +{n}
+statNone: todas las características ya estaban al máximo
+discarded: , {n} perdidos por tenerlo todo al máximo
+evoEvolved: ¡Ha evolucionado a {to}!
+evoStoneWait: 100 % de evolución: espera una piedra evolutiva para ser {to}.
+evoFriendshipWait: 100 % de evolución: necesita más lealtad al club para ser {to}.
+evoNone: Ya no evoluciona más.
+reasonNotOwned: No está en tu plantilla
+reasonContractEnds: Su contrato acaba esta temporada: renuévalo antes
+reasonTrainedBefore: Ya pasó por el centro de entrenamiento (una vez por Pokémon)
+detailDoneTrainee: Alumno del centro de entrenamiento: completado (temporada {season})
+detailDoneMentor: Mentor del centro de entrenamiento: completado (temporada {season})
+reasonMentoredBefore: Ya fue mentor en el centro de entrenamiento (no se puede repetir)
+reasonFinalForm: Evolucionado del todo o sin evolución: no puede ser alumno
+reasonNotFinal: No ha evolucionado del todo: los mentores deben ser formas finales
+reasonTypeCup: Convocado para la Copa Next esta temporada
+reasonListed: En venta: quítalo antes de la lista
+reasonInMatch: Ahora mismo está jugando un partido
+
+[sponsor]
+co_silph: Silph S. A.
+co_devon: Corporación Devon
+co_macrocosmos: Macrocosmos
+co_pokemart: Tienda Pokémon
+co_celadon: Centro Comercial de Ciudad Azulona
+co_goldenrod: Centro Comercial de Ciudad Trigal
+co_lilycove: Centro Comercial de Ciudad Calagua
+co_veilstone: Centro Comercial de Ciudad Rocavelo
+missionMon: Convocar a {mon}
+missionMonIdentified: Convocar a {mon}
+missionType: Convocar a un Pokémon de tipo {type}
+missionItem: Convocar a un Pokémon con este objeto: {item}
+missionRule: en al menos el {pct} % de los partidos de liga
+letterBody: La temporada de liga ha terminado y los patrocinadores quieren verte. La próxima temporada jugamos en la {div}: {slots} plaza(s) de patrocinio y {offers} oferta(s) sobre la mesa. Elige con quién firmar. Al firmar cobramos la mitad. En la reunión de la próxima temporada cobramos la otra mitad si se ha cumplido la condición; si no, no cobramos nada más y pagamos una penalización del {penalty} % del contrato: más que la mitad cobrada, así que un contrato incumplido da pérdidas.
+letterBodySettled: Ya se han liquidado los contratos de patrocinio de esta temporada: {results}.\nLa próxima temporada jugamos en la {div}: {slots} plaza(s) de patrocinio y {offers} oferta(s) sobre la mesa. Elige con quién firmar. Al firmar cobramos la mitad. En la reunión de la próxima temporada cobramos la otra mitad si se ha cumplido la condición; si no, no cobramos nada más y pagamos una penalización del {penalty} % del contrato: más que la mitad cobrada, así que un contrato incumplido da pérdidas.
+meetingTitle: Reunión con patrocinadores
+meetingIntro: Próxima temporada: {div} · {slots} plaza(s). Condición: {rule}. Ahora cobras la mitad. En la reunión de la próxima temporada cobras la otra mitad si has cumplido; si no, pagas una penalización del {penalty} % del contrato (más que la mitad cobrada: un contrato incumplido da pérdidas).
+settledTitle: Contratos de la temporada pasada
+settledPaid: Cumplido · +{amount}
+settledPenalty: Incumplido · −{amount}
+offersTitle: Ofertas
+fee: Por temporada: {amount}
+upfront: {amount} al firmar · penalización de {penalty} si no se cumple
+renewal: Renovación
+feeMax: No está en la plantilla: pagan el máximo
+pickedN: Elegidos {n} / {slots}
+sign: Firmar {n} contrato(s)
+signNone: No firmar con nadie esta temporada
+unusedConfirm: Aún puedes firmar con {n} patrocinador(es). ¿Continuar igualmente?
+open: Abrir la reunión
+later: Más tarde
+toastSigned: Has firmado con {n} patrocinador(es): cobras {amount}.
+toastNone: Esta temporada no has firmado con ningún patrocinador.
+panelTitle: Patrocinadores
+panelNone: Esta temporada no hay contratos de patrocinio. Se firman en la reunión con patrocinadores (semana 1 fuera de temporada).
+progress: {met} / {need} partidos
+statusOnTrack: Va bien
+statusAtRisk: En peligro
+statusDone: Cumplido
+statusFailed: Incumplido
+remaining: Quedan por cobrar {amount} si se cumple · penalización de {penalty} ({pct} % del contrato) si no
+ledgerSponsor: Patrocinadores
+ledgerPenalty: Penalizaciones de patrocinio
+offseasonWeek: Fuera de temporada, semana {n}
+evSponsorMeeting: Reunión con patrocinadores
+evJuniorLeague: Liga Juvenil
+evDraft: Draft
+evTopDamage: Concurso de Daño Máximo
+evPressConference: Rueda de prensa de la temporada
+calTitle: Fuera de temporada, semana {n}: {event}
+
+[masters]
+tabNote: Los cuatro primeros de las dos regiones, desde cuartos de final, en las semanas de cierre. No se juega en las temporadas de Copa Next.
+notYet: Para clasificarte, acaba entre los cuatro primeros de la Liga Master.
+qualified: Clasificado ({pos}.º en la Liga Master): cuartos de final el {date}; el rival se sortea el {draw}.
+notQualified: No clasificado esta temporada: {pos}.º en la Liga Master (se clasifican los cuatro primeros).
+notThisSeason: Esta temporada no se juega (temporada de Copa Next).
+
+[merch]
+letterBody: Ingresos por productos de {club} esta temporada: {amount}.\nSeguidores: {fanBase} ({delta} esta temporada) · ánimo de la afición ×{mood}. Los resultados, las estrellas y los trofeos llenan los estantes.\nLos más vendidos del año: {names}
+letterBodyNoMons: Ingresos por productos de {club} esta temporada: {amount}.\nSeguidores: {fanBase} ({delta} esta temporada) · ánimo de la afición ×{mood}. El club aún no tiene una cara conocida: una estrella cambiaría los estantes.
+fanBaseRow: Seguidores
+fanBaseValue: {index} · productos ≈ {amount}/temporada
+fanBaseHint: Tamaño de nuestra afición; la media de la liga es 1,0 (de 0,5 a 2,0). Cambia un poco cada temporada con el puesto, los ascensos, las copas, las superestrellas, los variocolores y las rachas, y multiplica los ingresos por productos del final de temporada.
+
+[press]
+open: Atender a la prensa
+titlePre: Rueda de prensa previa
+titlePost: Rueda de prensa tras el partido
+vsLine: {comp} · contra {opp}
+rivalTag: Derbi: efectos ×{mult}
+hostRole: Presenta · {broadcast}
+questionN: Pregunta {n} de {total}
+managerTitle: Mánager
+skip: No asistir (afición {fans})
+skipConfirmTitle: ¿No asistir a la rueda de prensa?
+skipConfirmBody: Los periodistas se irán sin una palabra tuya. Ánimo de la afición {fans}.
+back: Pregunta anterior
+done: Listo
+later: Más tarde
+resultTitle: Rueda de prensa terminada
+resultFans: Ánimo de la afición {delta}
+resultMorale: Moral del primer equipo {delta}
+resultNone: Sin efectos visibles.
+resultRival: Derbi: efectos duplicados.
+resultSkipped: No has asistido a la rueda de prensa.
+resultAuto: Las ruedas de prensa están desactivadas: se ha dado una respuesta neutral.
+noneOpen: No hay ninguna rueda de prensa pendiente.
+delegate: Que se encargue el entrenador
+errNoCoach: No tienes entrenador.
+seasonTitle: Rueda de prensa inicial de la temporada {season}
+seasonLine: {comp} · Previa de la temporada {season}
+errUnskippable: A la rueda de prensa inicial de la temporada no se puede faltar ni enviar a otro: responde tú.
+settingLabel: Ruedas de prensa
+settingHelp: Responde a la prensa antes y después de los grandes partidos. Si está desactivado, se elige sola una respuesta neutral (se guarda con esta partida).
+settingOn: Activadas
+settingOff: Desactivadas (respuestas neutrales)
+errNone: No hay ninguna rueda de prensa pendiente.
+errAnswers: Elige una de las tres respuestas en cada pregunta.
+
+[talk]
+causeBrokenPromise: Rompiste una promesa que le hiciste en una charla
+causePlayingTime: No juega tanto como espera
+causePlayingTimePromised: Minutos de juego (promesa de ser titular en marcha)
+causeOverplayed: Está agotado de jugar un partido tras otro
+causeOverplayedPromised: Demasiados partidos (promesa de descanso en marcha)
+causeUnderpaid: Cree que cobra poco para lo que vale
+causeWageRefused: Se rechazó su petición de subida de sueldo ({amount})
+causeTransferRefused: Se rechazó su petición de salida
+causeTransferPromised: Quiere irse (promesa de salida en marcha)
+causeTypeCupRefused: Le impediste ir a la {cup}
+causeLosingStreak: El equipo está en una racha de derrotas
+causeGeneral: Está cada vez más descontento con la vida en el club
+causeRival: Vino directamente de un club rival
+causeAgentRefused: Le molestó que le propusieras cambiar de agente
+causeReturned: Ya se fue descontento de este club
+hintWithCauses: {hint} Motivo: {causes}.
+causesLine: Motivo: {causes}
+respPromiseStarts: Prometerle que será titular
+respPromiseStartsDetail: Convócale en {need} de los próximos {within} partidos del primer equipo
+respPromiseRest: Prometerle descanso
+respPromiseRestDetail: Déjale descansar al menos en uno de los próximos {within} partidos del primer equipo
+respRaiseNow: Subirle el sueldo ahora
+respRaiseNowDetail: Sueldo de {amount}/temporada desde ahora
+respRaiseNext: Prometerle una subida para la próxima temporada
+respRaiseNextDetail: Sueldo de {amount}/temporada desde la próxima temporada
+respAllowTransfer: Dejarle salir
+respAllowTransferDetail: Ponle en venta por {asking} y mantenlo hasta el {date} sin rechazar ofertas
+respAskPatience: Pedirle paciencia
+respAskPatienceDetail: Sin promesas: puede que escuche o puede que no
+promiseKindStarts: ser titular en {need} de los próximos {within} partidos
+promiseKindRest: un descanso en los próximos {within} partidos
+promiseKindTransfer: dejarle salir y mantenerle en venta
+inboxKeptTitle: {name}: promesa cumplida
+inboxKeptBody: {name} ha visto que cumples tu promesa ({what}). Han subido su lealtad y su satisfacción.
+inboxBrokenTitle: {name}: has roto tu promesa
+inboxBrokenBody: No has cumplido tu promesa ({what}) y {name} está muy decepcionado. Ha bajado su lealtad y su descontento no se podrá resolver hasta que la cumplas, aunque sea tarde.
+inboxLateTitle: {name}: promesa cumplida al fin
+inboxLateBody: Por fin has cumplido tu promesa ({what}). Ya se puede volver a resolver el descontento de {name|poss}.
+replyRaiseNowOk: {name} agradece la subida a {amount}/temporada.
+replyRaiseNextOk: {name} agradece la subida prometida a {amount}/temporada desde la próxima.
+errDialogUnavailable: Ahora no se puede tener esta charla.
+moraleNotTalk: La moral sube y baja con los resultados: las charlas son para quejas de satisfacción.
+dialogTitle: Charla con {name}
+nameWithOvr: {name} (OVR {ovr})
+causesTitle: Qué le preocupa
+responsesTitle: Tu respuesta
+responsesCount: Tu respuesta ({n} opción) || Tu respuesta ({n} opciones)
+promiseNow: Promesa actual: {what}
+promiseProgress: {starts} veces titular en {matches} partidos
+promiseUntil: hasta el {date}
+promiseBroken: Rota: cúmplela, aunque sea tarde, para recuperarle
+addresses: Responde a un motivo
+choose: Responder
+talkTry: Escucha lo que le preocupa y responde (una vez por semana). Una respuesta adecuada y creíble le calma; las promesas hay que cumplirlas.
+inboxTalk: Hablar
+promiseBadgeStarts: Prometido: titular
+promiseBadgeRest: Prometido: descanso
+promiseBadgeTransfer: Prometido: salida
+promiseBadgeBroken: Promesa rota
+
+[fiveDrive]
+pick: Elige un movimiento para aprender (1 de 5)
+few: Solo quedan {n} movimientos que pueda aprender.
+none: No le quedan movimientos que aprender.
+fixedNote: Salen los mismos cinco hasta que uses el disco. Si cancelas, no se gasta nada.
+
+[mint]
+title: Cambiar naturaleza
+current: Ahora: {nature}
+up: ↑ {stat}
+down: ↓ {stat}
+neutral: Sin cambios
+confirm: ¿Cambiar la naturaleza de {mon} a {nature}? ({up} ↑ / {down} ↓)
+colNature: Naturaleza
+colUp: Sube
+colDown: Baja
+done: La naturaleza de {mon} es ahora {nature}.
+confirmNeutral: ¿Cambiar la naturaleza de {mon} a {nature}? (No cambia ninguna característica)
+
+[turned]
+badge: Renegado
+badgeRestored: Recuperado
+badgeTip: Una vez conquistó la dificultad Muy difícil con {club}. Algo ha cambiado en su mirada.
+badgeTipNoClub: Una vez conquistó la dificultad Muy difícil. Algo ha cambiado en su mirada.
+restoredTip: Ha recuperado sus recuerdos.
+nameTurned: {name} (renegado)
+nameRestored: {name} (recuperado)
+signWarning: {name} te odia y nadie sabe por qué. Si viene, dará problemas.
+candyName: Caramelo Recuerdo
+candyDesc: Un caramelo que devuelve recuerdos olvidados. Dáselo a un Pokémon renegado y se acordará de ti.
+candyShopNote: Solo en Imposible: siempre disponible.
+candyAsk: ¿Dar el Caramelo Recuerdo a {name}? Su lealtad al club pasará a {max} y dejará de ser un renegado.
+candyFedToast: {name} se acuerda de ti. Lealtad al club {before} → {after}
+candyInventoryHint: Dáselo desde los detalles de un Pokémon renegado.
+
+[offseason]
+ledgerPrize: Premios fuera de temporada
+juniorLineWin: {round}: victoria contra {club} (quedaban {left})
+juniorLineLoss: {round}: derrota contra {club}
+roundP1: Ronda previa 1
+roundP2: Ronda previa 2
+roundQf: Cuartos de final
+roundSf: Semifinal
+roundF: Final
+roundN: Ronda {n}
+draftDoneBody: Se unen al club: {joined}. Inscríbelos antes de que empiece la temporada.
+draftDoneBodyWaiting: Se unen al club: {joined}.\nEsperan una plaza en la plantilla ({n}): {waiting}. Cada uno se une en cuanto haya menos de 30. Quien siga esperando al cerrar el próximo mercado quedará como agente libre.
+waitingPanel: Elegidos en el draft que esperan plaza ({n})
+waitingPanelNote: Se unen en este orden según se liberan plazas. Quien siga esperando al acabar el primer mercado de la temporada posterior al draft quedará como agente libre.
+topPrizeEgg: un Huevo básico
+open: Abrir
+openJunior: Abrir la Liga Juvenil
+openDraft: Abrir el draft
+openTop: Abrir el concurso
+juniorTitle: Liga Juvenil: {div}
+draftTitle: Draft: {div}
+trialIntro: Draft de prueba: elige {picks} juveniles para la copa 3 contra 3 de hoy. Solo juegan hoy con nosotros: el draft de la próxima semana decide quién se une de verdad.
+draftIntro: Draft de verdad: los {picks} juveniles que elijamos se unen al club sin coste.
+yourTurn: Nos toca: elige {n}
+waitingTurn: Turno {no} · elige {club}
+draftFinished: Ya han elegido todos
+pickN: Elegir {n}
+autoPick: Elegir el resto automáticamente
+colJunior: Juvenil
+colTop: Puesto en su especie
+topPct: Mejor {n} %
+pickedBy: Elegido por {club}
+ourPicks: Nuestros elegidos
+pickOrder: Orden de elección
+passedPick: Pasa
+startCup: Jugar la copa
+bracketTitle: Copa 3 contra 3
+champion: Campeón
+standings: Clasificación final
+rankLine: {rank}.º {club} · {prize}
+watch: Ver
+vs: {home} contra {away}
+leftN: quedan {n}
+waitingList: Esperan plaza en la plantilla: {list}
+fullWarn: Tenemos {n} / {max}: los juveniles nuevos esperan a que se libere una plaza.
+later: Más tarde
+playing: Jugando la copa…
+topTitle: Concurso de Daño Máximo: {div}
+dollName: Medidor de daño
+pickHitter: Elige quién golpea
+analyzed: INT 3: usa {move} ({min}–{max})
+randomMove: INT {int}: cualquiera de sus movimientos (el mejor, {move}: {min}–{max})
+noMoves: No tiene movimientos de daño
+send: Enviar a {mon}
+autoRep: Enviar al mejor
+countdown: {n}
+shotDamage: {damage} de daño
+shotMiss: ¡Ha fallado!
+shotNoDamage: Sin daño ({move})
+shotSuper: ¡Es muy eficaz!
+shotWeak: No es muy eficaz…
+nextHitter: Siguiente
+skipToResults: Ir a los resultados
+resultsTitle: Resultados
+topRankLine: {rank}.º {club}: {mon} · {move} · {damage}
+prizeEgg: Huevo básico
+cardStatHp: PS
+cardStatDef: Defensa
+cardStatSpd: Def. Esp.
+cardWeaker: más baja
+favorPhysical: Los movimientos físicos tienen ventaja
+favorSpecial: Los movimientos especiales tienen ventaja
+favorEven: Físicos y especiales, igualados
+cardPrizes: Premios: {div}
+prizePlace1: 1.º
+prizePlace2: 2.º
+prizePlaceRest: 3.º o más abajo
+eggCellNote: Vale {worth} · si la plantilla está llena, {gold}
+stepOneHitter: Uno por club
+stepOneHit: Un solo golpe
+stepInt3: INT 3: el movimiento más fuerte
+stepRandom: Los demás: un movimiento al azar
+stepHpMoves: Los movimientos cuyo daño depende de los PS puntúan 0
+gimmickMega: Megaevolución
+gimmickPrimal: Regresión Primigenia
+gimmickUltra: Ultraexplosión
+gimmickForm: Cambio de forma
+gimmickGmax: Gigamax
+gimmickTera: Teracristalización ({type})
+gimmickZ: Movimiento Z
+ourClub: Nosotros
+watchAgain: Ver otra vez
+hitOrder: Turno {i} / {n}
+bestSoFar: El mejor hasta ahora: {n}
+
+[shell]
+saveToSlot: Guardar en el hueco {n}
+saveToEmpty: Guardar en un hueco vacío
+saveChoose: Elegir un hueco
+savedToSlot: Guardada en el hueco {n}
+saveFailed: No se ha podido guardar
+
+[components]
+toastLoadedSlot: Cargado el hueco {n}. El progreso de esta partida se guarda solo; el hueco {n} solo cambia cuando pulsas [Guardar].

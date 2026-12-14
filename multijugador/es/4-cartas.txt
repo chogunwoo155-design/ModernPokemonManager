@@ -1,0 +1,315 @@
+[inbox]
+captainVacantTitle: No hay capitán
+captainReplacedTitle: Nuevo capitán
+captainLeftReplacedBody: El capitán, {name}, ha dejado el club. Ahora lleva el brazalete {next}, el Pokémon del primer equipo con más OVR. Puedes cambiar de capitán en la pantalla de Plantilla.
+captainUnregisteredReplacedBody: El capitán, {name}, ha salido de la lista del primer equipo. Ahora lleva el brazalete {next}, el Pokémon del primer equipo con más OVR. Puedes cambiar de capitán en la pantalla de Plantilla.
+captainLeftBody: El capitán, {name}, ha dejado el club y nadie lleva el brazalete. Nombra a otro en la pantalla de Plantilla.
+captainUnregisteredBody: El capitán, {name}, ha salido de la lista del primer equipo y nadie lleva el brazalete. Nombra a otro en la pantalla de Plantilla.
+registrationResetTitle: Temporada {season}: inscribe a tu plantilla
+registrationResetBody: Toca inscribir a la plantilla para la nueva temporada y se han vaciado todas las inscripciones. Inscribe entre {min} y {max} Pokémon en el primer equipo (filial: hasta {academyMax}) en Club › Todos. El mercado de pretemporada sigue abierto y los cambios se aplican al momento. No puedes continuar hasta que la plantilla sea válida.
+registrationResetBodyKept: Toca inscribir a la plantilla para la nueva temporada. Se han vaciado las inscripciones de la temporada pasada; los {kept} Pokémon que has inscrito en esta siguen inscritos. Inscribe entre {min} y {max} Pokémon en el primer equipo (filial: hasta {academyMax}) en Club › Todos. El mercado de pretemporada sigue abierto y los cambios se aplican al momento. No puedes continuar hasta que la plantilla sea válida.
+registrationConfirmTitle: Temporada {season}: revisa tu plantilla
+registrationConfirmBody: Revisa las listas de la temporada pasada para la nueva. Siguen como estaban; los fichajes nuevos llegan sin inscribir. Cambia solo lo que quieras en Club › Todos y pulsa [Inscribir tal cual]. Reglas: primer equipo {min}–{max}, filial {academyMin}–{academyMax} (un Pokémon puede estar en los dos). No puedes continuar hasta inscribirla.
+registrationDroppedLegend: Fuera de las listas (los legendarios solo se pueden inscribir en la {div}.ª División): {names}
+registrationDroppedTraining: Fuera de las listas (esta temporada están en el Centro de entrenamiento): {names}
+registrationConfirmLines: {lines}
+academyMinTitle: Faltan Pokémon en el filial
+academyMinBody: La lista del filial debe tener al menos {min} Pokémon y tiene {n}. Inscribe más antes del partido del filial del {date} (Club › Filial o Todos; un Pokémon puede estar en las dos listas). Hasta entonces no puedes continuar.
+registrationNoticeTitle: La plantilla se inscribe en la última semana del mercado
+registrationNoticeBody: El {date} llegará una carta para revisar la plantilla: las listas de la temporada pasada se conservan y las confirmas con [Inscribir tal cual] (cambia solo lo que quieras). Hasta que lo hagas no podrás continuar. Los fichajes nuevos llegan sin inscribir, así que cierra antes tus compras y ventas.
+auctionOpenTitle: Lotes de la subasta de este mes
+auctionOpenBody: Hoy se abre la subasta: {lots}. Los lotes por los que no pujes irán a clubes de la IA.
+auctionOpenPeriodBody: La subasta de este mes está abierta: {lots}. Puedes pujar cualquier día hasta el {close} (Tienda/Subasta › Subasta mensual). Los lotes en los que no participes irán a clubes de la IA al cerrarse.
+auctionLotItem: {item} ({tier}, desde {start})
+auctionLotCandy: {item} (desde {start})
+auctionWonTitle: Subasta ganada
+auctionWonBody: Te has llevado {item} en la subasta por {paid}.
+expiringTitle: Contratos que se acaban
+expiringBody: Estos contratos terminan al final de esta temporada: {names}. Quien no renueve quedará como agente libre.
+expiringItem: {name} (pide {demand})
+wageScaleNotice: Esta temporada ha cambiado la escala de sueldos: cuanto mayor es el valor, mayor es el sueldo que piden.
+wageScaleAppend: {body} {notice}
+contractDecisionTitle: Se acaba el contrato de {name}: decide
+contractDecisionBody: El contrato de {name} termina al final de esta temporada (sueldo actual {wage}/temporada; para renovar pide unos {demand}/temporada). Negocia la renovación o déjale ir cuando acabe. No puedes continuar hasta que decidas.
+contractDecisionBodyRetire: El contrato de {name} termina al final de esta temporada (sueldo actual {wage}/temporada; para renovar pide unos {demand}/temporada). {retire} Negocia la renovación o déjale ir cuando acabe. No puedes continuar hasta que decidas.
+retireWarnNear: ⚠ Cerca de la retirada: declive {tw} %. Al pasar del 100 % puede retirarse en el cierre de la temporada en que acabe su contrato.
+retireWarnTwilight: ⚠ En declive ({tw} %): no se retira mientras tenga contrato, así que si renueva jugará hasta que acabe; pero sus grados de crecimiento bajan en cada partido.
+contractExpiredTitle: Se ha acabado el contrato de {name}
+contractExpiredBody: El contrato de {name} ha terminado y ahora es agente libre.
+renewalRefusedTitle: {name} no quiere renovar
+renewalRefusedBody: {reason} Se ha decidido dejarle ir: {name} quedará libre cuando acabe su contrato al final de la temporada, salvo que firme uno nuevo antes (Club › Contratos, cuando vuelva a querer hablar).
+cupPrizeTitle: {cup}, {place}: premio de {amount}
+cupPrizeOutTitle: Fuera de la {cup} ({place}): premio de {amount}
+cupPrizeOutBody: {club} perdió contra {opponent} en la {cup} ({place}) y queda fuera. Recibes {amount} de premio.
+cupPrizeWinnerBody: ¡{club} ganó a {opponent} en la final de la {cup} y se lleva el título! Recibes {amount} de premio.
+cupPrizeRunnerUpBody: {club} perdió contra {opponent} en la final de la {cup} y queda en segundo lugar. Recibes {amount} de premio.
+transferBanTitle: Crisis económica: sin fichajes
+transferBanBody: Llevas {ban} semanas seguidas en números rojos. No puedes fichar hasta que te recuperes. Si llegas a {sale} semanas, habrá una venta forzosa.
+financeRecoveredTitle: Fin de la crisis económica
+financeRecoveredBody: Vuelves a tener saldo positivo. Ya puedes fichar otra vez.
+seasonSettlementTitle: Cierre de la temporada {season}
+seasonSettlementBody: {club}: {div}.ª División, {rank}.º. Premio {prize}, taquilla {ticket}{broadcast}{cup}.
+seasonSettlementBroadcast: , televisión {amount}
+seasonSettlementCup: , premios de copa hasta hoy {amount}
+leagueSettlementTitle: Cierre de la liga, temporada {season}
+leagueSettlementBody: La liga ha terminado. {club}: {div}.ª División, {rank}.º. Se paga ahora: premio {prize}, taquilla {ticket}{broadcast}{cup}.
+sulkHintGeneral: Parece que lleva tiempo acumulando malestar en el club.
+sulkHintWageRefused: Ha perdido la confianza en el club desde que se le negó la subida de sueldo.
+sulkHintTransferRefused: Está en contra del club desde que se le negó la salida.
+sulkHintTypeCupRefused: Está muy decepcionado contigo por no dejarle ir a la {cup}.
+sulkHintRival: Viene directamente de un club rival y aún no se siente a gusto aquí.
+sulkHintAgentRefused: Le molestó que le propusieras cambiar de agente.
+sulkHintReturned: Ya se fue descontento de este club y sigue guardando rencor.
+sulkHintBrokenPromise: Se siente defraudado porque incumpliste una promesa.
+sulkHintPlayingTime: Le frustra no jugar tanto como esperaba.
+sulkHintUnderpaid: Cree que cobra poco para su nivel.
+sulkHintTransferPromised: Quiere irse y espera el traspaso que le prometiste.
+sulkHintLosingStreak: Está harto de la mala racha del equipo.
+sulkHintOverplayed: Está harto de ser titular partido tras partido.
+unhappyTrolls: En los partidos puede retirarse sin motivo o usar movimientos inútiles.
+unhappyCalm: Por ahora se comporta en los partidos, pero si su lealtad sigue bajando empezará a hacer de las suyas.
+sulkStartTitle: {name} está a disgusto en el club
+sulkStartBody: La lealtad de {name} al club ya es negativa. {hint} {behaviour} Puedes recuperarle con una charla, una subida de sueldo o descanso.
+trollStartTitle: {name} puede hacer de las suyas en los partidos
+trollStartBody: La lealtad de {name} es tan baja que puede portarse mal en los partidos (cambios o movimientos sin sentido). Recupérale con una charla, una subida de sueldo o descanso, o no le convoques.
+sulkEndTitle: {name} vuelve a estar a gusto
+sulkEndBody: {name} vuelve a sentirse bien en el club y está centrado en jugar.
+loyaltyDropTitle: La lealtad de {name} ha caído mucho
+loyaltyDropBody: La lealtad de {name} al club ha bajado de golpe. {hint} Si llega a ser negativa, estará a disgusto en el club.
+trollTitle: [A disgusto] Mal comportamiento en el partido
+trollBody: Estos Pokémon a disgusto se portaron mal en el partido: {names} ({count} acción sin sentido en total). Plantéate una charla o el banquillo. || Estos Pokémon a disgusto se portaron mal en el partido: {names} ({count} acciones sin sentido en total). Plantéate una charla o el banquillo.
+wageDemandTitle: {name} quiere una subida de sueldo
+wageDemandBody: {name} quiere cobrar {amount} por temporada a partir de la próxima (ahora cobra {current}). Si te niegas puede llevarse una gran decepción.
+youthCandyTitle: {name}
+youthCandyBody: {mon} se ha comido {name}. Declive: {from} → {to}. Valor fijo adicional: +{bonus}; su sueldo no cambia.
+youthCandyBodyLeft: {mon} se ha comido {name}. Declive: {from} → {to} (ya no está en declive). Valor fijo adicional: +{bonus}; su sueldo no cambia.
+eggHatchedTitle: Ha eclosionado un huevo
+eggHatchedBody: ¡{name} ha salido del huevo! Firma por {wage}/temporada hasta la temporada {until}.
+eggHatchedFirstBody: ¡{name} ha salido del huevo! Firma por {wage}/temporada hasta la temporada {until}. Inscrito en el primer equipo.
+eggHatchedAcademyBody: ¡{name} ha salido del huevo! Firma por {wage}/temporada hasta la temporada {until}. Inscrito en el filial.
+eggHatchedUnregBody: ¡{name} ha salido del huevo! Firma por {wage}/temporada hasta la temporada {until}. Las dos listas están llenas y queda sin inscribir: lo tienes en Club › Todos.
+staffCutTitle: Recorte de personal
+staffCutBody: Se ha superado el límite de personal ({cap}) y se ha rescindido el contrato de {name}. Se le ha pagado como indemnización el 50 % del sueldo pendiente.
+staffMarketRefreshTitle: Hay personal nuevo disponible
+staffMarketRefreshBody: Hay candidatos nuevos en el mercado de personal. Míralos en Fichajes › Personal.
+staffExpiredTitle: Se ha acabado un contrato de personal
+staffExpiredBody: Ha terminado el contrato de {name} ({role} {grade}).
+staffDecisionTitle: Se acaba el contrato de {name} (personal): decide
+staffDecisionBody: El contrato de {name} ({role} {grade}, {wage}/temporada) termina en el cierre de esta temporada. Renueva con el mismo sueldo o déjale ir. No puedes continuar hasta que decidas.
+legendUnregisteredTitle: Legendarios sin inscribir
+legendUnregisteredBody: Los Pokémon legendarios no se pueden inscribir en la {div}.ª División y han salido de tus listas: {names}. Siguen siendo tuyos y no se quejarán por no jugar.
+staffOverCapTitle: Demasiado personal
+staffOverCapBody: El límite de personal en la {div}.ª División es {count}. Si no lo reduces antes de que empiece la liga, saldrá primero el de menor grado (con una indemnización del 50 % del sueldo pendiente).
+legendListingTitle: Pokémon legendario en venta
+mythicalListingTitle: Pokémon singular en venta
+mythicalListingBody: {seller} se plantea vender al Pokémon singular {name}. Pueden negociar clubes de cualquier división. Precio: {price}.
+legendListingBody: {seller} se plantea vender al Pokémon legendario {name}. Solo pueden negociar clubes de {who}. Precio: {price}.
+legendListingBody015: {seller} se plantea vender al Pokémon legendario {name}. Pueden negociar clubes de cualquier división. Precio: {price}.
+installmentPaidTitle: Pagado el plazo de un traspaso
+installmentPaidBody: Has pagado a {club} los {amount} que faltaban del traspaso de {name}.
+installmentReceivedTitle: Cobrado el resto de un traspaso
+installmentReceivedBody: {club} ha pagado los {amount} que faltaban del traspaso de {name}.
+sellOnTitle: Pagado el porcentaje de futura venta
+sellOnBody: Por el traspaso de {name}, {from} ha pagado a {to} el {pct} % pactado: {cut}.
+fanBacklashTitle: Enfado de la afición
+fanBacklashBody: La afición está indignada por la venta de {name} (rango {rarity}). La moral del primer equipo baja {drop}.
+signedTitle: {name}, fichado
+signedBody: Has fichado a {name} de {from}. Traspaso {fee}{discount}{split}{sellOn}, sueldo {wage}/temporada{signing}{agent}, contrato hasta la temporada {until}.{total}
+signedDiscount:  (pactado {agreed}, con el descuento de tu economista)
+signedAgentFee: , comisión del agente {amount}
+signedTotal:  Total pagado hoy: {amount}.
+signedSplit:  ({now} ahora y {rest} la próxima temporada)
+signedSellOn: , {pct} % de futura venta
+signedSigningFee: , prima de fichaje {amount}
+forcedSaleTitle: Venta forzosa
+forcedSaleBody: Tras {weeks} semanas o más de crisis económica, {name} se ha vendido a {buyer} por {fee}.
+forcedSaleBodyTop: Tras {weeks} semanas o más de crisis económica, {name} se ha vendido a {buyer} por {fee}. El motivo: era tu Pokémon más valioso (valor {value}). Las ventas forzosas se hacen por el {pct} % del valor.
+forcedSaleBodyNext: Tras {weeks} semanas o más de crisis económica, {name} se ha vendido a {buyer} por {fee}. El motivo: era tu {rank}.º Pokémon más valioso (valor {value}) y ningún club podía pagar los anteriores. Las ventas forzosas se hacen por el {pct} % del valor.
+forcedSaleForecast: La semana que viene se venderá a {name} por el {pct} % de su valor ({fee}) si sigues en números rojos tras los sueldos del próximo lunes. Es tu {rank}.º Pokémon más valioso que algún club puede pagar.
+transferOfferTitle: Oferta por {name}
+transferOfferBodyDone: {club} quería fichar a {name}. Traspaso {fee}, sueldo ofrecido {wage}/temporada. {outcome}
+offerOutcomeAccepted: Resultado: aceptaste y el traspaso está hecho.
+offerOutcomeRejected: Resultado: la rechazaste.
+offerOutcomeExpired: Resultado: no hubo respuesta antes de cerrarse el mercado y cuenta como rechazo.
+offerOutcomeWithdrawn: Resultado: el club retiró la oferta.
+offerOutcomeGone: Resultado: cerrada; el Pokémon ya no estaba en el club.
+offerOutcomeDone: Resultado: esta oferta ya se ha resuelto (mira las noticias de fichajes en el mercado).
+transferOfferBody: {club} quiere fichar a {name}. Traspaso {fee}, sueldo ofrecido {wage}/temporada. Si aceptas, {name} decidirá si llega a un acuerdo personal con ellos. El calendario no avanza hasta que respondas.
+transferDemandTitle: {name} quiere irse
+notForSaleTitle: {name} quiere que le quites «No está en venta»
+notForSaleBody: {name} quiere escuchar ofertas de otros clubes y te pide que le quites «No está en venta».
+notForSaleRefusal: Si lo mantienes, bajan su satisfacción y su lealtad al club. Puede quedar a disgusto.
+notForSaleKeep: Mantener «No está en venta»
+notForSaleKept: Sigue sin estar en venta
+transferDemandBody: {name} quiere que aceptes la oferta de {club}. Si te niegas puede llevarse una gran decepción.
+offerWithdrawnTitle: {club} ha retirado su oferta por {name}
+offerWithdrawnBody: {club} ha retirado su oferta por {name} ({reason}). {name} sigue en tu club: no hay traspaso.
+evolvedTitle: ¡{from} ha evolucionado a {to}!
+evolvedBody: {name} ha evolucionado a {to} justo después del partido.{int}
+evolvedBodyChange: {name} ha evolucionado a {to} justo después del partido.{int} OVR {ovrBefore} → {ovrAfter}, DET {detBefore} → {detAfter} (al evolucionar, la DET pasa a ser la de la nueva forma).
+nickWithSpecies: {nick} ({species})
+evolvedBodyMode: {body} {mode}
+evolvedModeTypes: Cambio de tipos: {typesBefore} → {typesAfter}
+evolvedModeAbility: Cambio de habilidad: {abilityBefore} → {abilityAfter}
+evolvedModeBoth: Cambio de tipos: {typesBefore} → {typesAfter}; cambio de habilidad: {abilityBefore} → {abilityAfter}
+evolvedTypePair: {a}/{b}
+evolvedIntUp:  Además, su INT ha subido un nivel.
+evolvedIntDown:  Su INT ha bajado un nivel.
+twilightTitle: {name} entra en declive
+twilightBody: El declive de {name} ha llegado al 100 %. Desde su próximo partido bajarán sus grados de crecimiento. No se retira mientras tenga contrato; a partir del cierre de la temporada en que acabe, puede retirarse.
+twilightNearTitle: {name} se acerca al declive ({tw} %)
+twilightNearBody: El declive de {name} ha pasado del {at} %. Al llegar al 100 % empezarán a bajar sus grados de crecimiento y, cuando acabe su contrato, podrá retirarse en el cierre de esa temporada (nunca antes). El descanso lo frena; piensa en su contrato y en un sustituto.
+injuryMinor: leve
+injuryMajor: grave
+injuryLong: de larga duración
+injuryTitle: {name} se ha lesionado ({label})
+injuryBody: {name} se lesionó tras el set {set} y estará de baja unos {days} días.
+injuryBodyMatch: {name} se lesionó ({label}) al final del set {set} del partido de {comp} contra {opp} ({date}). Estará de baja unos {days} días; vuelta prevista: {back}. La probabilidad se tira al final de cada set que juega: es mayor con el físico bajo, si se debilitó en ese set y en Pokémon propensos a lesionarse; el personal de Prevención de lesiones la reduce.
+retiredTitle: {name} se retira
+retiredBody: {name} se ha retirado al final de esta temporada.
+retiredContractBody: {name} se ha retirado al final de esta temporada. Su contrato (hasta la temporada {until}, {wage}/temporada) termina con la retirada, sin más sueldos ni penalización. {left}
+retiredLeftSeasons: Aún le quedaba {count} temporada de contrato. || Aún le quedaban {count} temporadas de contrato.
+typeCupDayTitle: Hoy hay partidos de la {cup}
+typeCupCoachTitle: {team} quiere que seas su seleccionador
+typeCupCoachBody: {team} te pide que dirijas a la selección en esta Copa Next. Si aceptas, elegirás su alineación y su orden entre los convocados.
+typeCupDayBody: {stage}: hoy hay {count} partido ({list}). {mine}Puedes verlo en directo desde aquí, el Calendario o la pantalla de Liga, o simplemente continuar: el resultado es el mismo y podrás ver la repetición después. || {stage}: hoy hay {count} partidos ({list}). {mine}Puedes verlos en directo desde aquí, el Calendario o la pantalla de Liga, o simplemente continuar: los resultados son los mismos y podrás ver las repeticiones después.
+typeCupDayMine: {count} Pokémon nuestro está convocado hoy.  || {count} Pokémon nuestros están convocados hoy. 
+welcomeTitle: Te damos la bienvenida, mánager {manager}
+welcomeBody: Te has puesto al frente del {club}. La meta es ganar la {top}, la 1.ª División. Empieza por revisar tu plantilla.
+legendApproachTitle: {name} quiere unirse a tu club
+legendApproachBody: «He oído que {club} ha llegado a la 1.ª División. Quiero luchar a vuestro lado». {name}, {kind} sin club, se ofrece por su cuenta. No hay traspaso: pide {wage}/temporada, {term}, {fee}. Acepta para firmar así, negocia para proponer otras condiciones o rechaza. Los legendarios y singulares solo se pueden inscribir en 1.ª División, y en una convocatoria cabe como máximo uno de cada.
+legendSeasonApproachBody: «{club} lucha en lo más alto de la 1.ª División. Quiero medir mi fuerza con vosotros». {name}, {kind} sin club, se ofrece por su cuenta. No hay traspaso: pide {wage}/temporada, {term}, {fee}. Acepta para firmar así, negocia para proponer otras condiciones o rechaza. Los legendarios y singulares solo se pueden inscribir en 1.ª División, y en una convocatoria cabe como máximo uno de cada.
+legendKindLegendary: un Pokémon legendario
+legendKindMythical: un Pokémon singular
+legendFee: con una prima de fichaje de {fee}
+legendNoFee: sin prima de fichaje
+legendReleasedTitle: {club} deja libre a {name}
+legendReleasedBody: Tras descender de la 1.ª División, {club} no podía inscribir al Pokémon legendario {name} y nadie lo compró. El club lo ha dejado libre y {name} está ahora sin club.
+legendReleasedRetiredBody: Tras descender de la 1.ª División, {club} no podía inscribir al Pokémon legendario {name} y nadie lo compró. El club lo ha dejado libre y {name} se ha retirado.
+legendEventTitle: Bienvenida a la 1.ª División
+legendEventBody: {club} ha llegado por fin a la 1.ª División. Tienes algo urgente en el buzón.
+legendEventNewTitle: [Oferta urgente] El novato {name} quiere unirse
+legendEventReleasedTitle: [Oferta urgente] {name}, que viene de {from}, quiere unirse
+legendEventNewBody: {name}, {kind} que acaba de debutar, se enteró de que {club} llegó a la 1.ª División y ha acudido primero a ti. Tiene una larga carrera por delante. Condiciones fijas: sin traspaso ni prima de fichaje, {wage}/temporada, {term}. No se negocia: si aceptas, firma exactamente así.{only}
+legendEventReleasedBody: Viene de {from}, que descendió de la 1.ª División, no pudo inscribir a {name}, {kind}, y lo dejó libre. Sus temporadas en 1.ª le han hecho más fuerte, pero está más cerca del declive. Condiciones fijas: sin traspaso ni prima de fichaje, {wage}/temporada, {term}. No se negocia: si aceptas, firma exactamente así. Si no le fichas, se retirará.{only}
+legendEventOnlyOne:  Solo se puede aceptar UNA de estas {count} ofertas urgentes: al aceptar una, desaparecen las demás.
+legend015AgentJoinedTitle: {name} firma por {club}
+legend015AgentJoinedBody: Un agente ofreció a {name}, {kind}, a los clubes con más dinero. {club} aceptó y lo ha fichado.
+legend015AgentOfferBody: Un agente ofrece a {name}, {kind} sin club, a los clubes de 1.ª División con más dinero, y {club} está en la lista. No hay traspaso: pide {wage}/temporada, {term}, {fee}. Acepta para firmar así, negocia para proponer otras condiciones o rechaza. Si rechazas, el agente irá al siguiente club.
+legend015FreeMarketTitle: {name} queda como agente libre
+legend015FreeMarketBody: Ningún club grande aceptó la oferta del agente por {name}, {kind}. Ahora es agente libre.
+legendJoinedAiTitle: {name} se une a {club}
+legendJoinedAiBody: {name}, {kind} sin club, se ha unido a {club}, recién ascendido.
+arrivalAgreedTitle: {name}: hay acuerdo
+arrivalAgreedBody: {name} ha aceptado venir{from} por {wage}/temporada, duración en temporadas: {seasons}. Llega el {date}; hasta entonces otros clubes pueden mejorar la oferta.
+arrivalFromClub:  desde {club} (traspaso {fee})
+arrivalFromFree:  como agente libre
+rivalBidTitle: Oferta rival por {name}
+rivalBidBody: {club} ha ofrecido a {name} un contrato mejor: {wage}/temporada, duración en temporadas: {seasons}{fee}. Mejora tus condiciones o retírate y deja ir a {name}. (Fecha de llegada si mantienes el acuerdo: {date})
+rivalBidFee: , y {fee} a {seller}
+rivalBeatenTitle: {name} se queda con nosotros
+rivalBeatenBody: {name} prefiere nuestra oferta mejorada a la de {club}: {wage}/temporada, duración en temporadas: {seasons}. La fecha de llegada no cambia: {date}.
+rivalWonTitle: {name} ha elegido otro club
+rivalWonBody: Nos retiramos y {name} se ha ido a {club}. El dinero reservado vuelve a estar disponible.
+arrivalCancelledBody: Nos retiramos del acuerdo por {name}. Al final {club} tampoco pudo cerrar su fichaje, así que {name} se queda donde estaba.
+arrivalCollapsedTitle: Se ha roto el acuerdo por {name}
+arrivalCollapsedBody: {name} ya no está disponible y el acuerdo no se ha podido completar. No se ha pagado nada.
+arrivalJoinedTitle: Ha llegado {name}
+arrivalJoinedBody: {name} se ha unido al club por {wage}/temporada, con contrato hasta la temporada {until}.
+stoneWaitTitle: {name} puede evolucionar: hace falta {stone}
+stoneWaitBody: {name} ha llegado al 100 % de evolución, pero para evolucionar a {to} necesita: {stone}. Estará en la próxima reposición de la tienda (el día de subasta). Hasta que la uses, {name} no crecerá en los partidos.
+stoneWaitOwnedBody: {name} ha llegado al 100 % de evolución y para evolucionar a {to} necesita: {stone}. Ya la tienes: úsala en Club › Inventario. Hasta entonces, {name} no crecerá en los partidos.
+friendshipWaitTitle: {name} puede evolucionar, pero su lealtad es baja
+friendshipWaitBody: {name} ha llegado al 100 % de evolución, pero solo evoluciona a {to} cuando confía en el club: su lealtad es {loyalty} y hace falta al menos {need}. Hasta entonces no crecerá en los partidos. Evolucionará solo la primera mañana en que llegue a {need}. La lealtad sube con mejoras de sueldo o de contrato, charlas que salen bien, promesas cumplidas, ascensos y trofeos, crecimiento y semanas tranquilas a gusto.
+faRefillLetter: Se abre el mercado de mitad de temporada: hay {n} agentes libres nuevos.
+windowOpenTitle: Mercado de fichajes abierto
+faRefillLetterClose: El mercado de mitad de temporada está abierto hasta el {close} incluido. Hay {n} agentes libres nuevos.
+shopRefreshTitle: La tienda tiene género nuevo
+shopRefreshBody: La tienda se repone el día de subasta. Ya están a la venta: {s} objetos de evolución especial, {a} objetos de combate y {d} Discos de movimiento.{stones} Próxima reposición: {next}.
+shopRefreshStones:  Piedras evolutivas para los Pokémon que esperan evolucionar: {list}.
+shopRefreshStoneQty: {stone} ×{qty}
+shopRefreshCandies:  Caramelos especiales disponibles: {list}.
+shopRefreshExtras: {a}{b}
+negativeStartTitle: Saldo en números rojos
+negativeStartBody: Tras los sueldos de esta semana tu saldo es negativo ({money}). Si sigue así, en {banLeft} semanas (semana {ban} en rojo) no podrás fichar y en {saleLeft} semanas (semana {sale}) empezarán las ventas forzosas. Vende a un Pokémon o recorta sueldos.
+negativeWeekTitle: Números rojos: semana {weeks}
+negativeWeekBody: Tu saldo sigue siendo negativo ({money}). Si no se recupera, quedan {banLeft} semana(s) para no poder fichar y {saleLeft} para las ventas forzosas.
+negativeBanBody: Llevas {weeks} semanas en números rojos ({money}). No puedes fichar hasta que te recuperes. Las ventas forzosas empiezan en {saleLeft} semana(s).
+negativeSaleTitle: Crisis económica: semana {weeks}
+negativeSaleBody: Llevas {weeks} semanas en números rojos ({money}). No puedes fichar y se venderá un Pokémon cada semana hasta que te recuperes.
+negativeSaleHoldBody: El déficit ha pasado de {sale} semanas, pero tu plantilla está en el mínimo y las ventas forzosas quedan en pausa.
+forcedSaleNoBuyer: Esta semana ningún club podía comprar y no ha habido venta forzosa. Se volverá a intentar la semana que viene si sigue el déficit.
+pointsDeducted: Sanción económica: −{n} puntos en la liga. Habrá otra cada {k} semanas mientras siga el déficit.
+aiPointsDeducted: {club}: −{n} puntos por sanción económica
+forcedSaleFloor: Tu plantilla se ha quedado en {n} Pokémon y las ventas forzosas se paran. El déficit y los intereses siguen creciendo.
+negativeRecoveredBody: Vuelves a tener saldo positivo después de {weeks} semana(s) en números rojos. Desde hoy no pagas intereses. Los que has pagado aparecen en el historial de cuentas.
+overdraftInterest: Intereses por descubierto: −{amount|num} G ({weeks} semanas en números rojos)
+overdraftLetterTitle: Tu saldo es negativo y genera intereses
+overdraftLetterBody: Mientras tengas saldo negativo pagarás cada semana un {rate} % de intereses; a las {banWeeks} semanas no podrás fichar y a las {saleWeeks} se venderá a tu Pokémon más valioso. La cuenta sigue de una temporada a otra. Si el déficit pasa de {dedStart} semanas, pierdes {dedPoints} puntos en la liga, y otra vez cada {dedEvery} semanas mientras continúe.
+negativeLinesBody: {lines}
+academyRewardTitle: Liga de filiales: {rank}.º puesto, {egg}
+academyRewardBody: Nuestro filial ha quedado {rank}.º en la {league} y gana: {egg}. Eclosiona el {hatch} (Club › Todos).
+academyRewardGoldBody: Nuestro filial ha quedado {rank}.º en la {league} y gana: {egg}. Como ya tenemos {max} Pokémon (contando los huevos), hemos recibido su precio en la tienda: {gold}.
+restWeeksTitle: Fin de la temporada: ¿saltar el descanso?
+restWeeksBody: Ya hemos jugado el último partido de la temporada {season}. Quedan {days} días de descanso hasta la próxima, que empieza el {next}. Aún puede pasar: {events}. Puedes saltar hasta la próxima temporada (se parará si hay algo que decidir) o seguir día a día.
+restEvTypeCup: partidos de la {cup} ({n} días; torneo de selecciones, nuestro club no juega)
+restEvAuction: subasta mensual y reposición de la tienda
+restEvEggs: huevos por eclosionar: {n}
+restEvContracts: decisiones de contrato ({n})
+restEvStones: Pokémon que esperan una piedra evolutiva: {n}
+restEvInjuries: lesionados en recuperación: {n}
+restEvArrivals: fichajes por llegar: {n}
+hofTitle: {name} entra en el Salón de la Fama
+hofBody: {name} se ha retirado y entra en el Salón de la Fama de {club}. {seasons} temporadas con nosotros · {matches} partidos con el primer equipo · {kos} KO · {titles} finales ganadas.
+rivalSeasonTitle: Derbis de la temporada {season}
+rivalSeasonBody: Nuestros rivales en la liga esta temporada: {list}. Los derbis son como mínimo de ★{min} (★{mainMin} contra el rival principal): si ganas, sube la moral; si pierdes, baja.
+rivalSeasonLine: {club} ({derby}, {count} partido) || {club} ({derby}, {count} partidos)
+rivalSeasonLineMain: {club}, rival principal ({derby}, {count} partido) || {club}, rival principal ({derby}, {count} partidos)
+rivalWinTitle: {derby} ganado: {score} contra {club}
+rivalWinBody: Hemos ganado a {club} por {score} en el {derby}{main}. La moral de quienes jugaron sube {levels} nivel(es).{gate}{ticket}
+rivalLossTitle: {derby} perdido: {score} contra {club}
+rivalLossBody: Hemos perdido {score} contra {club} en el {derby}{main}. La moral de quienes jugaron baja {levels} nivel(es).{gate}{ticket}
+rivalMainTag:  (rival principal)
+rivalGateLine:  Ingresos por derbi +{amount}.
+rivalTicketLine:  Taquilla +{amount}.
+rivalDynamicNewTitle: Nueva rivalidad: {club}
+rivalDynamicNewLeagueBody: Tras {seasons} temporadas seguidas en lo alto de la misma liga, {club} se ha convertido en nuestro rival. Nace el {derby}.
+rivalDynamicNewCupBody: Nos hemos visto con {club} en {finals} finales de copa en {window} temporadas y ya es nuestro rival. Nace el {derby}.
+rivalDynamicEndTitle: Se ha apagado la rivalidad con {club}
+rivalDynamicEndBody: Tras {seasons} temporadas con {gap} o más divisiones de distancia, se acaba el {derby} (desde la temporada {since}).
+rivalDynamicReplacedBody: Una rivalidad más reciente ocupa su lugar: se acaba el {derby} (desde la temporada {since}).
+releasedNowTitle: {name}, rescindido
+releasedNowBody: Has rescindido el contrato de {name} y has pagado {fee} de indemnización. Ya no está en la plantilla y es agente libre: cualquier club puede ficharle.
+releaseEndTitle: {name} se irá al final de la temporada
+releaseEndBody: {name} jugará hasta el final de la temporada y quedará libre al acabar su contrato, en el cierre. No hay indemnización.
+scoutFoundTitle: {name} ha encontrado a {mon}
+scoutFoundBody: Tras {days} días en {region}, el ojeador {name} ha encontrado y convencido a {mon} con su ojo de grado {grade}. Durante {exclusive} días solo tu club puede negociar; después será un agente libre que cualquiera puede fichar.
+scoutFoundFull: Tienes 30 Pokémon y no puedes fichar ahora. Libera una plaza para negociar; tu plazo en exclusiva no cambia.
+scoutFoundNegotiate: Negociar
+scoutMissionEndedTitle: Misión de ojeador terminada
+scoutMissionEndedBody: Tu ojeador ha dejado el club y se cancela la búsqueda de {species}. El coste no se devuelve.
+scoutTypeTitle: {name} ha vuelto con {n} Pokémon de tipo {type}
+scoutTypeBody: El ojeador {name} ha recorrido {region} durante {days} días y ha convencido a {n} Pokémon de tipo {type}: {list}. Durante {exclusive} días solo tu club puede negociar. Búscalos en la lista de agentes libres con la etiqueta «Ojeado».
+scoutTypePartial: Solo algunos de los Pokémon que encontró el ojeador han aceptado venir.
+scoutFailTitle: {name} ha vuelto con las manos vacías
+scoutFailBody: El ojeador {name} ha buscado en {region} durante {days} días, pero {target} no apareció. El viaje ({fee|num} G) no se devuelve.
+scoutFailBodyWide: El ojeador {name} ha recorrido {region} durante {days} días, pero nadie quiso venir. El viaje ({fee|num} G) no se devuelve.
+scoutFailClue: Hay pistas: volver a buscar la misma especie sube la probabilidad {bonus} puntos (ahora +{total}).
+scoutLegendTitle: {name} ha encontrado a {mon}
+scoutLegendBody: Tras {days} días siguiendo rumores por {region}, el ojeador {name} ha dado con {mon}, que está dispuesto a unirse a tu club. No hay traspaso, pero pide {wage|num} G/temporada, {term}, {fee}. Responde antes de {exclusive} días o se irá.
+scoutLegendBodyLegacy: Tras {days} días siguiendo rumores por {region}, el ojeador {name} ha dado con {mon}, que está dispuesto a unirse a tu club. No hay traspaso, pero pide un sueldo de {wage|num} G. Responde antes de {exclusive} días o se irá.
+scoutLegendGoneBody: El ojeador {name} encontró el rastro de {mon} en {region}, pero mientras tanto {mon} apareció en {where} y no hubo nada que negociar. El viaje ({fee|num} G) no se devuelve.
+scoutLegendDeclinedNote: Si rechazas, {mon} seguirá sin club y otro podrá ficharle.
+scoutJoin: {a} {b}
+scoutWideTitle: {name} ha vuelto con {n} Pokémon
+scoutWideBody: El ojeador {name} ha recorrido {region} durante {days} días y ha convencido a {n} Pokémon: {list}. Durante {exclusive} días solo tu club puede negociar.
+scoutWideLegendNote: Y una sorpresa: el ojeador se ha encontrado con {mon}. Mira la otra carta.
+rewardTitle: Recompensa: {reason}
+rewardBody: Por {reason}, has recibido un Disco de cinco y una Menta. Úsalos desde el inventario.
+rewardReasonPromotion: el ascenso a {division}
+rewardReasonCup: ganar la {cup}
+singlesFixTitle: Se han cambiado los movimientos sin efecto en individuales
+singlesFixBody: Nuestros partidos son individuales, así que los movimientos que necesitan un compañero no hacen nada. Se han cambiado por otros que cada Pokémon puede aprender ahora.\n{lines}
+singlesFixLine: {mon}: {from} → {to}
+singlesFixLineEmpty: {mon}: {from} → (quitado: no hay otro movimiento que aprender)
+singlesFixRefund: {drive} ×{count} → devueltos {gold}

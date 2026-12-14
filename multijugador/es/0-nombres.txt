@@ -1,0 +1,79 @@
+# Nombres. Lo que no esté aquí sale en inglés. Se pueden añadir secciones nombres.move, nombres.item y nombres.ability con el id del juego.
+[nombres.type]
+Normal: Normal
+Fire: Fuego
+Water: Agua
+Electric: Eléctrico
+Grass: Planta
+Ice: Hielo
+Fighting: Lucha
+Poison: Veneno
+Ground: Tierra
+Flying: Volador
+Psychic: Psíquico
+Bug: Bicho
+Rock: Roca
+Ghost: Fantasma
+Dragon: Dragón
+Dark: Siniestro
+Steel: Acero
+Fairy: Hada
+Stellar: Astral
+
+[nombres.nature]
+Hardy: Fuerte
+Lonely: Huraña
+Brave: Audaz
+Adamant: Firme
+Naughty: Pícara
+Bold: Osada
+Docile: Dócil
+Relaxed: Plácida
+Impish: Agitada
+Lax: Floja
+Timid: Miedosa
+Hasty: Activa
+Serious: Seria
+Jolly: Alegre
+Naive: Ingenua
+Modest: Modesta
+Mild: Afable
+Quiet: Mansa
+Bashful: Tímida
+Rash: Alocada
+Calm: Serena
+Gentle: Amable
+Sassy: Grosera
+Careful: Cauta
+Quirky: Rara
+
+[nombres.league]
+1: Liga Master
+2: Liga Hiper
+3: Liga Súper
+4: Liga Monster
+5: Liga Regional 1
+6: Liga Regional 2
+
+[nombres.cup]
+red: Copa Rojo
+oak: Copa Oak
+ketchum: Copa Ketchum
+type: Copa Next
+masters: Copa Masters
+friendly: Amistoso
+doubleCup: Copa Interligas de Dobles
+
+[nombres.team]
+1: Selección de Kanto
+2: Selección de Johto
+3: Selección de Hoenn
+4: Selección de Sinnoh
+5: Selección de Teselia
+6: Selección de Kalos
+7: Selección de Alola
+8: Selección de Galar
+9: Selección de Paldea
+
+[nombres.suffix]
+academy:  (filial)

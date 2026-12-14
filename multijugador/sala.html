@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101019"><title>Sala de liga</title>
+<!-- Usa los estilos, la letra y los dibujos del propio juego (/juego/). Aquí solo va la colocación. -->
+<style>:root{--bg:#101019;--bg-2:#15151f;--panel:#1c1c29;--panel-2:#242433;--line:#3b3b50;--row-line:#2d2d40;--text:#f3f2f7;--muted:#b8b8ca;--accent:#ffb497;--accent-2:#b74d38;--bad:#ff6b6b;--good:#6fdc8c;--warn:#f8c050;color-scheme:dark}body{background:var(--bg);color:var(--text);font-family:system-ui,sans-serif}</style>
+<link rel="icon" type="image/png" href="/juego/icons/icon-192.png"><link rel="stylesheet" href="/juego/fonts/pretendard.css"><link rel="stylesheet" href="/juego/assets/index-CP6f0AAB.css">
+<style>
+html,body{height:auto;min-height:100%}body{overflow-x:hidden}[hidden]{display:none!important}
+#scene{position:fixed;inset:0;height:100vh;z-index:0}body.in-room #scene{display:none}
+#scene::after{content:"";position:absolute;inset:0;background:linear-gradient(#10101900 55%,#101019aa)}
+main{position:relative;z-index:1;box-sizing:border-box;max-width:1100px;margin:0 auto;padding:24px 20px 40px}
+#home{min-height:calc(100vh - 64px);display:flex;flex-direction:column;align-items:center;gap:24px;padding-top:clamp(0px,4vh,48px)}
+.px-logo{margin:0;animation:none}.px-logo .logo-emblem svg{display:block}.px-logo-ko{text-shadow:0 0 3px #14143a,0 2px 0 #14143a,0 4px 18px #14143acc}.px-logo-en{color:#fff;font-size:17px;text-shadow:0 0 3px #14143a,0 1px 0 #14143a,0 2px 10px #14143a}
+.start{display:grid;grid-template-columns:270px minmax(0,500px);gap:20px;align-items:start;justify-content:center;width:100%}
+.start .title-menu-win{width:auto}.start>.panel{padding:20px;box-shadow:0 18px 60px #0006}
+.tm-item.sel{background:var(--panel-3,#303043)}
+.field{display:flex;flex-direction:column;gap:5px;margin:0 0 14px;color:var(--muted);font-size:12px;font-weight:600;min-width:0}
+.field .input,.field .select{width:100%;box-sizing:border-box;font-size:14px;font-weight:400;min-height:40px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.pick{display:flex;gap:10px;align-items:center}.pick>.select{flex:1;min-width:0}
+.hint{color:var(--muted);font-size:12px;line-height:1.6;margin:-6px 0 14px}.go{width:100%;font-size:16px}
+#error{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:9;border-color:var(--bad);color:var(--text);width:max-content;bottom:auto;right:auto}#error:empty,[data-crest]:empty{display:none}#error{opacity:1;animation:none}
+.code-in{text-transform:uppercase;letter-spacing:.25em;font-weight:700!important;text-align:center}.code-in::placeholder{letter-spacing:normal;text-transform:none;font-weight:400}
+.line{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--row-line);min-width:0}.line:last-child{border-bottom:0}.line .grow{flex:1;min-width:0;overflow-wrap:anywhere}
+.line small{display:block;color:var(--muted);font-size:12px}.line.me b,tr.me td{color:var(--accent)}
+.crest{flex:none;display:inline-block;position:relative;line-height:0}.crest b{position:absolute;inset:0 0 12%;display:flex;align-items:center;justify-content:center;color:#fff;text-shadow:0 1px 2px #000,0 0 2px #000}
+.badge.ok{background:#1f5a38;color:#d9ffe5}.badge.wait{background:#6a4a12;color:#ffe9b8}.badge.off{background:var(--panel-3,#303043);color:var(--muted)}
+#room{display:flex;flex-direction:column;gap:16px}.bar{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}.bar h1{font-size:24px;line-height:1.3;letter-spacing:-.03em;overflow-wrap:anywhere}
+.codebox{display:inline-flex;align-items:center;gap:8px;padding:4px 6px 4px 12px;border:1px solid var(--line);border-radius:7px;background:var(--bg-2);color:var(--muted);font-size:12px}.codebox strong{color:var(--accent);font-size:17px;letter-spacing:.14em}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}.stack{display:grid;gap:16px;min-width:0}
+.acts{display:flex;flex-wrap:wrap;gap:8px}.letter{border-top:1px solid var(--row-line);padding:14px 0 4px;white-space:pre-line;line-height:1.6}.letter:first-child{border-top:0;padding-top:0}.letter .acts{margin-top:10px}
+.game{display:grid;grid-template-columns:52px minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--row-line);font-size:13px}.game:last-child{border-bottom:0}
+.game>:nth-child(2){text-align:right}.game time,.game em{color:var(--muted);font-size:11px;font-style:normal}.game em{display:block}.game b{font-variant-numeric:tabular-nums;min-width:34px;text-align:center}
+td .crest{vertical-align:middle;margin-right:8px}#keytext{width:100%;box-sizing:border-box;margin-bottom:8px}#notice:empty,#clock:empty{display:none}#notice{margin:0;color:var(--warn)}
+@media (max-width:760px){main{padding:16px 12px 32px}#home{gap:16px;padding-top:0}.px-logo .logo-emblem,.px-splash{display:none}.start,.cols{grid-template-columns:minmax(0,1fr)}.start>.panel{padding:16px}.tm-item{font-size:16px}.input,.select{font-size:16px!important}.btn:not(.small){min-height:44px}#play{width:100%}.acts .btn:not(.small){flex:1 1 auto}#players .line{flex-wrap:wrap;gap:8px}#players .grow{flex:1 1 calc(100% - 48px)}#players .grow+.badge{margin-left:40px}}
+@media (max-width:400px){.pair{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){#scene *{animation:none!important}.ts-parade{display:none}}
+</style></head><body>
+<div id="scene" class="title-screen" aria-hidden="true"><div class="ts-layer ts-clouds far"></div><div class="ts-layer ts-clouds"></div><div class="ts-layer ts-far"></div><div class="ts-layer ts-ground"></div><div class="ts-layer ts-parade" id="parade"></div></div>
+<div id="error" class="toast" role="alert"></div>
+<main>
+<div id="home">
+<h1 class="px-logo"><span class="logo-emblem" id="emblem"></span><span class="px-logo-ko">Modern Pokémon Manager</span><span class="px-logo-en">Liga con amigos</span></h1>
+<div class="start">
+<nav class="title-menu-win" aria-label="Menú"><div class="title-menu" id="menu">
+<button class="tm-item" data-go="mine" hidden>Continuar<span class="tm-sub">Tus ligas en este navegador</span></button>
+<button class="tm-item" data-go="new">Crear una liga<span class="tm-sub">Tú invitas con un código</span></button>
+<button class="tm-item" data-go="enter">Unirme a una liga<span class="tm-sub">Con el código de un amigo</span></button>
+<button class="tm-item" data-go="key">Volver con mi clave<span class="tm-sub">Si has cambiado de navegador o dirección</span></button>
+<button class="tm-item" id="title-menu">Menú principal<span class="tm-sub">Modos para un jugador</span></button>
+</div></nav>
+<section class="panel" data-tab="mine" hidden><div class="panel-head"><h3>Tus ligas</h3></div><div id="minelist"></div></section>
+<section class="panel" data-tab="new" hidden><div class="panel-head"><h3>Crear una liga</h3></div><form id="create">
+<div class="pair"><label class="field">Tu nombre<input class="input" name="managerName" maxlength="24" required></label>
+<label class="field">Nombre de la liga<input class="input" name="name" maxlength="24" placeholder="Opcional"></label></div>
+<label class="field">Formato<select class="select" name="closed"><option value="1">Liga cerrada: 10 equipos, sin ascensos</option><option value="">Original: 6 divisiones con ascensos</option></select></label>
+<label class="field" id="moneybox">Dinero inicial de cada club<select class="select" name="startMoney"><option value="100000">100.000 G: ajustado</option><option value="250000">250.000 G: holgado</option><option value="0">El del juego: cerca de 1.000.000 G</option></select></label>
+<label class="field">Tu club<span class="pick"><span data-crest></span><select class="select" name="clubId"></select></span></label>
+<div class="pair"><label class="field">Plazo para pasar de día<select class="select" name="turnSeconds"><option value="0">Sin plazo: esperar a todos</option><option value="300">5 minutos</option><option value="3600">1 hora</option><option value="86400">1 día</option></select></label>
+<label class="field">Plazo entre sets<select class="select" name="duelSeconds"><option value="120">2 minutos</option><option value="300" selected>5 minutos</option><option value="900">15 minutos</option><option value="0">Sin plazo</option></select></label></div>
+<p class="hint">El plazo para pasar de día empieza cuando alguien ya está listo. El plazo entre sets es para los partidos entre dos mánagers.</p>
+<button class="btn primary big go">Crear liga</button></form></section>
+<section class="panel" data-tab="enter" hidden><div class="panel-head"><h3>Unirme a una liga</h3></div><form id="find"><label class="field">Código de la liga<span class="pick"><input class="input code-in" name="code" maxlength="6" placeholder="6 letras o números" required autocomplete="off"><button class="btn">Buscar</button></span></label></form>
+<form id="join" hidden><div class="line"><div class="grow"><b id="foundname"></b><small id="found"></small></div></div><label class="field" style="margin-top:14px">Tu nombre<input class="input" name="managerName" maxlength="24" required></label><label class="field">Club libre<span class="pick"><span data-crest></span><select class="select" name="clubId"></select></span></label><button class="btn primary big go">Entrar</button></form></section>
+<section class="panel" data-tab="key" hidden><div class="panel-head"><h3>Volver con mi clave</h3></div><form id="back"><label class="field">Tu clave<input class="input" name="key" required autocomplete="off"></label><p class="hint">Es la que copiaste dentro de la liga, en «Copiar mi clave».</p><button class="btn primary big go">Volver a entrar</button></form></section>
+</div></div>
+<div id="room" hidden>
+<header class="bar"><h1 id="title"></h1><span class="grow"></span><span class="codebox">Código <strong id="code"></strong><button class="btn small" id="copycode">Copiar</button></span><button class="btn ghost" id="leave">Volver al inicio</button></header>
+<section class="panel"><div class="bar"><div><b id="date"></b><div id="clock" class="muted" style="font-size:12px"></div></div><span class="grow"></span><button class="btn primary big" id="play">Jugar ▶</button></div><p id="notice"></p></section>
+<section class="panel" id="decbox"><div class="panel-head"><h3>Decisiones pendientes</h3></div><div id="decisions"></div></section>
+<div class="cols"><div class="stack"><section class="panel"><div class="panel-head"><h3>Mánagers</h3><button class="btn small" id="toggle" hidden></button></div><div id="players"></div></section>
+<section class="panel"><div class="panel-head"><h3>Pasar de día sin abrir el juego</h3></div><div class="acts"><button class="btn" id="ready1">Listo: 1 día</button><button class="btn" id="ready7">Listo: hasta 7 días</button><button class="btn ghost" id="unready">No estoy listo</button></div></section>
+<section class="panel"><div class="panel-head"><h3>Próximos partidos</h3></div><div id="next"></div></section>
+<section class="panel"><div class="panel-head"><h3>Últimos resultados</h3></div><div id="last"></div></section></div>
+<div class="stack"><section class="panel"><div class="panel-head"><h3 id="tabtitle">Clasificación</h3></div><div class="table-wrap"><table class="dense"><thead><tr><th class="num">#</th><th>Club</th><th class="num">Puntos</th></tr></thead><tbody id="table"></tbody></table></div></section>
+<section class="panel"><div class="panel-head"><h3>Tu plaza</h3></div><p id="keybox" hidden><input class="input" id="keytext" readonly aria-label="Tu clave"><span class="muted">Guárdala y no la compartas: quien la tenga lleva tu club. Sirve para volver a entrar si cambia la dirección o el navegador.</span></p><div class="acts"><button class="btn" id="key">Copiar mi clave</button><button class="btn danger" id="quit">Dejar la liga</button></div></section></div></div>
+</div></main>
+<script>
+try{const s=JSON.parse(localStorage.getItem('mpm.settings'));if(['violet','navy','jade'].includes(s?.windowTheme))document.documentElement.dataset.theme=s.windowTheme;if(s?.uiStyle==='classic')document.documentElement.dataset.uiStyle='classic'}catch{}
+const $=(i)=>document.getElementById(i),el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e};
+const btn=(txt,cls='btn small')=>{const b=el('button',txt,cls);b.type='button';return b};
+// Dibujo de píxeles: cada letra de las filas es un color.
+function pixels(rows,colors,scale){const NS='http://www.w3.org/2000/svg',w=rows[0].length,svg=document.createElementNS(NS,'svg');for(const[k,v]of Object.entries({width:w*scale,height:rows.length*scale,viewBox:'0 0 '+w+' '+rows.length,'shape-rendering':'crispEdges','aria-hidden':'true'}))svg.setAttribute(k,v);rows.forEach((row,y)=>[...row].forEach((c,x)=>{if(!colors[c])return;const p=document.createElementNS(NS,'rect');for(const[k,v]of Object.entries({x,y,width:1,height:1,fill:colors[c]}))p.setAttribute(k,v);svg.append(p)}));return svg}
+// Mismo escudo que dibuja el juego para cada club.
+const INKS=['#d8473c','#3a78d8','#3aa860','#e0a028','#8a4ad0','#2aa8b8','#e06aa0','#5a6a80','#c86a28','#283878'];
+function crest(id,name,scale=2){let h=2166136261;for(const c of id)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;const a=INKS[h%10],b=INKS[(h>>>4)%10]===a?'#f4f0e8':INKS[(h>>>4)%10],kind=(h>>>8)%3,rows=[];
+for(let y=0;y<18;y++){const t=y<9?0:Math.ceil((y-8)*.85);let s='';for(let x=0;x<16;x++)s+=x<t||x>=16-t?'.':y===0||y===17||x===t||x===15-t||(y===16&&(x===t+1||x===14-t))?'k':y===1?'h':(kind===0?x<8:kind===1?y<6||y>10:x+y<17)?'a':'b';rows.push(s)}
+const box=el('span',undefined,'crest'),l=el('b',name.slice(0,1));l.style.fontSize=scale*6+'px';box.setAttribute('aria-hidden','true');box.append(pixels(rows,{k:'#1a1222',a,b,h:'#ffffff55'},scale),l);return box}
+const store=()=>{try{return JSON.parse(localStorage.salas||'{}')}catch{return {}}};
+const kicks={};let me=null,stream=null,lost=false,shown=0,deadline=null;
+const fail=(e)=>{$('error').textContent=e?(e.message==='Failed to fetch'?'No hay conexión con el servidor.':e.message):''};
+async function api(method,url,data){const r=await fetch('/api'+url,{method,headers:{...(data?{'content-type':'application/json'}:{}),...(me?{authorization:'Bearer '+me.token}:{})},body:data&&JSON.stringify(data)});const j=await r.json().catch(()=>{throw Error('No hay conexión con el servidor.')});if(!r.ok)throw Error(j.error);return j}
+const act=(fn)=>async(ev)=>{ev?.preventDefault();fail();const b=ev?.submitter||ev?.currentTarget;if(b)b.disabled=true;try{await fn(ev)}catch(e){fail(e)}finally{if(b)b.disabled=false}};
+// Botón de dos pasos: el primer toque pide confirmación.
+const twice=(b,ask,fn)=>{const t=b.textContent;let on=false;b.onclick=act(async()=>{if(!on){on=true;b.textContent=ask;setTimeout(()=>{on=false;b.textContent=t},5000);return}await fn()});return b};
+const forget=(code)=>{const s=store();delete s[code];localStorage.salas=JSON.stringify(s)};
+function tab(name){for(const b of $('menu').children){b.classList.toggle('sel',b.dataset.go===name);b.setAttribute('aria-current',b.dataset.go===name)}for(const p of document.querySelectorAll('[data-tab]'))p.hidden=p.dataset.tab!==name}
+function removed(code,text){forget(code);home();fail(Error(text))}
+const options=(sel,list,first)=>{sel.replaceChildren(...(first?[new Option(first,'')]:[]),...list.map(c=>new Option(c.name,c.id)));const spot=sel.parentElement.querySelector('[data-crest]');(sel.onchange=()=>spot.replaceChildren(...(sel.value?[crest(sel.value,sel.selectedOptions[0].text)]:[])))()};
+function enter(r){$('join').hidden=true;$('join').reset();$('find').reset();const s=store();s[r.code]=r;localStorage.salas=JSON.stringify(s);open(r)}
+async function open(r){$('keybox').hidden=true;for(const k in kicks)delete kicks[k];me=r;shown=0;$('home').hidden=true;$('room').hidden=false;document.body.classList.add('in-room');scrollTo(0,0);await refresh();listen(r)}
+function home(){stream?.abort();stream=null;me=null;$('room').hidden=true;$('home').hidden=false;document.title='Sala de liga';document.body.classList.remove('in-room');const s=Object.values(store());$('menu').children[0].hidden=!s.length;tab(s.length?'mine':'new');
+$('minelist').replaceChildren(...s.map(r=>{const x=el('div',undefined,'line'),t=el('div',undefined,'grow'),n=el('b',r.name||'Liga '+r.code),b=btn('Entrar','btn primary');t.append(n,el('small',[r.club,'Código '+r.code].filter(Boolean).join(' · ')));b.setAttribute('aria-label','Entrar en la liga '+r.code);b.onclick=act(async()=>{try{await open(r)}catch(e){home();throw e}});x.append(...(r.club?[crest(r.clubId,r.club)]:[]),t,b);return x}))}
+async function listen(r){stream?.abort();const ctl=stream=new AbortController(),out='Ya no eres mánager de esta liga: la IA lleva tu club.';let after='';while(stream===ctl){try{const res=await fetch(`/api/rooms/${r.code}/wait?after=${after}`,{headers:{authorization:'Bearer '+r.token},signal:AbortSignal.any([ctl.signal,AbortSignal.timeout(40000)])});if(res.status===401)return removed(r.code,out);if(!res.ok)throw Error('sin avisos');const j=await res.json();if(stream!==ctl)return;if(j.removed)return removed(r.code,out);if(lost){lost=false;fail()}after=j.tick;drawStatus(j.status);if(j.status.version!==shown)refresh().catch(fail);continue}catch(e){if(ctl.signal.aborted)return}lost=true;fail(Error('Conexión perdida; reintentando…'));await new Promise(k=>setTimeout(k,2000))}}
+const day=(d)=>new Date(d+'T12:00').toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long',year:'numeric'}),short=(d)=>new Date(d+'T12:00').toLocaleDateString('es',{day:'numeric',month:'short'});
+function drawStatus(s){document.title=$('title').textContent=s.name;$('date').textContent=`Temporada ${s.season} · ${day(s.date)}`;$('code').textContent=s.code;deadline=s.deadline;$('notice').textContent=s.notice||(s.running?'Avanzando…':'');
+const mine=s.players.find(p=>p.clubId===me?.clubId);if(mine){const all=store(),k=all[me.code];if(k&&(k.name!==s.name||k.club!==mine.club)){Object.assign(k,{name:s.name,club:mine.club});localStorage.salas=JSON.stringify(all)}}
+const host=s.players.find(p=>p.host)?.clubId===me?.clubId;
+$('players').replaceChildren(...s.players.map(p=>{const x=el('div',undefined,'line'+(p.clubId===me?.clubId?' me':'')),t=el('div',undefined,'grow');t.append(el('b',p.manager),el('small',p.club+(p.host?' · lleva la liga':'')));const tag=p.readyUntil?['Listo hasta el '+short(p.readyUntil),'ok']:p.pending?[p.pending+(p.pending===1?' decisión pendiente':' decisiones pendientes'),'wait']:['Sin confirmar','off'];x.append(crest(p.clubId,p.club),t);if(!p.online)x.append(el('span','Desconectado','badge off'));x.append(el('span',tag[0],'badge '+tag[1]));if(host&&p.clubId!==me.clubId)x.append(kicks[p.clubId]??=twice(btn('Quitar'),'¿Seguro? La IA llevará su club',()=>api('POST',`/rooms/${me.code}/kick`,{clubId:p.clubId})));return x}));
+$('quit').hidden=s.players.length<2;$('toggle').hidden=!host;$('toggle').textContent=s.open?'No admitir a más':'Admitir a más';$('toggle').onclick=act(()=>api('POST',`/rooms/${me.code}/settings`,{open:!s.open}))}
+async function refresh(){const r=me,s=await api('GET',`/rooms/${r.code}/summary`);if(me!==r)return;shown=s.version;drawStatus(s);$('tabtitle').textContent=s.closed?'Clasificación':'Clasificación · División '+s.me.division;
+$('table').replaceChildren(...s.table.map(r=>{const tr=el('tr',undefined,r.clubId===me.clubId?'me':''),c=el('td',undefined,'name');c.append(crest(r.clubId,r.club,1),r.club);if(r.human)c.append(' ',el('span','Mánager','badge off'));tr.append(el('td',r.pos,'num'),c,el('td',r.points,'num'));return tr}));
+const game=(g)=>{const x=el('div',undefined,'game'),w=el('time',short(g.date)),kind=g.competition==='academy'?'Filial':g.competition==='league'?'':'Copa o amistoso';if(kind)w.append(el('em',kind));x.append(w,el('span',g.home),el('b',g.score||'–'),el('span',g.away));return x},games=(id,list,none)=>$(id).replaceChildren(...(list.length?list.map(game):[el('p',none,'muted')]));games('next',s.next,'No hay partidos programados.');games('last',s.last,'Todavía no has jugado ningún partido.');$('decbox').hidden=!s.decisions.length;
+$('decisions').replaceChildren(...(s.decisions.length?s.decisions.map(d=>{const x=el('div',undefined,'letter');x.append(el('strong',d.title),el('div',d.body));const row=el('div',undefined,'acts');for(const[t,a]of[['Aceptar / confirmar',true],['Rechazar',false]]){const b=btn(t,a?'btn primary':'btn');b.onclick=act(async()=>{const r=await api('POST',`/rooms/${me.code}/command`,{command:{type:'respondInbox',messageId:d.id,accept:a}});if(!r.result.ok)throw Error(r.result.reason)});row.append(b)}x.append(row);return x}):[]))}
+setInterval(()=>{$('clock').textContent=deadline?`Se avanza en ${Math.max(0,Math.ceil((deadline-Date.now())/1000))} s`:''},500);
+$('create').onsubmit=act(async(ev)=>{const f=Object.fromEntries(new FormData(ev.target));enter(await api('POST','/rooms',{managerName:f.managerName,...(f.name.trim()?{name:f.name}:{}),...(f.clubId?{clubId:f.clubId}:{}),closed:!!f.closed,...(f.closed?{startMoney:+f.startMoney}:{}),turnSeconds:+f.turnSeconds,duelSeconds:+f.duelSeconds}))});
+$('create').closed.onchange=(ev)=>$('moneybox').hidden=!ev.target.value;
+$('find').onsubmit=act(async(ev)=>{$('join').hidden=true;const code=ev.target.code.value.trim().toUpperCase();const r=await api('GET','/rooms/'+encodeURIComponent(code));if(!r.freeClubs.length)throw Error(r.open?'No quedan clubes libres.':'La sala está cerrada.');$('join').hidden=false;$('join').dataset.code=code;$('foundname').textContent=r.name;$('found').textContent=`${r.players.map(p=>p.manager).join(', ')} · ${day(r.date)}`;options($('join').clubId,r.freeClubs)});
+$('join').onsubmit=act(async(ev)=>{const f=Object.fromEntries(new FormData(ev.target));enter(await api('POST',`/rooms/${ev.target.dataset.code}/join`,f))});
+$('copycode').onclick=act(async()=>{await navigator.clipboard.writeText(me.code).catch(()=>{throw Error('No se pudo copiar. Escribe el código a mano.')});$('copycode').textContent='Copiado';setTimeout(()=>$('copycode').textContent='Copiar',2000)});
+$('key').onclick=act(async()=>{const t=$('keytext');t.value=[me.code,me.clubId,me.token].join('.');$('keybox').hidden=false;t.select();await navigator.clipboard?.writeText(t.value).catch(()=>{})});
+$('back').onsubmit=act(async(ev)=>{const m=/^([A-Z2-9]{6})\.([a-z0-9-]+)\.([\w-]{20,100})$/.exec(ev.target.key.value.trim());if(!m)throw Error('Esa clave no está completa.');const r={code:m[1],clubId:m[2],token:m[3]};const res=await fetch(`/api/rooms/${r.code}/summary`,{headers:{authorization:'Bearer '+r.token}});if(!res.ok)throw Error((await res.json().catch(()=>({}))).error??'No hay conexión con el servidor.');ev.target.reset();enter(r)});
+$('ready1').onclick=act(()=>api('POST',`/rooms/${me.code}/ready`,{days:1}));$('ready7').onclick=act(()=>api('POST',`/rooms/${me.code}/ready`,{days:7}));$('unready').onclick=act(()=>api('POST',`/rooms/${me.code}/ready`,{ready:false}));$('play').onclick=()=>location.assign('/juego/#'+me.code);$('leave').onclick=home;twice($('quit'),'¿Seguro? La IA llevará tu club',async()=>{const r=me,c=r.code;stream?.abort();stream=null;try{await api('POST',`/rooms/${c}/leave`,{})}catch(e){if(me===r)listen(r);throw e}removed(c,'Has dejado la liga. La IA lleva tu club.')});
+$('title-menu').onclick=()=>location.assign('/solo/');$('menu').onclick=(ev)=>{const b=ev.target.closest('[data-go]');if(b){fail();tab(b.dataset.go);document.querySelector('[data-tab="'+b.dataset.go+'"] input')?.focus()}};
+$('emblem').append(pixels(['.y........y.','.k........k.','.k..kkkk..k.','.kkkSSSSkkk.','kSSSSSSSSSSk','kSwSwSSwSwSk','kSSSSSSSSSSk','kggggggggggk','kgGggGGggGgk','kggggggggggk','kkkkkkkkkkkk'],{k:'#1a1222',y:'#fff3a0',S:'#5a6e96',w:'#ffe9a0',g:'#4f9e4a',G:'#e8f0d8'},4));
+[6,25,448,94,149,658].forEach((n,i)=>{const w=el('div',undefined,'ts-walker'),b=el('span',undefined,'bob'),img=new Image(96,96);img.alt='';img.onerror=()=>w.remove();img.src='/juego/assets/pokemon/front/'+n+'.png';w.style.animationDelay=-6*i+'s';b.style.animationDelay=i%2*.25+'s';b.append(img);w.append(el('span',undefined,'ts-shadow'),b);$('parade').append(w)});
+api('GET','/clubs').then(r=>options($('create').clubId,r.clubs,'El que asigne el juego')).catch(fail);home();
+{const c=/^#fuera-([A-Z2-9]{6})$/.exec(location.hash)?.[1];if(c){history.replaceState(null,'','/sala');if(store()[c])open(store()[c]).catch(()=>removed(c,'Ya no eres mánager de esta liga: la IA lleva tu club.'))}}
+// Desde «Nueva partida» del juego: abre la pestaña pedida con el nombre ya escrito.
+{const go=/^#(mine|new|enter)$/.exec(location.hash)?.[1];if(go){history.replaceState(null,'','/sala');if(go!=='mine'||Object.keys(store()).length)tab(go);try{const n=sessionStorage.nombreLiga;if(n)for(const f of['create','join'])$(f).managerName.value=n}catch{}}}
+</script></body></html>
