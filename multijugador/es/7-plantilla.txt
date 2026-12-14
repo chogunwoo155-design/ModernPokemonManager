@@ -1,0 +1,179 @@
+# Primera parte de la pantalla de Club (pestañas, plantilla e inscripciones) y etiquetas sueltas de otras pantallas.
+[agent]
+navAgents: Agentes
+
+[merch]
+inboxKind: Productos
+
+[overseas]
+tabOverseas: Extranjero
+
+[press]
+inboxKind: Prensa
+
+[training]
+inboxKind: Centro de entrenamiento
+
+[sponsor]
+inboxKind: Patrocinadores
+
+[offseason]
+inboxKind: Fuera de temporada
+
+[capture]
+transfersPanelTitle: Historial de fichajes
+transfersEmpty: Todavía no hay fichajes.
+
+[club]
+bulkRenewButton: Renovar a todos
+detailActions: Acciones del Pokémon
+detailMoreActions: Más
+detailArtwork: Ver la ilustración de {name}
+detailSections: Información del Pokémon
+detailSectionStats: Características
+detailSectionMoves: Movimientos
+detailSectionGrowth: Crecimiento
+detailSectionRecords: Historial
+tabSquad: Primer equipo
+tabAcademy: Filial
+tabAll: Todos
+tabUnregistered: Sin inscribir ({n})
+captainLockedTitle: Capitán ya nombrado esta temporada: no se puede cambiar hasta que acabe la temporada {season}
+tabTactics: Táctica
+tabContracts: Contratos y charlas
+tabStaff: Personal
+tabFinance: Cuentas
+tabInventory: Inventario
+colName: Nombre
+colType: Tipo
+colEvoTwilight: Evo. / Declive
+colTwilight: Declive
+colCondition: Físico
+colSatisfaction: Satisfacción
+colStatus: Estado
+colValue: Valor
+colWage: Sueldo / temporada
+colSeasonApps: Partidos
+colAppsTitle: Partidos oficiales con nuestro primer equipo esta temporada (liga · copas · Masters)
+colKosTitle: Rivales debilitados en esos partidos esta temporada
+colKosShort: KO
+colContract: Contrato
+colMoves: Movimientos
+colGrowth: Crecimiento
+colLists: Listas
+colApps: Partidos
+colItem: Objeto
+colItemTitle: Objeto equipado: pasa el ratón por el icono para ver su efecto
+colJoined: Llegada
+colJoinedTitle: Fecha en que este Pokémon llegó al club
+newBadge: NUEVO
+newBadgeTitle: Ha eclosionado o llegado en este turno (hasta que pulses Continuar)
+newOnly: solo nuevos ({count})
+newOnlyTitle: Mostrar solo los Pokémon que han eclosionado o llegado en este turno
+listFirstShort: 1.º
+listAcademyShort: Filial
+listFirstTitle: Inscripción en el primer equipo
+listAcademyTitle: Inscripción en el filial
+detailUnregisterFirst: Sacar del primer equipo
+detailUnregisterAcademy: Sacar del filial
+detailRegistrationSave: Guardar inscripción
+contractCompact: ~T{n}
+untilS: Hasta T{n}
+expiring: (acaba)
+pendingWageNext: (desde la próxima temporada)
+pendingWageTip: Sueldo nuevo acordado en una renovación o una charla. Sustituye al actual en el cierre de temporada.
+captainSet: {name} es el nuevo capitán
+captainCleared: Ya no hay capitán
+talkSuccess: {name} te ha escuchado. Han subido un poco su lealtad y su satisfacción.
+talkFail: {name} no ha querido escucharte. Ha bajado su satisfacción.
+talkButton: Hablar
+sulkBadge: A disgusto en el club: {reason}
+sulkingDetail: A disgusto en el club: {reason}
+sulkingDetailTrolls: A disgusto en el club: {reason} (puede portarse mal en los partidos)
+rowLoyalty: Lealtad al club
+loyaltyTip: Lealtad a este club (es distinta para cada club y empieza en 0 al llegar). Baja si tiene poca satisfacción o le niegas lo que pide; sube con mejoras de sueldo, crecimiento, ascensos y trofeos. Por debajo de cero está a disgusto y puede portarse mal en los partidos.
+injuryCapActive: Físico limitado al {cap} % · queda {count} día || Físico limitado al {cap} % · quedan {count} días
+injuredDays: Lesionado ({grade}) · {count} día || Lesionado ({grade}) · {count} días
+colOvrTitle: Valores propios (potencial innato) con el crecimiento incluido; en verde si tiene grados de crecimiento
+colGrowthTitle: Suma de los seis grados de crecimiento (máximo 60)
+colListsTitle: Se puede inscribir a la vez en el primer equipo y en el filial
+squadSaved: Guardado {count} cambio de plantilla || Guardados {count} cambios de plantilla
+squadFirstHeader: Primer equipo · {count}
+squadAcademyHeader: Filial · {count}
+squadUnregHeader: Sin inscribir · {count} (tuyos, en ninguna lista)
+squadAllHeader: Todos · {count} (sin inscribir {unreg})
+squadAllRegCounts: Primer equipo {first} ({min}–{max}) · Filial {academy} (máx. {academyMax})
+squadRegRange: (inscribe {min}–{max})
+squadRegMax: (máx. {max})
+squadOwned: Tienes {n}/{max}
+squadWindowFree: Mercado abierto · cambios de lista sin límite
+squadCanChange: Primer equipo {first} · Filial {academy} · puedes cambiar las listas esta semana
+squadChangeUsed: Ya has usado el cambio de listas de esta semana
+squadStagedHelp: Con el mercado cerrado puedes cambiar las listas una vez por semana. Marca todos los que quieras y pulsa [Guardar cambios] una sola vez: cuenta como un cambio.
+squadFreeHelp: Con el mercado abierto puedes cambiar las listas sin límite: pulsa [Guardar cambios] para aplicarlos (no gastan el cambio semanal).
+squadFirstMinWarn: Primer equipo {n}: hacen falta al menos {min}
+squadRevertedInvalid: Se han deshecho los cambios y vuelven las últimas listas guardadas (primer equipo {n}: hacen falta al menos {min})
+squadClearFirst: Vaciar
+squadClearFirstTip: Saca a todos los Pokémon del primer equipo. No se guarda nada hasta que pulses Guardar; hacen falta al menos {min} para guardar.
+squadClearedFirst: Primer equipo vacío ({n} quitados): elige al menos {min} y guarda
+squadSaveChanges: Guardar cambios ({n})
+squadUndo: Deshacer
+squadUnsaved: Sin guardar: {n}
+squadUnsavedHelp: Las casillas con borde discontinuo aún no están guardadas: los partidos y las demás pantallas siguen usando las listas guardadas.
+cellPendingTitle: Pendiente: aún sin guardar
+leaveUnsavedTitle: Cambios de lista sin guardar
+leaveUnsavedBody: Tienes {n} cambios de primer equipo o filial sin guardar. ¿Los guardas ahora (gasta el cambio de esta semana) o los descartas?
+leaveUnsavedBodyWindow: Tienes {n} cambios de primer equipo o filial sin guardar. ¿Los guardas ahora (mercado abierto, sin límite semanal) o los descartas?
+leaveSave: Guardar
+leaveDiscard: Descartar
+leaveStay: Seguir aquí
+squadSortHint: Haz clic en una cabecera para ordenar · haz clic en una fila para ver los detalles
+captainRemoveTitle: Quitar el brazalete
+captainMakeTitle: Hacer capitán (solo Pokémon del primer equipo)
+captainFirstOnly: Solo puede ser capitán un Pokémon del primer equipo
+tacticsFirstEntry: Convocatoria del primer equipo (liga y copas)
+tacticsAcademyEntry: Convocatoria del filial
+tacticsAutoSave: Los cambios se guardan solos. Podrás revisarlos en la previa del partido.
+squadPresets: Equipos guardados
+presetSlot: Equipo {n}
+presetSave: Guardar
+presetApply: Usar
+presetOverwriteConfirm: ¿Sustituir {name} por la convocatoria y la táctica actuales?
+presetApplied: Equipo {name} aplicado.
+presetSaved: Guardado en {name}.
+presetAppliedPartial: Equipo {name} aplicado; se han saltado {n} Pokémon que ya no están en la plantilla.
+presetEmpty: Vacío
+presetRename: Cambiar nombre
+tacticsCaptainPanel: Capitán ©
+tacticsCaptainAria: Capitán
+tacticsNoCaptain: Sin capitán
+tacticsCaptainHelp: Un Pokémon del primer equipo. Mientras está en el campo en un partido del primer equipo (liga o copa), su daño de ataque gana +10 puntos. No vale en los partidos del filial.
+tacticsLegend: Leyenda
+tacticsLegendSulk: A disgusto en el club: su lealtad es negativa. Puede retirarse sin motivo o usar movimientos inútiles. Recibirás un aviso al convocarle.
+tacticsLegendInjury: Lesionado: no puede jugar y su físico está limitado.
+tacticsLegendRecovering: Recuperándose: puede jugar, pero su físico sigue limitado.
+
+[sister]
+tab: Club hermano
+letterDecline: Rechazar
+
+[fans]
+tab: Prensa y afición
+
+[training]
+tab: Centro de entrenamiento
+title: Centro de entrenamiento
+
+[update017]
+dexTitle: Pokédex
+
+[club]
+profileTitle: Ficha del club
+ownProfile: Ficha del club
+
+[sister]
+letterOpenTab: Abrir la pestaña Club hermano
+letterBuy: Fichar ({fee})
+letterReturn: Devolver
+letterBuyNoFunds: No tienes dinero suficiente ({fee})
+letterAccept: Aceptar

@@ -1,0 +1,467 @@
+[core]
+entrySize: La convocatoria debe tener exactamente {size} Pokémon (hay {n}).
+entryDuplicate: {name}: no se puede convocar dos veces al mismo Pokémon.
+entryUnknown: {name}: Pokémon desconocido.
+entryNotInFirst: {name}: no está en la lista del primer equipo.
+entryNotInAcademy: {name}: no está en la lista del filial.
+entrySpecialForm: {name}: no se puede convocar en una forma especial, como una Megaevolución.
+entrySpeciesClause: {name}: solo puede haber uno de cada especie por convocatoria.
+entryInjured: {name}: está lesionado y no puede jugar.
+entryLegendDivision: {name}: los legendarios solo pueden jugar en la {div}.ª División.
+entrySulking: {name}: a disgusto en el club. Puede retirarse sin motivo o usar movimientos inútiles.
+entryUnhappyCalm: {name}: a disgusto en el club, aunque por ahora se comporta en los partidos.
+entryLegendCount: Solo se permite {count} Pokémon legendario por convocatoria (los singulares cuentan aparte). || Solo se permiten {count} Pokémon legendarios por convocatoria (los singulares cuentan aparte).
+entryMegaLimitWho: {name}: en Muy difícil solo pueden megaevolucionar {count} Pokémon por convocatoria, así que este no puede. Sácalo de la convocatoria o quítale la megapiedra para empezar el partido.
+monOvr: {name} (OVR {ovr})
+monNickOvr: {nick} ({species}, OVR {ovr})
+entryMegaLimit: En Muy difícil, solo uno de tus 6 convocados puede megaevolucionar.
+moodGood: Bueno
+moodOk: Normal
+moodTense: Tenso
+hintAmbitionHigh: Parece tener hambre de dinero y de grandes escenarios. No cederá fácilmente.
+hintAmbitionLow: No parece darle mucha importancia a las condiciones.
+hintLoyal: Parece tenerle mucho cariño al club.
+traitProfessionalismHigh: Cuida su estado de forma al detalle.
+traitProfessionalismLow: De los que se portan mal en los partidos en cuanto se ponen en contra del club.
+traitLoyaltyHigh: Le tiene mucho cariño al club.
+traitLoyaltyLow: Parece a punto de irse en cualquier momento.
+traitAmbitionHigh: Le importa mucho el dinero.
+traitAmbitionLow: Está bastante conforme con su contrato.
+traitBigMatchHigh: De los que más brillan en los grandes escenarios.
+traitBigMatchLow: Se le ve nervioso en los partidos importantes.
+traitInjuryProneHigh: Propenso a pequeñas lesiones; hay que cuidarlo.
+traitInjuryProneLow: Cuerpo resistente que rara vez se lesiona.
+traitStaminaDrainHigh: Suele acabar agotado después de los partidos.
+traitStaminaDrainLow: Parece que nunca se cansa.
+scoutNext: Cuando evolucione, se espera una mejora de características de grado {gain}.
+scoutNextBranched: Es probable que evolucione a {name}. Cuando lo haga, se espera una mejora de características de grado {gain}.
+scoutSpecialUnknown: Sin información de evolución especial
+scoutSpecialGain: {name}: se espera una mejora de grado {gain} con la evolución especial
+roleCondition: Físico
+roleInjury: Prevención de lesiones
+roleTypeBoost: Especialista en tipos
+roleEconomy: Economía
+roleTactics: Táctica
+roleScout: Ojeador
+roleCoach: Entrenador
+roleCoachDesc: Acelera la experiencia de crecimiento de tus Pokémon. Puede encargarse de las ruedas de prensa.
+econTransfer: Fichajes
+econAuction: Subasta
+econShop: Tienda
+staffRevealN: Muestra {count} Pokémon rivales
+staffEffect: {pct} %
+staffEffectTyped: {target} {pct} %
+staffSummary: {name} · {role} {grade} · {effect} · Sueldo {wage}/temporada
+negInsultedEnd: {seller} se ha ofendido con la oferta y ha roto las negociaciones.
+negSellerEnd: {seller} no quiere seguir negociando y ha roto las conversaciones.
+negTenseLast:  Se les acaba la paciencia. Tu próxima oferta puede ser la última.
+negTense:  Se les acaba la paciencia.
+negInsultedHold: Una oferta ofensiva. {seller} está molesto y no se mueve de {counter}.{tail}
+negCountered: {seller} ha hecho una contraoferta de {counter}.{tail}
+negFeeAgreed: ¡Traspaso acordado por {fee}! Ahora negocia el contrato personal de {name}.
+negPersonalEnd: {name} dice que las condiciones no le convencen y ha roto las conversaciones.
+negWageInsulted: A {name} le ha ofendido una oferta tan ridícula. Pide {wage} por temporada.{tail}
+negWageWants: {name} quiere un sueldo de {wage} por temporada.{tail}
+negSigned: ¡{name}, fichado!
+negAgreedArrival: ¡{name} ha aceptado! Llega el {date}.
+entryLTotal: Solo se permite {count} Pokémon de clase L (legendario o singular) por convocatoria. || Solo se permiten {count} Pokémon de clase L (legendarios o singulares) por convocatoria, en cualquier combinación.
+entryMythicalCount: Solo se permite {count} Pokémon singular por convocatoria (los legendarios cuentan aparte). || Solo se permiten {count} Pokémon singulares por convocatoria (los legendarios cuentan aparte).
+entryPromisedStart: {name}: le prometiste ser titular; si no le convocas, incumples la promesa.
+entryOverplay: Con este partido {mon} llevaría {n} titularidades seguidas: dale descanso pronto o se pondrá a disgusto.
+entryPromisedRest: {name}: le prometiste descanso; si juega, incumples la promesa.
+
+[views]
+entryIsN: Una convocatoria son {count} Pokémon. || Una convocatoria son {count} Pokémon.
+lockOrderHelp: Cuando un Pokémon se debilita, entra el siguiente del orden; pero si el debilitado tiene INT 3, entra el que mejor se enfrente al rival. Un Pokémon con INT 3 también puede romper el orden y retirarse por su cuenta si está en desventaja. Con esto activado, en los dos casos entra siempre el siguiente. Los Pokémon a disgusto que se portan mal pueden retirarse sin motivo aunque el orden esté fijado.
+defaultManagerName: Mánager
+departedMon: Un Pokémon que ya no está
+dropDeparted: Dejó el club
+dropNotRegistered: Sin inscribir
+dropInjured: Lesionado
+dropLegendary: Norma de legendarios
+dropSpecialForm: Forma especial
+dropClause: Misma especie
+statHp: PS
+statAtk: Ataque
+statDef: Defensa
+statSpa: At. Esp.
+statSpd: Def. Esp.
+statSpe: Velocidad
+statHpShort: PS
+statAtkShort: Ata
+statDefShort: Def
+statSpaShort: AtE
+statSpdShort: DeE
+statSpeShort: Vel
+int0Desc: INT 0: usa cualquier movimiento al azar
+int1Desc: INT 1: usa su movimiento más fuerte
+int2Desc: INT 2: también tiene en cuenta los tipos
+int3Desc: INT 3: lee al rival y se retira por su cuenta si está en desventaja
+phasePreseason: Pretemporada
+phaseFirstHalf: Primera vuelta
+phaseMidWindow: Mercado de mitad de temporada
+phaseSecondHalf: Segunda vuelta
+phaseCupFinals: Finales de copa
+phaseSettlement: Cierre de temporada
+sulkGeneral: Malestar acumulado
+sulkWageRefused: Subida de sueldo denegada
+sulkTransferRefused: Salida denegada
+sulkTypeCupRefused: Convocatoria de la {cup} denegada
+sulkOverplayed: Demasiadas titularidades
+sulkRival: Vino de un club rival
+sulkAgentRefused: Se le propuso cambiar de agente
+sulkReturned: Ya se fue a disgusto
+causeShortBrokenPromise: Promesa incumplida
+causeShortPlayingTime: Quiere jugar más
+causeShortOverplayed: Demasiadas titularidades
+causeShortUnderpaid: Mal pagado
+causeShortWageRefused: Subida de sueldo denegada
+causeShortTransferRefused: Salida denegada
+causeShortTypeCupRefused: Convocatoria de la {cup} denegada
+causeShortLosingStreak: Mala racha
+causeShortGeneral: Malestar acumulado
+causeShortRival: Vino de un club rival
+causeShortAgentRefused: Se le propuso cambiar de agente
+causeShortReturned: Ya se fue a disgusto
+staffDecisionConsequence: Si no renuevas, seguirá trabajando hasta el cierre de esta temporada y se irá al acabar su contrato (sin indemnización).
+alertComplaintSulk: {name} está a disgusto en el club: {cause} (satisfacción {sat})
+alertComplaintLow: {name} no está a gusto: {cause} (satisfacción {sat})
+alertTrolls: Se porta mal en los partidos.
+alertPromise: {name}: {what} ({progress})
+alertPromiseBroken: {name}: promesa incumplida: {what} ({progress}). Cúmplela aunque sea tarde para desbloquear su lealtad.
+alertContract: El contrato de {name} acaba esta temporada (sueldo {wage|money}/temporada)
+alertStaffContract: Personal: {name} ({grade}), el contrato acaba esta temporada (sueldo {wage|money}/temporada)
+retireNear: Cerca de la retirada
+retireNearText: Declive {tw} %: al llegar al 100 % empezarán a bajar sus grados de crecimiento y podrá retirarse en el cierre de la temporada en que acabe su contrato.
+retireRisk: Puede retirarse esta temporada
+retireRiskText: En declive ({tw} %): puede retirarse en el cierre de esta temporada. Nunca se retira con contrato: si renueva, jugará hasta que acabe el nuevo, aunque sus grados de crecimiento seguirán bajando.
+retireAtContractEnd: Puede retirarse al acabar el contrato
+retireAtContractEndText: En declive ({tw} %): no se retirará mientras tenga contrato. A partir del cierre de la temporada {until}, cuando acabe, puede retirarse (hasta entonces sus grados de crecimiento seguirán bajando).
+unhappyAtClub: A disgusto en el club
+loyaltyDevoted: Entregado
+loyaltyLoyal: Leal
+loyaltySettled: A gusto
+loyaltyNew: Adaptándose
+loyaltyUnhappy: A disgusto
+loyaltyRebellious: Rebelde
+injuryMinor: Leve
+injuryMajor: Grave
+injuryLong: Larga duración
+wdMon: lun
+wdTue: mar
+wdWed: mié
+wdThu: jue
+wdFri: vie
+wdSat: sáb
+wdSun: dom
+dateText: {weekday}, semana {week} (temporada {season})
+joinedShort: T{season} {day}/{month}
+freeAgent: Agente libre
+trProfHigh: Muy profesional: entrena y juega con entrega incluso en los malos momentos.
+trProfLow: Poco profesional: se porta mal en los partidos en cuanto se pone en contra del club y se cansa de ser siempre titular.
+trLoyalHigh: Muy leal por naturaleza: coge cariño al club enseguida y no se pone en su contra fácilmente.
+trLoyalLow: Le importan más las condiciones que la lealtad: tarda en coger cariño a un club y se cansa pronto de él.
+trAmbitionHigh: Muy ambicioso: es fácil que pida una subida o irse cuando los resultados mejoran.
+trAmbitionLow: Modesto: no es codicioso con el sueldo ni con el trato.
+trBigMatchHigh: Jugador de grandes partidos: cuanto más hay en juego, más se concentra.
+trBigMatchLow: A veces se bloquea en los grandes escenarios, como las finales, y no rinde al máximo.
+trInjuryHigh: Frágil y propenso a lesiones leves.
+trInjuryLow: Resistente: rara vez se lesiona.
+trStaminaHigh: Acaba muy cansado tras los partidos: necesita rotaciones cuando hay muchos seguidos.
+trStaminaLow: Gran resistencia: recupera el físico enseguida tras los partidos.
+trNone: Un jugador normal, sin rasgos especialmente destacados.
+catPhysical: Físico
+catSpecial: Especial
+catStatus: Estado
+scoutNoTraits: El ojeador no ha visto rasgos especialmente destacados.
+scoutHireHint: Contrata a un ojeador para ver informes de rasgos.
+final: Final
+semiFinal: Semifinal
+bestOf: Al mejor de {n} (gana quien llega a {w})
+quarterFinal: Cuartos de final
+roundOf16: Octavos de final
+roundN: Ronda {n}
+groupN: Grupo {g}
+typeCupGroupDay: Fase de grupos · jornada {n}
+typeCupTbd: Sorteo en la jornada 1
+typeCupTbdBracket: Depende de la ronda anterior
+typeCupTbdAfterGroups: Se decide tras la fase de grupos
+typeCupLabelNoDraw: {cup} (torneo de selecciones; nuestro club no juega)
+typeCupLabelMine: {cup} (torneo de selecciones; {count} Pokémon nuestro convocado) || {cup} (torneo de selecciones; {count} Pokémon nuestros convocados)
+vsPair: {home} - {away}
+incomeNote: Los ingresos de la liga se pagan justo después del último partido, según la clasificación final.
+cupNotEntered: No participa
+cupWon: Campeón
+cupReachedWaiting: Clasificado para: {round} (en espera)
+cupRoundWon: Ganado: {round}
+cupRoundOut: Eliminado: {round}
+cupBye: Pasa la primera ronda sin jugar
+cupDrawPending: Pendiente del sorteo
+trophyWon: Campeón: {name}
+tierB: Baya (B)
+tierA: Objeto de combate (A)
+tierS: Evolución especial (S)
+tierConsumable: Consumible
+tierKey: Equipamiento del club
+itemDescKeyTera: Los Pokémon que lo tengan activado se teracristalizan: su tipo pasa a ser su teratipo y sus ataques de ese tipo son más fuertes.
+itemDescKeyZ: Un Pokémon que lleve un cristal Z usa un movimiento Z. Los cristales Z aparecen entre los objetos de combate de la Tienda y en la subasta mensual.
+oneOfTeraZNote: En cada set solo se puede usar la teracristalización o un movimiento Z, no las dos cosas.
+itemDescKeyDynamax: Un Pokémon con Factor Gigamax activado se gigamaxiza al entrar en combate ({turns} turnos, PS ×{mult}).
+itemDescZType: Cristal Z de tipo {type}. Quien lo lleva puede convertir un movimiento de tipo {type} en un potente movimiento Z. Solo se puede usar uno por set en todo el equipo (el club necesita una Pulsera Z y solo puede llevarlo uno por convocatoria). No tiene otro efecto. Sale entre los objetos de combate de la Tienda (cambian cada mes) y en la subasta mensual.
+itemDescPlate: Tabla de tipo {type}. Si la lleva Arceus, él y su movimiento Sentencia pasan a ser de tipo {type}. Los movimientos de tipo {type} de quien la lleve son 1,2× más fuertes.
+itemDescMemory: Disco de tipo {type}. Si lo lleva Silvally, él y su movimiento Multiataque pasan a ser de tipo {type}. No afecta a otros Pokémon.
+itemDescDrive: Si lo lleva Genesect, su Tecno Shock pasa a ser de tipo {type}. No afecta a otros Pokémon.
+itemDescUltraBurst: Si lo lleva Necrozma, se transforma en Ultra-Necrozma en cuanto entra en combate (evolución especial). Como cristal Z, Ultra-Necrozma puede usar {zmove} si conoce {move} (el club necesita una Pulsera Z y solo puede llevarlo uno por convocatoria).
+itemDescZExclusive: Cristal Z solo para {species}. Si {species} conoce {move}, puede usar el movimiento Z exclusivo {zmove}. Solo se puede usar un movimiento Z por set en todo el equipo (el club necesita una Pulsera Z y solo puede llevarlo uno por convocatoria). Sale entre los objetos de combate de la Tienda (cambian cada mes) y en la subasta mensual.
+keyTierDesc: No se equipa: es del club. Con uno basta para todos los partidos. Máximo uno por club; se revende por el 50 % de lo que pagaste.
+itemDescSpecialUser: Si lo lleva {user}, hace su evolución especial en cuanto entra en combate.
+itemDescSpecial: Quien lo lleva hace su evolución especial en cuanto entra en combate.
+itemDescResist: Debilita un golpe muy eficaz de tipo {type}.
+itemDescTypeBoost: Multiplica por 1,2 la potencia de los movimientos de tipo {type}.
+itemDescBerry: Una baya que se activa una vez en combate cuando se cumple su condición.
+itemDescHeld: Tiene efecto si se lleva en combate.
+effCondition: Desgaste físico −{pct} %
+effInjury: Probabilidad de lesión −{pct} %
+effTypeBoost: Más daño con {count} tipo || Más daño con {count} tipos
+effEconomy: Fichajes −{transfer} % / Subasta −{auction} % / Tienda −{shop} %
+effTactics: Muestra {count} de los convocados rivales
+effScout: Precisión {pct} %
+ledgerPrize: Premio de la liga
+ledgerTicket: Taquilla
+ledgerBroadcast: Televisión
+ledgerCupGate: Taquilla de copa
+ledgerCupPrize: Premio de copa
+ledgerTransferIn: Ingresos por traspasos
+ledgerTransferOut: Gasto en fichajes
+ledgerWages: Sueldos de los Pokémon
+ledgerSigningFee: Primas de fichaje
+ledgerSigningFeeTo: Prima de fichaje (a {mon})
+ledgerStaffWages: Sueldos del personal
+ledgerStaffSeverance: Indemnizaciones al personal
+ledgerShop: Compras en la tienda
+ledgerAuction: Subastas ganadas
+ledgerEgg: Compra de huevos
+ledgerCandy: Compra de caramelos
+ledgerOther: Otros
+sanctionReleaseNextMonday: Tu saldo vuelve a ser 0 o más. Si sigue así tras los sueldos del próximo lunes, se borran las semanas en números rojos y estas sanciones.
+sanctionForcedSalePaused: Has tenido saldo negativo {weeks} semanas seguidas. Mientras esté en 0 o más no habrá ventas forzosas, pero no podrás fichar hasta la revisión del próximo lunes.
+overdraftTip: Intereses por descubierto: cada semana que tu saldo sea negativo tras los sueldos del lunes pagas el {rate} % de la deuda (redondeado hacia arriba). Empieza la primera semana en rojo y acaba cuando el saldo llega a 0 o más.
+sanctionForcedSaleHold: Venta forzosa en pausa (plantilla mínima)
+sanctionForcedSale: Llevas {weeks} semanas seguidas con saldo negativo. Hay ventas forzosas: se vende un Pokémon cada semana.
+sanctionBan: Llevas {weeks} semanas seguidas con saldo negativo y no puedes fichar. A las {sale} semanas empiezan las ventas forzosas.
+sanctionNegative: Llevas {weeks} semanas seguidas con saldo negativo. A las {ban} semanas no podrás fichar.
+sanctionLowBalance: Tu saldo no llega a cuatro semanas de sueldos. Vigila los gastos para no entrar en números rojos.
+sanctionPointsDeduction: Puntos restados: −{n} (esta temporada)
+sanctionTicketPenalty: Penalización de taquilla: los ingresos por entradas serán un {pct} % menores en el cierre de la liga de la temporada {season} (justo después del último partido).
+sanctionNone: Sin sanciones económicas.
+candyUsedOnce: Ya se ha comido un caramelo (solo uno en la vida).
+candyInt3: Un Pokémon con INT 3 no puede comer un caramelo.
+candyNoneBuy: No tienes Caramelos Sabiduría. Compra uno en la Tienda.
+youthCandyNoneBuy: No tienes {name}: compra uno en la Tienda.
+talkOnlySulking: Solo puedes hablar con un Pokémon que esté a disgusto en el club.
+talkDoneThisWeek: Ya habéis hablado esta semana (una vez por semana).
+talkTry: Habla con él para aliviar un poco su malestar. Si sale bien, suben su lealtad y su satisfacción; si sale mal, pierde 5 de satisfacción.
+renewBlockedSulk: Está a disgusto en el club ({reason}) y no quiere hablar de renovar.
+regFirstMin: La lista del primer equipo necesita al menos {min} Pokémon (ahora hay {n}).
+regFirstMax: En la lista del primer equipo caben como máximo {max} Pokémon (ahora hay {n}).
+regAcademyMax: En la lista del filial caben como máximo {max} Pokémon (ahora hay {n}).
+regAcademyMin: La lista del filial necesita al menos {min} Pokémon (ahora hay {n}); un Pokémon puede estar en las dos listas.
+regBlockedLegend: Legendario: solo en la {div}.ª División
+regBlockedTraining: Esta temporada está en el Centro de entrenamiento
+wageDemandConsequence: Si aceptas, cobrará lo que pide desde la próxima temporada y subirán su satisfacción y su lealtad. Si te niegas, las dos bajarán mucho; si la lealtad llega a ser negativa, quedará a disgusto en el club.
+transferDemandConsequence: Pide irse. Si aceptas, recibes el traspaso y el Pokémon se va. Si te niegas, su satisfacción y su lealtad bajarán mucho y puede quedar a disgusto en el club.
+contractDecisionConsequence: Dejar ir: se queda hasta el final de la temporada y se va como agente libre. Primer equipo de la próxima temporada sin él: {n} (mínimo {min}).
+contractDecisionShort: Cuidado: sin él solo hay {n} Pokémon del primer equipo con contrato para la próxima temporada (mínimo {min}). Renueva o ficha sustitutos.
+transferOfferConsequence015: Si aceptas, ese club negocia el contrato con el Pokémon. Si llegan a un acuerdo, recibes el traspaso y el Pokémon se va. Rechazar no tiene consecuencias.
+transferDemandConsequence015: Pide irse. Si aceptas, ese club negocia el contrato con el Pokémon; si llegan a un acuerdo, recibes el traspaso y el Pokémon se va. Si te niegas, su satisfacción y su lealtad bajarán mucho y puede quedar a disgusto en el club.
+transferOfferConsequence: Si aceptas, recibes el traspaso y el Pokémon se va. Rechazar no tiene consecuencias.
+talksCooling: Se rompieron las conversaciones; no volverá a hablar hasta el {until}.
+notEnoughMoneyHave: No tienes dinero suficiente (necesitas {need} y tienes {have}).
+windowClosedOffer: Solo hay ofertas con el mercado abierto
+windowClosedOfferLong: Solo puedes hacer ofertas con el mercado de fichajes abierto
+notListed: Solo puedes negociar por Pokémon que estén en venta
+cannotOffer: No puedes hacer una oferta por este Pokémon
+targetTransfer: Traspasos
+targetAuction: Subasta
+targetShop: Tienda
+verbCondition: Desgaste físico
+verbInjury: Probabilidad de lesión
+verbDamage: Daño
+verbDiscount: Descuento
+effScoutAccuracy: Precisión del ojeador {pct} %
+priceDemand: Sueldo que pide (por temporada)
+priceAsking: Precio pedido
+priceValue: Valor público
+unregistered: Sin inscribir
+eggLow: Huevo básico
+eggMid: Huevo estándar
+eggHigh: Huevo prémium
+eggSquadFull: Tienes {count} Pokémon (contando los huevos), el máximo.
+youthRule1: Baja el declive {drop} puntos (mínimo 0 %). También sirve en pleno declive ({th} % o más): si baja del {th} %, deja de estar en declive
+youthRule2: Solo Pokémon en su última evolución (y con declive mayor que 0 %) · una vez en la vida por Pokémon
+youthRule3: Cálculo del valor: de los {real} puntos de declive que baja, solo {drop} cuentan para el valor (hasta +{cap})
+youthRule4: El sueldo actual no cambia: el valor nuevo cuenta al renovar o en un traspaso
+auctionCapReached: Se ha llegado al precio máximo.
+auctionAlreadyTop: Tu puja ya es la más alta. Usa [Mirar] para pasar la ronda.
+auctionLabel: Temporada {season} · Subasta del mes {month} · abre la semana {week}, {weekday}
+newsLeader: Líder de la {league}: {club} · {points} pts
+newsUs: Vamos {pos}.º · {played} jugados, {points} pts
+newsNext: Próximo partido {date} {comp} {at} {opp}
+imp1: Normal
+imp2: Destacado
+imp3: Importante
+imp4: Gran partido
+imp5: Final
+impBigNone: Sin efecto del rasgo Grandes partidos
+impBigHalf: Efecto a medias del rasgo Grandes partidos
+impBigFull: Efecto completo del rasgo Grandes partidos
+impBigFullInt: Efecto completo del rasgo Grandes partidos + modificador de INT
+imp1Ex: Partidos normales de liga, filial, rondas 1–2 de copa
+imp2Ex: Duelos en lo alto de la tabla, ronda 3 de copa
+imp3Ex: Partidos de final de temporada con ascenso o descenso en juego, cuartos de copa, fase de grupos de la {cup}
+imp4Ex: Semifinales de copa y de la {cup}
+imp5Ex: Finales de copa y de la {cup}
+chgEvolved: ¡{from} ha evolucionado a {to}!
+chgEvolvedIntUp: ¡{from} ha evolucionado a {to}! Su INT ha subido un nivel.
+chgEvolvedIntDown: ¡{from} ha evolucionado a {to}! Su INT ha bajado un nivel.
+chgGrade: {stat}: grado de crecimiento {from} → {to}
+chgGradeDown: {stat}: grado de crecimiento {from} → {to} (por el declive)
+chgTwilight: Ha entrado en declive: sus grados de crecimiento bajarán desde su próximo partido.
+chgInjury: Lesionado ({grade}): de baja unos {days} días
+traitProfessionalism: Profesionalidad
+traitLoyalty: Lealtad
+traitAmbition: Ambición
+traitBigMatch: Grandes partidos
+traitInjuryProne: Propensión a lesiones
+traitStaminaDrain: Desgaste físico
+winLoss: {w}V {l}D
+timesN: {count} vez || {count} veces
+winsOfMatches: {w} victorias ({count} partido) || {w} victorias ({count} partidos)
+legendKindLegendary: Legendario
+legendKindMythical: Singular
+legendApproachConsequence: Sin traspaso. Empieza sin vínculo con el club, como cualquier recién llegado. Si rechazas, vuelve a la naturaleza: esta oferta solo llega una vez.
+legendEventStaffer: Empleado del club
+legendEventNewConsequence: Un novato que acaba de debutar: declive {twilight} %, con una larga carrera por delante. Condiciones fijas, sin negociar. Si rechazas, se queda sin club.
+legendEventReleasedConsequence: Viene de {from} (descendió de 1.ª División): más fuerte por sus temporadas en 1.ª, pero más cerca del declive ({twilight} %; empieza en el {max} %). Condiciones fijas, sin negociar. Si rechazas, se retira.
+legendDupLegendary: Ya tienes un Pokémon legendario ({names}) y solo puede jugar {count} por partido. ¿Continuar? || Ya tienes un Pokémon legendario ({names}) y solo pueden jugar {count} por partido. ¿Continuar?
+legendDupL: Ya tienes {have} Pokémon de clase L ({names}) y solo puede jugar {count} por partido. ¿Continuar? || Ya tienes {have} Pokémon de clase L ({names}) y solo pueden jugar {count} por partido. ¿Continuar?
+legendDupMythical: Ya tienes un Pokémon singular ({names}) y solo puede jugar {count} por partido. ¿Continuar? || Ya tienes un Pokémon singular ({names}) y solo pueden jugar {count} por partido. ¿Continuar?
+legendDupTitle: Límite de legendarios y singulares por convocatoria
+legendDupContinue: Continuar
+ledgerAcademyReward: Premio del filial (en lugar de un huevo)
+ledgerItemSale: Venta de objetos
+ledgerDerbyGate: Taquilla de derbis
+ledgerReleaseFee: Indemnización por rescisión
+ledgerMerch: Productos del club
+ledgerLoanWages: Parte del sueldo de cedidos
+ledgerImpossibleSupport: Ayuda salarial a rivales (Imposible)
+stadium: Estadio propio
+stadiumLevel: Nivel {level} · Capacidad de venta ×{capacity}
+stadiumBuilt: Ampliado al nivel {level}
+stadiumGain: Ventas esperadas con la demanda actual +{pct} %
+stadiumExpand: Ampliar · {price}
+stadiumRemodel: Reformar · {price}
+stadiumSales: Con la demanda actual, la venta de entradas y productos es el {pct} % de lo normal en la liga.
+stadiumHomeBoost: El equipo local gana un 5 % en las características, menos los PS
+stadiumNextBonus: Próxima ampliación · +5 % en las características del equipo local, menos los PS
+stadiumHost: Estadio de {club}
+stadiumNeutral: Campo neutral
+stadiumVenue: Sede
+stadiumBuildTerrain: Terreno para la ampliación
+stadiumRemodelTerrain: Terreno para la reforma
+stadiumMatchTerrain: Terreno de juego
+stadiumNeutralVs: contra {opp}
+stadiumTerrain: Terreno propio
+stadiumPlain: Llanura · reglas normales
+stadiumGrass: Pradera · potencia de Planta +5 %
+stadiumWater: Superficie de agua · potencia de Agua +5 %
+stadiumMarsh: Pantano · potencia de Veneno +5 %
+stadiumCave: Cueva · +5 puntos a los movimientos que hacen retroceder
+stadiumSand: Arena · potencia de Tierra +5 %
+stadiumSnow: Nieve · potencia de Hielo +5 %
+stadiumVolcano: Volcán · potencia de Fuego +5 %
+stadiumGraveyard: Cementerio · potencia de Fantasma +5 %
+stadiumUnderwater: Bajo el agua · los de tipo Agua ganan un 5 % de Def. Esp.
+ledgerOverdraftInterest: Intereses por descubierto
+rarityC: C (común): una especie corriente, la más frecuente en el mercado.
+rarityB: B (poco común): una especie menos habitual.
+rarityA: A (rara): una especie que aparece menos en el mercado.
+rarityS: S (muy rara): casi legendaria; solo sale a la venta de vez en cuando.
+raritySS: SS (legendario): nunca sale en ventas normales, solo en ventas especiales.
+rarityL: L: Pokémon legendario o singular. Hasta {entry} por convocatoria y {own} por club, en cualquier división.
+raritySSS: SSS: legendarios o singulares de primer nivel; solo en ventas especiales.
+rarityTipCommon: El grado es fijo para cada especie: C → B → A → S son cada vez más raros, y SS/SSS son legendarios y singulares. Al evolucionar, el Pokémon toma el grado de la nueva especie. Los grados altos salen menos en el mercado y valen más.
+rarityTipCommon015: Grados: C → B → A → S valen cada vez más y salen menos en el mercado. La L señala a los legendarios y singulares (es fijo para cada especie).
+natureTip: Naturaleza {name}: {up} +{upPct} % / {down} −{downPct} %
+natureTipNeutral: Naturaleza {name}: no cambia las características (neutra).
+natureStatUp: Subida por la naturaleza (+{pct} %)
+natureStatDown: Bajada por la naturaleza (−{pct} %)
+ovrGrowthTip: OVR sin crecimiento {base} → con crecimiento {ovr}
+natureMarkTip: Naturaleza {nature}: {up}↑ {down}↓
+abilityTipNone: Sin descripción.
+bfFormeName: {species} ({forme})
+bfFormAegislashBlade: Forma Filo
+bfFormWishiwashiSchool: Forma Banco
+bfFormMiniorMeteor: Forma Meteorito
+bfFormZen: Modo Daruma
+bfFormPalafinHero: Forma Heroica
+bfFormEiscueNoice: Cara Deshielo
+bfFormZygardeComplete: Forma Completa
+bfFormMimikyuBusted: Forma Descubierta
+bfFormMorpekoHangry: Forma Voraz
+bfFormCastformSunny: Forma Sol
+bfFormCastformRainy: Forma Lluvia
+bfFormCastformSnowy: Forma Nieve
+bfFormCherrimSunshine: Forma Soleada
+bfFormCramorantGulping: Forma Tragatodo
+bfFormCramorantGorging: Forma Engulletodo
+bfFormMeloettaPirouette: Forma Danza
+bfFormTerapagosTerastal: Forma Teracristal
+bfFormTerapagosStellar: Forma Astral
+bfFormOgerponTera: Teracristalizado
+bfFormGreninjaAsh: Greninja Ash
+bfTrigStance: {ability}: pasa a la Forma Filo cuando usa un ataque; Escudo Real le devuelve a la Forma Escudo.
+bfTrigSchooling: {ability}: forma un banco al entrar en combate y al final de cada turno mientras tenga más del 25 % de los PS (necesita nivel 20 o más; los partidos se juegan a nivel {level}). Con el 25 % o menos vuelve a la Forma Individual.
+bfTrigShieldsDown: {ability}: está en Forma Meteorito con más del 50 % de los PS, y así entra en combate. Con el 50 % o menos se rompe la coraza y lucha como Núcleo.
+bfTrigZen: {ability}: cambia al final del turno si tiene el 50 % de los PS o menos, y vuelve a su forma si los recupera.
+bfTrigZeroToHero: {ability}: pasa a la Forma Heroica en cuanto entra en combate y sigue así el resto del set.
+bfTrigIceFace: {ability}: el primer golpe físico rompe su cara de hielo en lugar de hacerle daño y pasa a Cara Deshielo. La nieve se la devuelve.
+bfTrigPowerConstruct: {ability}: si acaba un turno con el 50 % de los PS o menos, pasa a la Forma Completa el resto del set.
+bfTrigDisguise: {ability}: su disfraz recibe el primer golpe (pierde 1/8 de sus PS máximos) y pasa a la Forma Descubierta.
+bfTrigHunger: {ability}: alterna entre la Forma Saciada y la Forma Voraz al final de cada turno.
+bfTrigGulpMissile: {ability}: al usar Surf o Buceo atrapa una presa: Forma Tragatodo con más del 50 % de los PS, Forma Engulletodo con el 50 % o menos. Se la escupe al próximo Pokémon que le golpee y vuelve a su forma.
+bfTrigForecastSun: {ability}: cambia con sol intenso y vuelve cuando acaba.
+bfTrigForecastRain: {ability}: cambia con lluvia y vuelve cuando acaba.
+bfTrigForecastSnow: {ability}: cambia con nieve y vuelve cuando acaba.
+bfTrigFlowerGift: {ability}: cambia con sol intenso y vuelve cuando acaba.
+bfTrigRelicSong: Al usar {move} alterna entre la Forma Lírica y la Forma Danza.
+bfTrigBattleBond: {ability}: si debilita a un rival con un ataque y al contrario aún le quedan Pokémon, se convierte en Greninja Ash (una vez por set). Sigue así hasta que se debilite o acabe el set, y su Shuriken de Agua golpea 3 veces con potencia 20.
+bfTrigTeraShift: {ability}: pasa a la Forma Teracristal en cuanto entra en combate y sigue así el resto del set.
+bfTrigGeneric: {ability}: cambia de forma durante el combate.
+bfHpTemp: Sin cambios: los PS máximos siguen siendo los de la forma normal.
+bfHpPermSame: Sin cambios: los mismos PS máximos que la forma normal.
+bfHpPerm: Los PS máximos pasan a {hp} (forma normal: {base}); el daño recibido se mantiene.
+hofSpan: T{a}–T{b}
+hofSpanOne: T{a}
+hofSceneCaption: {club} · Salón de la Fama
+hofSceneLine1: {name} entra en el Salón de la Fama de {club}.
+hofSceneLine2: {seasons} temporadas · {matches} partidos · {kos} KO · {titles} finales ganadas. Gracias.
+rivalMain: Rival principal
+rivalTag: Rival
+rivalEffMain: Gran derbi
+rivalEffMainUs: Nos ven como su rival principal: cuenta como gran derbi
+rivalEffMainOther: Ven a este club como su rival principal: cuenta como gran derbi
+rivalSeeUsTitle: Clubes que nos ven como rivales
+rivalSeeUsMainMark: (rival principal)
+rivalSeeUsNote: Basta con estar en su lista: los partidos, la lealtad inicial de los Pokémon que les fiches y el precio que piden cuentan como rivalidad.
+rivalSeesUs: Este club nos ve como rival
+rivalSeesUsMain: Este club nos ve como su rival principal
+rivalReasonDerby: Rivales de la misma ciudad
+rivalReasonNeighbor: Ciudades vecinas
+rivalReasonDynamicLeague: Nació de la lucha por lo alto de la liga (temporada {season})
+rivalReasonDynamicCup: Nació de verse una y otra vez en finales de copa (temporada {season})
+rivalSameLeague: Misma liga: {count} partido esta temporada || Misma liga: {count} partidos esta temporada
+rivalOtherLeague: Otra liga: podríais veros en la {cup}
+derbyBadge: Derbi
+derbyTitle: {derby}: derbi de importancia ★{imp} o más; si ganas sube la moral, si pierdes baja
+derbyTitleMain: {derby}: gran derbi de importancia ★{imp} o más; si ganas sube la moral, si pierdes baja

@@ -1,0 +1,225 @@
+[components]
+tabsBefore: Ver pestañas anteriores
+tabsAfter: Ver más pestañas
+ovrGrowthOn: Con crecimiento
+ovrGrowthOff: Sin crecimiento
+ovrGrowthOnMobile: OVR con crecimiento
+ovrGrowthOffMobile: OVR sin crecimiento
+ovrGrowthOnTip: El OVR incluye el crecimiento (en verde si ha crecido). Haz clic para ver el OVR sin él.
+ovrGrowthOffTip: OVR sin crecimiento. Haz clic para incluirlo.
+loading: Cargando
+working: Procesando…
+tip1: [Continuar ▶], arriba, avanza hasta el próximo partido o hasta que algo necesite tu decisión.
+tip2: Si una carta del buzón necesita una decisión, el calendario se para.
+tip3: Un Pokémon con INT 3 lee al rival y se retira por su cuenta si está en desventaja.
+tip4: Las evoluciones llegan justo después de un partido. Dar minutos a un Pokémon acelera su crecimiento.
+tip5: Los huevos de la Tienda eclosionan a los pocos días y el Pokémon se une al club.
+tip6: Marca [Mostrar Pokémon que no están en venta] en el buscador de fichajes para ver a los de todos los clubes, aunque el mercado esté cerrado.
+tip7: Haz clic en la cabecera de una columna de la plantilla para ordenar por ella.
+tip8: La convocatoria del filial va aparte de la del primer equipo.
+tip9: Puedes ver los partidos a 1×, 2×, 4× u 8×.
+tip10: En Ajustes puedes cambiar el estilo de las ventanas (Violeta, Marino, Jade).
+tip11: Cuando un contrato está a punto de acabar, puedes renovarlo desde el propio buzón.
+tip12: Deja descansar a los Pokémon que estén bajos de físico.
+captainBadge: Capitán: mientras está en el campo en partidos del primer equipo, +10 puntos de daño de ataque
+intCandyUsed: Caramelo Sabiduría usado
+inboxTitle: Buzón
+inboxTitlePending: Buzón · {count} decisión pendiente || Buzón · {count} decisiones pendientes
+inboxEmpty: No hay novedades.
+inboxKindInfo: Información
+inboxKindInjury: Lesión
+inboxKindEvolution: Evolución
+inboxKindWageDemand: Subida de sueldo
+inboxKindTransferDemand: Pide salir
+inboxKindTransferOffer: Oferta de fichaje
+inboxKindAuction: Subasta
+inboxKindContract: Contrato
+inboxKindFinance: Cuentas
+inboxKindSulk: A disgusto
+inboxKindNews: Noticias
+inboxKindStaff: Personal
+inboxKindRegistration: Plantilla
+inboxKindLegendApproach: Legendario
+inboxKindLegendEvent: 1.ª División
+inboxKindRivalBid: Oferta rival
+inboxKindShop: Tienda
+inboxKindRestWeeks: Semanas de descanso
+legendWage: Pide {wage}/temporada · {term}
+legendFee: Prima de fichaje: {fee}
+legendNoFee: Sin prima de fichaje
+legendAccept: Aceptar
+legendNegotiate: Negociar
+legendDecline: Rechazar
+legendSigned: ¡{name} se ha unido al club! (Aún no está inscrito: hazlo en Club › Todos.)
+legendDeclined: Has rechazado la propuesta de {name}.
+legendDeclineConfirm: ¿Rechazar la propuesta de {name}?
+legendEventUrgent: Oferta urgente
+legendEventNewcomer: Novato: acaba de debutar
+legendEventFrom: Viene de {club} (descendió de 1.ª División)
+legendEventTwilight: Declive {twilight} % / {max} %
+legendEventTerms: Condiciones fijas: {wage}/temporada · {term} · sin traspaso · sin prima de fichaje
+legendEventOnlyOne: Solo se puede aceptar UNA de estas {count} ofertas urgentes.
+legendEventAcceptTitle: ¿Aceptar la propuesta de {name}?
+legendEventAcceptBody: Si aceptas esta propuesta, las demás desaparecen.
+legendEventSceneAria: Llegada a la 1.ª División
+inboxRegStatus: Primer equipo {first} (hacen falta {min}–{max}) · Filial {academy} (máx. {academyMax})
+seasonRegTitle: Revisión de plantilla, temporada {season}
+seasonRegCounts: Primer equipo {first} ({firstMin}–{firstMax}, {firstSlots} libres) · Filial {academy} ({academyMin}–{academyMax}, {academySlots} libres)
+seasonRegUnregistered: Sin inscribir ({count}): || Sin inscribir ({count}):
+seasonRegNew: fichaje nuevo
+seasonRegConfirm: Inscribir tal cual
+seasonRegHelp: Se conservan las listas de la temporada pasada: cambia solo lo que haga falta.
+seasonRegBlankTitle: Sin inscribir en ninguna lista
+seasonRegBlankBody: {names}: sin inscribir ni en el primer equipo ni en el filial. ¿Confirmar igualmente?
+seasonRegBlankBack: Volver e inscribir
+seasonRegDone: Plantilla de la temporada {season} inscrita.
+joinUnregistered: Se ha unido sin estar inscrito ni en el primer equipo ni en el filial.
+joinUnregisteredGo: Ver listas
+academyMinGo: Inscribir en el filial (pestaña Filial)
+academyMinStatus: Filial: {n}; hacen falta al menos {min}
+inboxRegGo: Inscribir plantilla (Todos)
+inboxWageAccepted: Subida de sueldo aceptada (desde la próxima temporada)
+inboxWageRefused: Subida de sueldo rechazada
+inboxOfferAccepted: Oferta de fichaje aceptada
+inboxOfferRefused: Oferta de fichaje rechazada
+inboxWageNow: Sueldo actual {wage}/temporada → pide
+inboxFromNextSeason: (desde la próxima temporada)
+inboxFee: Traspaso
+inboxOfferedWage: sueldo ofrecido {wage}/temporada
+inboxCurrent: (ahora {wage})
+inboxWageArrow: Sueldo {wage}/temporada → pide
+accept: Aceptar
+reject: Rechazar
+acceptConfirm: ¿Aceptar?
+rejectConfirm: ¿Rechazar?
+renew: Renovar
+renewOffer: Ofrecer contrato nuevo
+renewedList: Renovados: {names}
+contractRenewStart: Negociar la renovación
+contractRenewContinue: Seguir negociando la renovación
+contractLetGo: Dejar ir (acaba el contrato)
+contractLetGoConfirm: ¿Dejar ir a {name} cuando acabe su contrato?
+contractLetGoDone: {name} se irá cuando acabe su contrato, al final de la temporada
+staffDecisionRenew: Renovar ({count} temporada, mismo sueldo) || Renovar ({count} temporadas, mismo sueldo)
+staffDecisionLetGo: Dejar ir (acaba el contrato)
+staffDecisionInfo: {role} {grade} · {effect} · {wage}/temporada · contrato hasta la temporada {until}
+staffDecisionRenewed: Contrato de {name} renovado
+staffDecisionLeave: {name} se irá cuando acabe su contrato, en el cierre de temporada
+staffDecisionMore: Para elegir entre 1 y 3 temporadas, renueva en Fichajes › Personal.
+contractNegotiating: Renovación en marcha. La decisión se cierra cuando haya acuerdo (renueva) o se rompa la negociación (se va).
+contractRefusedLeave: {reason} Se ha decidido dejarle ir.
+renewDeadline: Quien no haya renovado al final de la temporada quedará como agente libre.
+lookManagerOf: Mánager {name}
+lookGender: Género
+lookStyle: Estilo
+lookGroup: Generación
+lookGroupAll: Todas
+lookGroupGen1: Gen. 1 Kanto
+lookGroupGen2: Gen. 2 Johto
+lookGroupGen3: Gen. 3 Hoenn
+lookGroupGen4: Gen. 4 Sinnoh
+lookGroupGen5: Gen. 5 Teselia
+lookGroupGen6: Gen. 6 Kalos
+lookGroupGen7: Gen. 7 Alola
+lookGroupGen8: Gen. 8 Galar
+lookGroupGen9: Gen. 9 Paldea
+lookGroupOther: Otros (oficios)
+lookDialogTitle: Cambiar el aspecto del mánager
+lookDialogNote: El aspecto solo se usa en la imagen del mánager (inicio, carrera y partidos). No afecta a los resultados.
+skip: Saltar
+hintClick: Haz clic para seguir
+hintTap: Toca para seguir
+toastInboxBlocked: Tienes una carta en el buzón que necesita una decisión
+toastMatchToday: Hoy hay partido: abriendo la previa
+toastAuctionOpen: La subasta de este mes está abierta hasta el {close}; puja cualquier día en Tienda/Subasta › Subasta mensual
+toastTypeCupDay: Hoy hay partidos de la {cup}: puedes verlos desde Inicio o Calendario (opcional; [Continuar] los juega)
+inboxWatchTypeCup: Ver
+inboxReplayTypeCup: Ver repetición
+calTypeCupTitle: {cup} · {stage}
+toastSeasonEnded: La temporada ha terminado. Ya se han hecho los ascensos, los descensos y el cierre de cuentas.
+errNoSave: No hay ninguna partida guardada
+typeCupToastRefused: Se rechazará la convocatoria de {count} Pokémon || Se rechazará la convocatoria de {count} Pokémon
+typeCupToastCleared: Ya no se rechaza ninguna convocatoria
+typeCupTitle: Convocatorias de la {cup}
+typeCupIntro: La {cup} es un torneo de selecciones que se juega cada {n} temporadas (la próxima: temporada {next}); nuestro club no participa. Cada selección llama a los {size} mejores Pokémon de su generación, de cualquier club, por índice de combate (base × multiplicador de INT). Marca a un Pokémon para rechazar su convocatoria.
+typeCupSaveRefusals: Guardar rechazos
+typeCupNothingToSave: Ahora mismo no llamarían a ninguno de los nuestros: no hay nada que rechazar.
+typeCupWarn: ⚠ Un Pokémon al que se le niega la convocatoria pierde entre 50 y 90 puntos de lealtad al club (más si es poco profesional; la escala va de −100 a +100) y puede quedar a disgusto.
+typeCupCandidates: Convocatorias previstas según su nivel actual ({count})
+typeCupNone: Ahora mismo no es probable que llamen a ningún Pokémon.
+typeCupColRefuse: Rechazar
+typeCupColName: Nombre
+typeCupColType: Tipo
+typeCupColGen: Gen.
+typeCupGen: Gen. {n}
+typeCupRefuseAria: Rechazar la convocatoria de {name}
+typeCupConfirmTitle: ¿Seguro que quieres rechazarlas?
+typeCupConfirmLabel: Rechazar y asumir la pérdida de lealtad
+typeCupConfirmBody: Si rechazas la convocatoria de {count} Pokémon ({names}), su lealtad al club bajará entre 50 y 90 puntos (escala de −100 a +100) en cuanto se forme el torneo.
+evoAria: Evolución
+evoIntro: ¿Qué…? ¡{name} está evolucionando!
+evoDone: ¡Enhorabuena! ¡{from} ha evolucionado a {to}!
+evoChangeTitle: Qué ha cambiado
+evoChangeBase: Características base (B′)
+evoChangeType: Tipo
+evoChangeAbility: Habilidad
+evoChangeMoves: Movimientos (los cuatro son nuevos)
+evoChangeSame: sin cambios
+legendBadge: Legendario
+mythicalBadge: Singular
+lBadge: L
+lKindLegendary: Clase L (legendario)
+lKindMythical: Clase L (singular)
+shinyTip: Variocolor: un Pokémon raro de otro color. Igual de fuerte, pero vale 1,5 veces más en el mercado.
+genderMale: Macho
+genderFemale: Hembra
+legendBadgeTip: Pokémon legendario: solo se puede inscribir y jugar en la {div}.ª División. Máximo 1 por convocatoria.
+legendBadgeTip015: Clase L (legendario): se puede inscribir y jugar en todas las divisiones. Máximo {entry} L por convocatoria y {own} L en el club (contando legendarios y singulares).
+mythicalBadgeTip015: Clase L (singular): se puede inscribir y jugar en todas las divisiones. Máximo {entry} L por convocatoria y {own} L en el club (contando legendarios y singulares).
+mythicalBadgeTip: Pokémon singular: se puede inscribir y jugar en cualquier división. Máximo 1 por convocatoria.
+hatchAria: Eclosión del huevo
+hatchIntro: ¿Oh…? ¡El huevo se está abriendo!
+hatchDone: ¡{name} ha salido del huevo!
+calTitle: {iso} · Semana {week}
+calWindowOpen:  · Mercado abierto
+calLegendWindow: Mercado de fichajes
+calLegendAway: @ = fuera
+calShopRefresh: Tienda
+calShopRefreshTitle: Reposición de la tienda (objetos S, de combate, Discos de movimiento y piedras evolutivas) e inicio de la subasta
+calLegendShop: Tienda = día de reposición
+startStreakTag: {n} titularidad seguida || {n} titularidades seguidas
+startStreakTip: Partidos oficiales seguidos como titular en el primer equipo. Si se queda fuera de una convocatoria, vuelve a 0.
+sulkIconTitle: A disgusto en el club: {reason}
+sulkIconTitleTrolls: A disgusto en el club: {reason}; puede hacer de las suyas en los partidos
+injuryIconTitle: Lesión {grade} · {count} día || Lesión {grade} · {count} días
+skillDrive: Disco de movimiento
+eggAlt: Huevo
+candyAlt: Caramelo
+restWeeksYes: Saltar a la próxima temporada
+restWeeksNo: Día a día
+toastRestSkipped: Semanas de descanso saltadas ({days} días): empieza la nueva temporada.
+toastRestAutoSkipped: No nos queda nada hasta la próxima temporada: se han saltado {days} días de descanso.
+evoLineInfo: Los Pokémon con varias evoluciones posibles solo evolucionarán a la que se muestra en esta línea evolutiva.
+ceremonyAria: Entrega de trofeos
+ceremonyCaptionLeague: Temporada {season} · Campeón de {n}.ª División · {winner}
+ceremonyCaptionCup: Temporada {season} · Campeón de la {cup} · {winner}
+ceremonyOurPosition: Tu club, {club}, queda {pos}.º en la tabla.
+ceremonyOtherWinner: Campeón: {winner}. Mánager {manager} levanta el trofeo.
+ceremonyPrizeLeague: Título de {n}.ª División · Premio {prize|money}
+ceremonyPrizeCup: Título de la {cup} · Premio {prize|money}
+tableViewLabel: Vista de tabla
+tableViewHelp: Sencilla muestra solo las columnas principales; Detallada, todas. Vale para todas las tablas de plantilla y mercado.
+tableViewSimple: Sencilla
+tableViewDetailed: Detallada
+tableViewColumnsDetailedOnly: Cambia a Detallada para elegir columnas.
+detTip: DET (determinación) 0–150: multiplica el daño que causa. 100 es lo normal (×1), 150 es ×1,5 y 50, cerca de ×0,67. Varía un poco con la moral en los partidos y cambia al evolucionar.
+intTip: INT (inteligencia de combate) 0–3: cuanto más alta, mejor elige los movimientos por tipo y precisión. Con INT 3 se retira por su cuenta si está en desventaja (con Fijar el orden, solo por el siguiente). Afecta al valor.
+typeTipAttack: Los movimientos de tipo {type} son…
+typeTipDefend: Un Pokémon de tipo {type} recibe…
+typeTipSuper: Muy eficaces ×2
+typeTipNotVery: Poco eficaces ×½
+typeTipNoEffect: Sin efecto ×0
+typeTipWeak: Débil a ×2
+typeTipResist: Resiste ×½
+typeTipImmune: Inmune ×0
+typeTipNone: Ninguno

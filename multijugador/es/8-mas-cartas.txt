@@ -1,0 +1,332 @@
+# Cartas de otras secciones, motivos de la IA en los partidos y avisos que manda el simulador.
+[agent]
+recBody: {line}\n\n{mon} · {where} · pide unos {wage} de sueldo. Si empiezas a negociar desde esta carta antes del {until}, el agente tendrá +1 de paciencia y pedirá menos.
+leakTitle: [Rumor] {agency} ha avisado a {rival} sobre {mon}
+leakBody: {line}\n\nNuestra relación con esta agencia es mala. {rival} puede hacer una oferta por {mon}.
+debutWindowTitle: Debuta en la liga {count} novato || Debutan en la liga {count} novatos
+debutWindowBody: Las agencias han anunciado a los debutantes de este mercado.\n{list}\n\nLos novatos están entre los agentes libres (Fichajes › Agentes libres, con la etiqueta de debut).{note}
+switchDoneTitle: {mon} ha cambiado de agente
+switchDoneBody: Ahora representa a {mon} la agencia {to} ({agent}). A {from} no le ha gustado (relación −10; {to} +5).
+switchAccepted: {mon} ha aceptado: desde ahora le representa {to}.
+switchRefused: {mon} quiere seguir con {from}. Lealtad al club −{n}.
+errRenewalBlocked: El agente bloquea la renovación: {agent} ({agency}) no deja que {mon} vuelva a firmar.
+errDebutNotPublic: Todavía no se ha anunciado a {mon}: hasta el {date} solo pueden ficharle los clubes que se llevan bien con {agency}.
+errSwitchOff: En esta partida no hay agentes.
+errSwitchSingle: {mon} tiene un solo tipo: solo los Pokémon de dos tipos pueden cambiar de agente.
+errSwitchAsked: Ya se lo has pedido a {mon} esta temporada.
+errSwitchNoBetterValues: Relación: {from} {fromValue} · {to} {toValue}. No hay ninguna agencia con la que nos llevemos mejor.
+
+[ai]
+cannotSwitch: No puede cambiar
+trollSwitch: [A disgusto] se retira sin motivo → {mon}
+trollMove: [A disgusto] movimiento inútil: {move}
+dblTarget: → {target}: {reason}
+dblSpread: Golpea a todos: {reason}
+dblHelp: Apoya a {mon}: {move}
+dblRedirect: Atrae los ataques para proteger a {mon}: {move}
+dblSpeed: Control de velocidad para la pareja: {move}
+dblAlly: Ayuda a {mon}: {move}
+dblGuard: Pocos PS, aguanta: {move}
+dblSwitch: No puede hacer nada contra ningún rival → entra {mon}
+faintSwitchNext: Debilitado: entra el siguiente
+faintSwitchMatchup: [INT 3] Entra el mejor contra este rival: {mon}
+pivotSwitchMatchup: [INT 3] Relevo por {mon} tras valorar los tipos y el daño que recibiría
+mustRecharge: Tiene que recargar
+random: Al azar: {move}
+altStatus: {prefix}: movimiento de estado {move}
+altSwitch: {prefix}: entra el siguiente
+maxPowerNoMove: Máxima potencia: no hay movimientos
+maxPowerNoAttack: Máxima potencia: no hay ataques → movimiento de estado {move}
+stubbornImmune: Insiste con un movimiento sin efecto: {move}
+maxPower: Máxima potencia: {move}
+typeCalcNoMove: Por tipos: no hay movimientos
+typeCalcNoAttack: Por tipos: no hay ataques → movimiento de estado {move}
+typeCalc: Por tipos: {move}{label}
+readNoInfo: Lectura: sin datos del rival → {move}
+int3Switch: {why} → entra {mon}{lock}
+setup: Mejora de características: {move}
+status: Estado: {move}
+recover: Recuperación: {move}
+protect: Protección: {move} (el rival puede debilitarle seguro)
+otherStatus: Movimiento de estado: {move}
+sureKo: KO seguro: {move}
+readLikelyKo: Lectura: {move} (esperado {pct} %, KO probable)
+read: Lectura: {move} (esperado {pct} %)
+noEffectStayLast: Ningún movimiento eficaz y nadie por quien cambiar → {move}
+noEffectStayLock: Ningún movimiento eficaz; orden fijado, se queda → {move}
+noEffectStayLimit: Ningún movimiento eficaz; sin más cambios en este set → {move}
+noEffectStayRecent: Ningún movimiento eficaz; acaba de entrar, se queda → {move}
+noEffectStayEntry: Ningún movimiento eficaz; quien entrara recibiría un {pct} % → {move}
+noEffectStayMatchup: Ningún movimiento eficaz; nadie del banquillo se enfrenta mejor → {move}
+
+[club]
+notForSaleBlocked: Quita «No está en venta» antes de poner a la venta a este Pokémon.
+legendCandyNone: No tienes Caramelos Sabiduría Dorados. Compra uno en la Tienda.
+bulkRenewFailedFor: {name}: {reason}
+
+[fans]
+inboxTitle: Prensa y afición: {what}
+protestTitle: Protesta de la afición
+protestBody: La afición de {club} se ha reunido fuera del estadio para protestar. Su ánimo ha caído a {mood} (furiosa): se pierde la ventaja de moral en casa y los ingresos por abonos bajan a ×{mult} hasta recuperarla.
+keySaleBacklashBody: La afición está furiosa por la venta de {name}, una pieza clave. La moral del primer equipo ha bajado {drop}.
+forcedSaleBacklashBody: La afición dice que los problemas de dinero del club han obligado a vender a {name}, una pieza clave, y culpa a la directiva. La moral del primer equipo ha bajado {drop}.
+substitutionLossTitle: La afición critica los cambios
+substitutionLossBody: El equipo perdió el set siguiente después de un cambio. Ánimo de la afición −{mood}.
+
+[market]
+scoutMissionRarityLocked: En tu división actual no se puede ojear a especies de rareza {rarity}.
+scoutMissionBusy: Tu ojeador ya está en una misión.
+scoutMissionNoScout: Necesitas un ojeador en el personal.
+scoutMissionNotEligible: No puedes enviar a tu ojeador a por este objetivo.
+scoutMissionNone: No hay ninguna misión de ojeador en marcha.
+scoutMissionNoTargets: Ahora mismo no hay nada que buscar.
+scoutFindLocked: A {mon} le encontró el ojeador de otro club: no se puede negociar hasta el {date}.
+scoutLegendLocked: Solo un ojeador de grado S puede hacer esta misión.
+scoutLegendCapFull: Ya tienes el máximo de {n} Pokémon legendarios o singulares.
+scoutLegendTaken: Ya está en {club}.
+scoutLegendTakenPool: Ya está en el mundo (sin club).
+scoutTierLocked: Un ojeador de grado {grade} no puede apuntar más alto.
+bidClosed: La puja por este Pokémon está cerrada.
+bidBelowAsking: El club vendedor quiere al menos {min}.
+bidTooLow: Otro club ha ofrecido más. Ofrece al menos {min}.
+bidPlaced: Puja de {fee} por {name} hecha. Se cierra el {date}; te avisaremos si otro club ofrece más.
+bidRaised: Puja subida a {fee}. Se cierra el {date}.
+bidOutbidTitle: Han superado tu puja por {name}
+bidOutbidBody: {club} ha ofrecido {top} por {name}. Para seguir, ofrece al menos {min} antes del {date} (Fichajes › Pujas activas).
+transferOutbidDeadline: La puja por {name} se cierra hoy. La oferta más alta es {top}. Ofrece al menos {min} o retírate para continuar.
+faOutbidDecisionBody: Otro club ha ofrecido a {name} mejores condiciones. Para continuar, mejora tu oferta o retírala.
+bidWonTitle: Puja aceptada por {name}
+bidWonBody: El club vendedor ha aceptado tu puja de {fee} por {name}. Ahora solo tú puedes negociar su contrato: abre las conversaciones aquí abajo y acuerda sueldo, duración y prima para cerrar el fichaje (o renuncia y le tocará al siguiente). El calendario no avanza hasta que acabéis.
+offerTermsRefusedTitle: {name} no ha llegado a un acuerdo con {club}
+offerTermsRefusedBody: Aceptaste el traspaso de {club}, pero {name} no ha aceptado su contrato ({reason}). No hay traspaso; la siguiente oferta más alta queda seleccionada en Fichajes › Ofertas.
+offersExpiredTitle: Se acabaron las ofertas por {name}
+offersExpiredBody: El mercado se cerró antes de que aceptaras y las ofertas por {name} ({n}) han terminado sin acuerdo.
+bidNoDealTitle: Sin acuerdo por {name}
+bidLostTitle: {name} se va a otro club
+bidLostBody: {name} se va a {club}.
+
+[masters]
+qualifiedTitle: Copa Masters: cuartos de final de la temporada {season}
+qualifiedBody: {club} acaba en el puesto {rank} y va a la Copa Masters. Cuartos de final: {opp}, de Paldea, el {date}. Juegan los cuatro mejores de cada región, en el escenario más grande que hay.\n\nTodos los cuartos: {list}.\n\nPremios: campeón {winner} · finalista {runnerUp} · semifinalistas {semi} · cuartofinalistas {quarter}.
+resultTitle: Copa Masters de la temporada {season}: resultado
+resultWonBody: ¡{club} ha ganado la Copa Masters y es el mejor club de las dos regiones! Premio {prize|money}.
+resultRunnerUpBody: Derrota en la final contra {winner}. Segundos de las dos regiones. Premio {prize|money}.
+resultOutBody: {opp} nos ha eliminado de la Copa Masters. Llegar hasta aquí ya hace la temporada inolvidable. Premio {prize|money}.
+resultNewsBody: {winner} ha ganado a {runnerUp} y se lleva la Copa Masters de la temporada {season}. Para jugarla hay que acabar entre los cuatro primeros de la Liga Master.
+
+[merch]
+letterTitle: Productos de la temporada {season}: {amount}
+
+[overseas]
+championTitle: {league}: campeón, {club}
+championBody: Noticias del extranjero: {club} ha ganado la {league} en la temporada {season}, por delante de {runnerUp}. Merece la pena mirar su plantilla en el próximo mercado.
+errPlayerDivision: Fichar Pokémon de Paldea se puede a partir de la {div}.ª División.
+errFaDivision: {name} es un agente libre extranjero: solo pueden ficharle clubes de {div}.ª División o superior.
+
+[press]
+delegated: {name}, del cuerpo técnico, se ha encargado de la rueda de prensa.
+seasonLetterTitle: Rueda de prensa de inicio de la temporada {season}
+seasonLetterBody: La prensa quiere saber tus objetivos para la temporada {season} ({n} preguntas). Esta te toca responderla a ti: no se puede saltar ni delegar.
+errDisabled: En esta partida no hay ruedas de prensa.
+
+[sister]
+letterWithTail: {body}\n\n{tail}
+offerTitle: {partner} propone ser club hermano
+offerExpiredTail: (Cerrada: ha pasado el plazo para responder)
+signedTitle: Acuerdo de club hermano firmado: {partner} (temporadas {from}–{until})
+signedBody: Ya sois clubes hermanos con {partner}. Ventajas: ves sus ventas siete días antes · −10 % en traspasos · un amistoso en pretemporada · cesiones (puedes ceder hasta {out} y recibir hasta {in} por temporada). Mira Club › Club hermano.
+friendlyTitle: Amistoso: {partner}, {deadline}
+friendlyBody: Un amistoso contra el club hermano {partner}. No cuenta para ninguna tabla: solo da taquilla y ritmo de juego a quien participe.
+friendlyResultTitle: Resultado del amistoso: {partner} {score}
+newsTitle: Novedades de {partner}: {rank} en la liga de {region}
+newsBody: El club hermano {partner} va {rank} en la liga de {region}.\n{loanees}
+seasonTitle: {partner}, temporada {season}: acaba {rank}
+seasonBody: El club hermano {partner} ha terminado la temporada {season} en el puesto {rank}.
+expiringTitle: El acuerdo de club hermano acaba tras la próxima temporada
+expiringBody: Tu acuerdo con {partner} termina en el cierre de la temporada {season}. {partner} puede proponerte renovar entonces, o puedes solicitarlo en la pestaña Club hermano.
+endedTitle: Fin del acuerdo de club hermano: {partner}
+endedBody: El acuerdo con {partner} ha terminado y han vuelto todos los Pokémon cedidos. ¡Gracias, {partner}!
+loanOutTitle: {mon}, cedido a {partner} en la temporada {season}
+loanOutBody: {mon} pasará la temporada en {partner}. Papel: {role}. {partner} paga la mitad del sueldo ({wage|money}). {mon} vuelve al final de la temporada y no se le puede recuperar antes.
+loanBackTitle: Vuelve {mon}: {games} partidos en {partner}
+loanBackBody: {mon} ha vuelto de {partner}: {games} partidos como {role}, con el crecimiento correspondiente. Mira Detalles › Historial.
+loanOffersTitle: {partner} ofrece {n} Pokémon cedido || {partner} ofrece {n} Pokémon cedidos
+loanOffersBody: Pokémon que puedes recibir cedidos en este mercado. {club} paga la mitad del sueldo. Hasta dos por temporada; al final decides si te los quedas.
+loanInTitle: {mon} llega cedido de {partner}
+loanInBody: {mon} ha llegado de {partner}, cedido por una temporada. Puedes inscribirle, pero no venderle ni enviarle al Centro de entrenamiento.
+buyTitle: Acaba la cesión de {mon}: ¿ficharle por {fee|money}?
+buyBody: La cesión de {mon} ha terminado. {partner} lo vende por {fee|money}, precio fijado al empezar la cesión (1,1× su valor de entonces), así que su valor actual no lo cambia. Si no, {mon} vuelve a {partner}. Responde antes del {deadline}.
+errOff: En esta partida no hay clubes hermanos.
+errActive: Ya tienes un club hermano para esas temporadas.
+noAgreementTitle: Sin club hermano
+noAgreementBody: La temporada {season} está a punto de empezar y no has firmado ningún acuerdo de club hermano. ¿Continuar de todos modos?
+errAppliedThisSeason: Ya se lo has solicitado a este club esta temporada.
+errDivision: Los clubes hermanos y las cesiones se pueden usar a partir de la {div}.ª División.
+errEarlyAccess: En la semana de acceso anticipado solo puede negociar el club hermano del vendedor.
+errLoanSaleLocked: No se puede vender a un Pokémon cedido.
+errReleaseLoan: No se puede rescindir a un Pokémon cedido.
+errNicknameLoan: No se puede cambiar el nombre a un Pokémon cedido.
+errRenewLoan: No se puede renovar durante una cesión: espera a que vuelva.
+errLoansOff: En esta partida no hay cesiones.
+errNoSister: Solo puede haber cesiones con un club hermano.
+errOnLoan: Este Pokémon ya está cedido.
+errOutMax: Puedes ceder como máximo {max} Pokémon por temporada.
+errInMax: Puedes recibir cedidos como máximo {max} Pokémon por temporada.
+errContract: Solo puedes ceder a Pokémon con contrato más allá de esta temporada.
+errLegend: Los legendarios y singulares no se pueden ceder.
+errInjured: No se puede ceder a un Pokémon lesionado.
+errTraining: Este Pokémon está en el Centro de entrenamiento esta temporada.
+errListed: Antes tienes que quitarle de la venta.
+errHostFull: La plantilla del club hermano está llena.
+errNoOffer: Ese Pokémon no se ofrece cedido ahora mismo.
+errNoDeal: Esta cesión ya ha terminado.
+errBuyFunds: No tienes dinero para el traspaso de {fee|money}.
+overCapTitle: Plantilla por encima del límite tras las cesiones ({count}/{max})
+overCapBody: Han vuelto tus Pokémon cedidos y la plantilla tiene {count} (límite {max}). Vende o rescinde antes de que acabe el plazo de inscripción de pretemporada: no se puede inscribir mientras pase del límite.
+
+[update017]
+eggGone: Este huevo ya no está esperando a eclosionar.
+noPromotionMint: No tienes ninguna Menta de premio por ascenso para vender.
+focusInvalid: Elige a un rival que haya salido en un set ya terminado.
+focusReason: Sigue la instrucción de molestar con {move}.
+
+[talk]
+replyBrokenFirst: «Primero cumple tu promesa». {name} no quiere escucharte.
+replyPatienceOk: {name} ha aceptado tener paciencia por ahora. Han subido un poco su lealtad y su satisfacción.
+replyPatienceFail: {name} no ha querido escucharte. Ha bajado su satisfacción.
+replyMismatch: {name} niega con la cabeza: ese no es el problema. Lo que le molesta: {cause}.
+replyNotCredible: «No me lo creo». {name} no se fía de la promesa. Ha bajado su satisfacción.
+replyStartsOk: {name} te ha creído y se ha calmado. Hazle titular en {need} de los próximos {within} partidos del primer equipo.
+replyRestOk: {name} te ha creído y se ha calmado. Dale descanso al menos en uno de los próximos {within} partidos del primer equipo.
+replyTransferOk: {name} se ha calmado al saber que puede irse. Mantenle en venta hasta el {date} y no rechaces ofertas.
+blockPromisePending: Ya hay una promesa por cumplir.
+blockRaiseBooked: Ya está acordado: {amount} por temporada desde la próxima.
+blockContractEnds: Su contrato acaba esta temporada: súbele el sueldo ahora o renuévale.
+blockLoanContract: Cedido por {club}: su contrato y su sueldo son de {club} y no puedes cambiarlos.
+errLoanedOut: Está cedido en {club}: podrás hablar con él cuando vuelva.
+doubtNotFirst: No está en la lista del primer equipo, así que no se lo va a creer.
+doubtInjured: Está lesionado, así que no se lo va a creer.
+errNotUnhappy: Ese Pokémon no tiene ninguna queja (habla con él cuando esté a disgusto o tenga poca satisfacción).
+
+[training]
+itemsUnequipped: Objetos retirados: {list}
+itemsLetterTitle: Centro de entrenamiento: objetos retirados (temporada {season})
+itemsLetterBody: Los Pokémon del Centro de entrenamiento dejan ahora sus objetos. Objetos retirados: {list}\nHan vuelto al inventario del club para quien los necesite.
+decisionTitle: Inscripción en el Centro de entrenamiento: temporada {season}
+decisionBody: Hoy acaba el plazo para la temporada {season}. Puedes enviar al Centro de entrenamiento entre {min} y {max} Pokémon sin evolucionar y un mentor en su última evolución durante toda la temporada: no juegan ningún partido oficial y, al final, cada alumno evoluciona y recibe crecimiento del mentor. Inscríbelos en Club › Centro de entrenamiento, elige automáticamente o no envíes a nadie.
+noneTitle: Centro de entrenamiento: temporada {season}
+noneBody: No puedes enviar a nadie al Centro de entrenamiento en la temporada {season}: hace falta al menos un Pokémon que pueda evolucionar y un mentor en su última evolución que cumplan las condiciones (contrato más allá de esta temporada y no haber estado nunca en el centro).
+resultTitle: Resultados del Centro de entrenamiento: temporada {season}
+resultBody: El mentor {mentor} ha dado +{points} puntos de crecimiento a cada alumno.\n{lines}
+errDisabled: Esta partida empezó antes de que existiera el Centro de entrenamiento.
+errDivision: El Centro de entrenamiento es solo para clubes de {div}.ª División o superior.
+errClosed: La inscripción de esta temporada en el Centro de entrenamiento ya está cerrada.
+errIneligible: No se puede enviar a {name}: {reason}.
+errDuplicate: Has elegido dos veces al mismo Pokémon.
+errTraineeCount: Envía entre {min} y {max} alumnos.
+errNoMentor: Elige exactamente un mentor.
+errFirstMin: El primer equipo bajaría de {min}. Inscribe antes a otros Pokémon.
+errRegisterLockedNames: Esta temporada están en el Centro de entrenamiento y no se pueden inscribir: {names}.
+errRegisterLocked: {name} está en el Centro de entrenamiento esta temporada y no se puede inscribir.
+errSaleLocked: Este Pokémon está en el Centro de entrenamiento: no se puede vender ni rescindir hasta el final de la temporada.
+
+[miracleTrade]
+legendBlocked: Los legendarios y singulares no pueden entrar en el Intercambio Prodigioso.
+dealBlocked: Resuelve antes el traspaso o la restricción de venta de este Pokémon.
+noCandidates: No se han encontrado {count} candidatos a menos de un {pct} % del valor de este Pokémon.
+limitReached: El Intercambio Prodigioso se puede usar {max} veces por partida y ya las has gastado.
+offerChanged: La oferta ha cambiado. Abre otra vez el Intercambio Prodigioso.
+
+[turned]
+joinTitle: La mirada helada de {name}
+joinBody: {name} ha llegado, pero te mira con una frialdad total. Parece odiarte por motivos que nadie sabe explicar. No hay forma de saber qué hará en un partido.
+candyTitle: {name} recuerda
+candyBody: Tras comerse el Caramelo Memoria, {name} se te quedó mirando un buen rato. Después, como si hubiera recordado algo, se acercó despacio y se puso a tu lado.
+
+[gimmick]
+whyNoFactor: No tiene Factor Gigamax.
+whyNotGmaxForm: Su forma actual no puede gigamaxizarse.
+whyNoBand: El club no tiene Maximuñequera (Tienda → Equipamiento del club).
+whyNoOrb: El club no tiene Orbe Teracristal (Tienda → Equipamiento del club).
+whyFormBlocksTera: Cambia de forma en cuanto entra en combate (Megaevolución por movimiento o Regresión Primigenia) y no puede teracristalizarse.
+whyHoldingZ: Lleva un cristal Z: solo se permite un recurso especial por Pokémon (quítaselo para activar este).
+whyHoldingMega: Lleva una megapiedra: la Megaevolución tiene prioridad (quítasela para activar este).
+whyLocked: Está jugando un partido: cámbialo cuando acabe.
+legacyTitle: Esta partida no tiene recursos especiales de combate
+legacyBody: Esta partida empezó antes de la versión 0.1.4 y no tiene recursos especiales de combate (teracristalización, movimientos Z, Gigamax y equipamiento del club). Lo demás sigue igual.
+megaWrongSpecies: No puede llevar este objeto: es una megapiedra que solo puede usar {species}.
+megaStrippedTitle: Megapiedras devueltas al inventario
+megaStrippedBody: {names} llevaba una megapiedra de otra especie. Solo puede llevarla quien pueda megaevolucionar con ella, así que ha vuelto al inventario. || {names} llevaban megapiedras de otras especies. Solo puede llevarlas quien pueda megaevolucionar con ellas, así que han vuelto al inventario.
+entryAlreadyOn: En la convocatoria, {name} ya tiene activado: {gimmick}. Desactívalo antes.
+entryAlreadyZ: En la convocatoria, {name} ya lleva un cristal Z: quítaselo antes.
+
+[sponsor]
+letterTitle: Reunión con patrocinadores: contratos de la temporada {season}
+errNoMeeting: Ahora mismo no hay reunión con patrocinadores.
+errTooMany: Puedes firmar como máximo con {slots} patrocinador(es).
+errUnknownOffer: Esa oferta no está sobre la mesa.
+
+[offseason]
+juniorLetterTitle: Liga Júnior: elige a tu equipo de prueba
+juniorLetterBody: Hoy es la Liga Júnior de {div}: hay {n} Pokémon júnior (aún no en su última evolución, en el {band} superior de OVR de su especie). Cada club elige {picks} según la tabla de la liga (el último elige dos seguidos en el cambio de vuelta) y hoy mismo se juega un cuadro de 3 contra 3. Premio para el campeón: {first}. La semana que viene se fichan de verdad.
+juniorResultTitle: Liga Júnior: hemos quedado {rank}.º
+juniorResultBody: Campeón: {champion}. Hemos quedado {rank}.º y recibimos {prize}.\n{lines}
+draftLetterTitle: Día de elección: ficha a tres júniores
+draftLetterBody: El orden es el de la Liga Júnior de la semana pasada (quedamos {rank}.º). Cada club ficha a {picks} de los {n} júniores sin pagar traspaso: se unen con contrato al momento, o en cuanto haya sitio si ya tenemos 30.
+draftDoneTitle: Elección terminada
+waitingJoinedTitle: Se ha unido {mon}, elegido en el reparto
+waitingExpiredTitle: {mon}, elegido en el reparto, queda libre
+waitingExpiredBody: No hubo sitio en la plantilla para {mon} antes de cerrarse el mercado y ha quedado como agente libre.
+waitingJoinedBody: Ha quedado una plaza libre y {mon} se ha unido al club. Aún esperan: {left}.
+topLetterTitle: Concurso de daño máximo: elige a tu pegador
+topLetterBody: Cada club envía a un Pokémon a golpear una vez el medidor de daño; el golpe más fuerte gana {first}.
+topResultTitle: Concurso de daño máximo: hemos quedado {rank}.º
+topResultBody: {mon} golpeó el medidor con {move} e hizo {damage} de daño: {rank}.º de {n}. Ganador: {winner} ({best}). Premio: {prize}.
+rewardGold: {gold}
+rewardEgg: {egg} (vale {worth})
+rewardEggGold: {egg} → {gold} (plantilla llena)
+errNoDraft: Ahora mismo no hay elección de júniores.
+errDraftDone: Esa elección ya ha terminado.
+errNotYourTurn: Aún no nos toca elegir.
+errTooMany: Ahora podemos elegir {n}.
+errTaken: A ese júnior ya lo han elegido.
+errNoContest: Ahora mismo no hay concurso de daño máximo.
+errContestDone: El concurso ya ha terminado.
+errBadRep: Elige a un Pokémon sano de nuestra plantilla.
+
+[press]
+letterPreTitle: Rueda de prensa antes del partido: {opp}
+letterPostTitle: Rueda de prensa después del partido: {opp}
+letterPreBody: La prensa quiere hablar contigo antes del partido contra {opp} ({n} preguntas). Tus respuestas influyen en la afición y en la moral del primer equipo. Saltársela gusta un poco menos a la afición.
+letterPostBody: La prensa te espera después del partido contra {opp} ({n} preguntas). Tus respuestas influyen en la afición y en la moral del primer equipo. Saltársela gusta un poco menos a la afición.
+
+[sponsor]
+letterPaidLine: {sponsor} ha pagado los {amount} que faltaban
+letterPenaltyLine: {sponsor}: objetivo no cumplido, penalización de {amount}
+
+[sister]
+role_starter: titular
+role_rotation: jugador de rotación
+role_backup: suplente
+offerBody: Saludos de {partner}, de {region}. Nos gustaría que {club} fuera nuestro club hermano durante una temporada. Con el acuerdo verás nuestras ventas siete días antes y con un 10 % menos de traspaso, jugaremos un amistoso en pretemporada y los dos clubes podremos cedernos Pokémon. Responde antes del {deadline}.
+offerBodyRenew: Gracias por la temporada pasada. Nos gustaría que {club} fuera nuestro club hermano las tres próximas temporadas. Con el acuerdo verás nuestras ventas siete días antes y con un 10 % menos de traspaso, jugaremos un amistoso en pretemporada y los dos clubes podremos cedernos Pokémon. Responde antes del {deadline}.
+noAgreementContinue: Continuar de todos modos
+
+[ai]
+withTera: ¡Ahora, a teracristalizarse! {reason}
+withZ: ¡Movimiento Z! {reason}
+gimmickInt1: Sin esperar: {move}
+gimmickInt2Defense: Por tipos: resiste los tipos del rival → {move}
+gimmickInt2Power: Por tipos: más potencia con su propio tipo → {move}
+gimmickInt2Z: Por tipos: potencia Z → {move}
+prefixAvoidImmune: Evita un ataque sin efecto
+prefixAllImmune: Ningún movimiento eficaz
+effLabel:  ({eff})
+effImmune: sin efecto
+effSuper: muy eficaz
+effNotVery: poco eficaz
+effNormal: normal
+whyOppKo: Espera {move} del rival (KO seguro)
+whyNoEffective: Ningún movimiento eficaz
+whyBadMatchup: En desventaja
+lockOrderSuffix:  (orden fijado)

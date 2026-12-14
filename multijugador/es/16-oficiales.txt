@@ -1,0 +1,2921 @@
+# Nombres oficiales en español de movimientos, objetos y habilidades, y descripciones de las habilidades: PokéAPI (pokeapi.co).
+# Los efectos de movimientos y objetos están traducidos del texto del propio juego. {L} = nivel de combate.
+
+[nombres.move]
+absorb: Absorber
+accelerock: Roca Veloz
+acid: Ácido
+acidarmor: Armadura Ácida
+acidspray: Bomba Ácida
+acrobatics: Acróbata
+acupressure: Acupresión
+aerialace: Golpe Aéreo
+aeroblast: Aerochorro
+afteryou: Cede Paso
+agility: Agilidad
+aircutter: Aire Afilado
+airslash: Tajo Aéreo
+alluringvoice: Canto Encantador
+allyswitch: Cambio de Banda
+amnesia: Amnesia
+anchorshot: Anclaje
+ancientpower: Poder Pasado
+appleacid: Ácido Málico
+aquacutter: Tajo Acuático
+aquajet: Acua Jet
+aquaring: Acua Aro
+aquastep: Danza Acuática
+aquatail: Acua Cola
+armorcannon: Cañón Armadura
+armthrust: Empujón
+aromatherapy: Aromaterapia
+aromaticmist: Niebla Aromática
+assist: Ayuda
+assurance: Buena Baza
+astonish: Impresionar
+astralbarrage: Orbes Espectro
+attackorder: Al Ataque
+attract: Atracción
+aurasphere: Esfera Aural
+aurawheel: Rueda Aural
+aurorabeam: Rayo Aurora
+auroraveil: Velo Aurora
+autotomize: Aligerar
+avalanche: Alud
+axekick: Patada Hacha
+babydolleyes: Ojitos Tiernos
+banefulbunker: Búnker
+barbbarrage: Mil Púas Tóxicas
+barrage: Bombardeo
+barrier: Barrera
+batonpass: Relevo
+beakblast: Pico Cañón
+beatup: Paliza
+behemothbash: Embate Supremo
+behemothblade: Tajo Supremo
+belch: Eructo
+bellydrum: Tambor
+bestow: Ofrenda
+bide: Venganza
+bind: Atadura
+bite: Mordisco
+bitterblade: Espada Lamento
+bittermalice: Rencor Reprimido
+blastburn: Anillo Ígneo
+blazekick: Patada Ígnea
+bleakwindstorm: Vendaval Gélido
+blizzard: Ventisca
+block: Bloqueo
+bloodmoon: Luna Roja
+blueflare: Llama Azul
+bodypress: Plancha Corporal
+bodyslam: Golpe Cuerpo
+boltbeak: Electropico
+boltstrike: Ataque Fulgor
+boneclub: Hueso Palo
+bonemerang: Huesomerang
+bonerush: Ataque Óseo
+boomburst: Estruendo
+bounce: Bote
+branchpoke: Punzada Rama
+bravebird: Pájaro Osado
+breakingswipe: Vasto Impacto
+brickbreak: Demolición
+brine: Salmuera
+brutalswing: Giro Vil
+bubble: Burbuja
+bubblebeam: Rayo Burbuja
+bugbite: Picadura
+bugbuzz: Zumbido
+bulkup: Corpulencia
+bulldoze: Terratemblor
+bulletpunch: Puño Bala
+bulletseed: Semilladora
+burningbulwark: Llama Protectora
+burningjealousy: Envidia Ardiente
+calmmind: Paz Mental
+camouflage: Camuflaje
+captivate: Seducción
+ceaselessedge: Tajo Metralla
+celebrate: Celebración
+charge: Carga
+chargebeam: Rayo Carga
+charm: Encanto
+chatter: Cháchara
+chillingwater: Agua Fría
+chillyreception: Fría Acogida
+chipaway: Guardia Baja
+chloroblast: Clorofiláser
+circlethrow: Llave Giro
+clamp: Tenaza
+clangingscales: Fragor Escamas
+clangoroussoul: Estruendo Escama
+clearsmog: Niebla Clara
+closecombat: A Bocajarro
+coaching: Motivación
+coil: Enrosque
+collisioncourse: Nitrochoque
+cometpunch: Puño Cometa
+comeuppance: Resarcimiento
+confide: Confidencia
+confuseray: Rayo Confuso
+confusion: Confusión
+constrict: Restricción
+conversion: Conversión
+conversion2: Conversión 2
+copycat: Copión
+coreenforcer: Núcleo Castigo
+cosmicpower: Masa Cósmica
+cottonguard: Rizo Algodón
+cottonspore: Esporagodón
+counter: Contraataque
+courtchange: Cambio de Cancha
+covet: Antojo
+crabhammer: Martillazo
+craftyshield: Truco Defensa
+crosschop: Tajo Cruzado
+crosspoison: Veneno X
+crunch: Triturar
+crushclaw: Garra Brutal
+crushgrip: Agarrón
+curse: Maldición
+darkestlariat: Lariat Oscuro
+darkpulse: Pulso Umbrío
+darkvoid: Brecha Negra
+dazzlinggleam: Brillo Mágico
+decorate: Decoración
+defendorder: A Defender
+defensecurl: Rizo Defensa
+defog: Despejar
+destinybond: Mismo Destino
+detect: Detección
+diamondstorm: Tormenta de Diamantes
+dig: Excavar
+direclaw: Garra Nociva
+disable: Anulación
+disarmingvoice: Voz Cautivadora
+discharge: Chispazo
+dive: Buceo
+dizzypunch: Puño Mareo
+doodle: Decalcomanía
+doomdesire: Deseo Oculto
+doubleedge: Doble Filo
+doublehit: Doble Golpe
+doubleironbash: Ferropuño Doble
+doublekick: Doble Patada
+doubleshock: Electropalmas
+doubleslap: Doble Bofetón
+doubleteam: Doble Equipo
+dracometeor: Cometa Draco
+dragonascent: Ascenso Draco
+dragonbreath: Dragoaliento
+dragoncheer: Bramido Dragón
+dragonclaw: Garra Dragón
+dragondance: Danza Dragón
+dragondarts: Dracoflechas
+dragonenergy: Dracoenergía
+dragonhammer: Martillo Dragón
+dragonpulse: Pulso Dragón
+dragonrage: Furia Dragón
+dragonrush: Carga Dragón
+dragontail: Cola Dragón
+drainingkiss: Beso Drenaje
+drainpunch: Puño Drenaje
+dreameater: Comesueños
+drillpeck: Pico Taladro
+drillrun: Taladradora
+drumbeating: Batería Asalto
+dualchop: Golpe Bis
+dualwingbeat: Ala Bis
+dynamaxcannon: Cañón Dinamax
+dynamicpunch: Puño Dinámico
+earthpower: Tierra Viva
+earthquake: Terremoto
+echoedvoice: Eco Voz
+eerieimpulse: Onda Anómala
+eeriespell: Conjuro Funesto
+eggbomb: Bomba Huevo
+electricterrain: Campo Eléctrico
+electrify: Electrificación
+electroball: Bola Voltio
+electrodrift: Electroderrape
+electroshot: Electrorrayo
+electroweb: Electrotela
+embargo: Embargo
+ember: Ascuas
+encore: Otra Vez
+endeavor: Esfuerzo
+endure: Aguante
+energyball: Energibola
+entrainment: Danza Amiga
+eruption: Estallido
+esperwing: Ala Aural
+eternabeam: Rayo Infinito
+expandingforce: Vasta Fuerza
+explosion: Explosión
+extrasensory: Paranormal
+extremespeed: Velocidad Extrema
+facade: Fachada
+fairylock: Cerrojo Feérico
+fairywind: Viento Feérico
+fakeout: Sorpresa
+faketears: Llanto Falso
+falsesurrender: Irreverencia
+falseswipe: Falso Tortazo
+featherdance: Danza Pluma
+feint: Amago
+feintattack: Finta
+fellstinger: Aguijón Letal
+ficklebeam: Láser Veleidoso
+fierydance: Danza Llama
+fierywrath: Furia Candente
+filletaway: Deslome
+finalgambit: Sacrificio
+fireblast: Llamarada
+firefang: Colmillo Ígneo
+firelash: Látigo Ígneo
+firepledge: Voto Fuego
+firepunch: Puño Fuego
+firespin: Giro Fuego
+firstimpression: Escaramuza
+fishiousrend: Branquibocado
+fissure: Fisura
+flail: Azote
+flameburst: Pirotecnia
+flamecharge: Nitrocarga
+flamethrower: Lanzallamas
+flamewheel: Rueda Fuego
+flareblitz: Envite Ígneo
+flash: Destello
+flashcannon: Cañón Resplandor
+flatter: Camelo
+fleurcannon: Cañón Floral
+fling: Lanzamiento
+flipturn: Viraje
+floatyfall: Pikapicado
+floralhealing: Cura Floral
+flowershield: Defensa Floral
+flowertrick: Truco Floral
+fly: Vuelo
+flyingpress: Plancha Voladora
+focusblast: Onda Certera
+focusenergy: Foco Energía
+focuspunch: Puño Certero
+followme: Señuelo
+forcepalm: Palmeo
+foresight: Profecía
+forestscurse: Condena Silvana
+foulplay: Juego Sucio
+freezedry: Liofilización
+freezeshock: Rayo Gélido
+freezingglare: Mirada Heladora
+frenzyplant: Planta Feroz
+frostbreath: Vaho Gélido
+frustration: Frustración
+furyattack: Ataque Furia
+furycutter: Corte Furia
+furyswipes: Golpes Furia
+fusionbolt: Rayo Fusión
+fusionflare: Llama Fusión
+futuresight: Premonición
+gastroacid: Bilis
+geargrind: Rueda Doble
+gearup: Piñón Auxiliar
+geomancy: Geocontrol
+gigadrain: Gigadrenado
+gigaimpact: Gigaimpacto
+gigatonhammer: Martillo Colosal
+glaciallance: Lanza Glacial
+glaciate: Mundo Gélido
+glaiverush: Asalto Espadón
+glare: Deslumbrar
+grassknot: Hierba Lazo
+grasspledge: Voto Planta
+grasswhistle: Silbato
+grassyglide: Fitoimpulso
+grassyterrain: Campo de Hierba
+gravapple: Fuerza G
+gravity: Gravedad
+growl: Gruñido
+growth: Desarrollo
+grudge: Rabia
+guardsplit: Isoguardia
+guardswap: Cambiadefensa
+guillotine: Guillotina
+gunkshot: Lanzamugre
+gust: Tornado
+gyroball: Giro Bola
+hail: Granizo
+hammerarm: Machada
+harden: Fortaleza
+hardpress: Prensa Metálica
+haze: Niebla
+headbutt: Golpe Cabeza
+headcharge: Ariete
+headlongrush: Arremetida
+headsmash: Testarazo
+healbell: Cascabel Cura
+healblock: Anticura
+healingwish: Deseo Cura
+healorder: Auxilio
+healpulse: Pulso Cura
+heartstamp: Arrumaco
+heartswap: Cambiaalmas
+heatcrash: Golpe Calor
+heatwave: Onda Ígnea
+heavyslam: Cuerpo Pesado
+helpinghand: Refuerzo
+hex: Infortunio
+hiddenpower: Poder Oculto
+highhorsepower: Fuerza Equina
+highjumpkick: Patada Salto Alta
+honeclaws: Afilagarras
+hornattack: Cornada
+horndrill: Perforador
+hornleech: Asta Drenaje
+howl: Aullido
+hurricane: Vendaval
+hydrocannon: Hidrocañón
+hydropump: Hidrobomba
+hydrosteam: Hidrovapor
+hyperbeam: Hiperrayo
+hyperdrill: Hipertaladro
+hyperfang: Hipercolmillo
+hyperspacefury: Cerco Dimensión
+hyperspacehole: Paso Dimensional
+hypervoice: Vozarrón
+hypnosis: Hipnosis
+iceball: Bola Hielo
+icebeam: Rayo Hielo
+iceburn: Llama Gélida
+icefang: Colmillo Hielo
+icehammer: Martillo Hielo
+icepunch: Puño Hielo
+iceshard: Esquirla Helada
+icespinner: Pirueta Helada
+iciclecrash: Chuzos
+iciclespear: Carámbano
+icywind: Viento Hielo
+imprison: Sellar
+incinerate: Calcinación
+infernalparade: Marcha Espectral
+inferno: Infierno
+infestation: Acoso
+ingrain: Arraigo
+instruct: Mandato
+iondeluge: Cortina Plasma
+irondefense: Defensa Férrea
+ironhead: Cabeza de Hierro
+irontail: Cola Férrea
+ivycudgel: Garrote Liana
+jawlock: Presa Maxilar
+jetpunch: Puño Jet
+judgment: Sentencia
+jumpkick: Patada Salto
+junglehealing: Cura Selvática
+karatechop: Golpe Kárate
+kinesis: Kinético
+kingsshield: Escudo Real
+knockoff: Desarme
+kowtowcleave: Genufendiente
+landswrath: Fuerza Telúrica
+laserfocus: Aguzar
+lashout: Desahogo
+lastresort: Última Baza
+lastrespects: Homenaje Póstumo
+lavaplume: Humareda
+leafage: Follaje
+leafblade: Hoja Aguda
+leafstorm: Lluevehojas
+leaftornado: Ciclón de Hojas
+leechlife: Chupavidas
+leechseed: Drenadoras
+leer: Malicioso
+lick: Lengüetazo
+lifedew: Gota Vital
+lightofruin: Luz Aniquiladora
+lightscreen: Pantalla de Luz
+liquidation: Hidroariete
+lockon: Fijar Blanco
+lovelykiss: Beso Amoroso
+lowkick: Patada Baja
+lowsweep: Puntapié
+luckychant: Conjuro
+luminacrash: Fotocolisión
+lunarblessing: Plegaria Lunar
+lunardance: Danza Lunar
+lunge: Plancha
+lusterpurge: Resplandor
+machpunch: Ultrapuño
+magicalleaf: Hoja Mágica
+magiccoat: Capa Mágica
+magicpowder: Polvo Mágico
+magicroom: Zona Mágica
+magmastorm: Lluvia Ígnea
+magnetbomb: Bomba Imán
+magneticflux: Aura Magnética
+magnetrise: Levitón
+magnitude: Magnitud
+makeitrain: Fiebre Dorada
+malignantchain: Cadena Virulenta
+matblock: Escudo Tatami
+matchagotcha: Cañón Batidor
+meanlook: Mal de Ojo
+meditate: Meditación
+mefirst: Yo Primero
+megadrain: Megaagotar
+megahorn: Megacuerno
+megakick: Megapatada
+megapunch: Megapuño
+memento: Legado
+metalburst: Represión Metal
+metalclaw: Garra Metal
+metalsound: Eco Metálico
+meteorassault: Asalto Estelar
+meteorbeam: Rayo Meteórico
+meteormash: Puño Meteoro
+metronome: Metrónomo
+mightycleave: Filo Potente
+milkdrink: Batido
+mimic: Mimético
+mindblown: Cabeza Sorpresa
+mindreader: Telépata
+minimize: Reducción
+miracleeye: Gran Ojo
+mirrorcoat: Manto Espejo
+mirrormove: Espejo
+mirrorshot: Disparo Espejo
+mist: Neblina
+mistball: Bola Neblina
+mistyexplosion: Bruma Explosiva
+mistyterrain: Campo de Niebla
+moonblast: Fuerza Lunar
+moongeistbeam: Rayo Umbrío
+moonlight: Luz Lunar
+morningsun: Sol Matinal
+mortalspin: Giro Mortífero
+mountaingale: Viento Carámbano
+mudbomb: Bomba Fango
+muddywater: Agua Lodosa
+mudshot: Disparo Lodo
+mudslap: Bofetón Lodo
+mudsport: Chapoteo Lodo
+multiattack: Multiataque
+mysticalfire: Llama Embrujada
+mysticalpower: Poder Místico
+nastyplot: Maquinación
+naturalgift: Don Natural
+naturepower: Adaptación
+naturesmadness: Furia Natural
+needlearm: Brazo Pincho
+nightdaze: Pulso Noche
+nightmare: Pesadilla
+nightshade: Tinieblas
+nightslash: Tajo Umbrío
+nobleroar: Rugido de Guerra
+noretreat: Bastión Final
+nuzzle: Moflete Estático
+oblivionwing: Ala Mortífera
+obstruct: Obstrucción
+octazooka: Pulpocañón
+octolock: Octopresa
+odorsleuth: Rastreo
+ominouswind: Viento Aciago
+orderup: Oído Cocina
+originpulse: Pulso Primigenio
+outrage: Enfado
+overdrive: Amplificador
+overheat: Sofoco
+painsplit: Divide Dolor
+paraboliccharge: Carga Parábola
+partingshot: Última Palabra
+payback: Vendetta
+payday: Día de Pago
+peck: Picotazo
+perishsong: Canto Mortal
+petalblizzard: Tormenta Floral
+petaldance: Danza Pétalo
+phantomforce: Golpe Fantasma
+photongeyser: Géiser Fotónico
+pikapapow: Pikatormenta
+pinmissile: Pin Misil
+plasmafists: Puños Plasma
+playnice: Camaradería
+playrough: Carantoña
+pluck: Picoteo
+poisonfang: Colmillo Veneno
+poisongas: Gas Venenoso
+poisonjab: Puya Nociva
+poisonpowder: Polvo Veneno
+poisonsting: Picotazo Veneno
+poisontail: Cola Veneno
+pollenpuff: Bola de Polen
+poltergeist: Poltergeist
+populationbomb: Proliferación
+pounce: Brinco
+pound: Destructor
+powder: Polvo Explosivo
+powdersnow: Nieve Polvo
+powergem: Joya de Luz
+powersplit: Isofuerza
+powerswap: Cambiafuerza
+powertrick: Truco Fuerza
+powertrip: Chulería
+poweruppunch: Puño Incremento
+powerwhip: Latigazo
+precipiceblades: Filo del Abismo
+present: Presente
+prismaticlaser: Láser Prisma
+protect: Protección
+psybeam: Psicorrayo
+psyblade: Psicohojas
+psychic: Psíquico
+psychicfangs: Psicocolmillo
+psychicnoise: Psicorruido
+psychicterrain: Campo Psíquico
+psychoboost: Psicoataque
+psychocut: Psicocorte
+psychoshift: Psicocambio
+psychup: Autosugestión
+psyshieldbash: Asalto Barrera
+psyshock: Psicocarga
+psystrike: Onda Mental
+psywave: Psicoonda
+punishment: Castigo
+purify: Purificación
+pursuit: Persecución
+pyroball: Balón Ígneo
+quash: Último Lugar
+quickattack: Ataque Rápido
+quickguard: Anticipo
+quiverdance: Danza Aleteo
+rage: Furia
+ragefist: Puño Furia
+ragepowder: Polvo Ira
+ragingbull: Furia Taurina
+ragingfury: Erupción de Ira
+raindance: Danza Lluvia
+rapidspin: Giro Rápido
+razorleaf: Hoja Afilada
+razorshell: Concha Filo
+razorwind: Viento Cortante
+recover: Recuperación
+recycle: Reciclaje
+reflect: Reflejo
+reflecttype: Clonatipo
+refresh: Alivio
+relicsong: Canto Arcaico
+rest: Descanso
+retaliate: Represalia
+return: Retribución
+revelationdance: Danza Despertar
+revenge: Desquite
+reversal: Inversión
+revivalblessing: Plegaria Vital
+risingvoltage: Alto Voltaje
+roar: Rugido
+roaroftime: Distorsión
+rockblast: Pedrada
+rockclimb: Treparrocas
+rockpolish: Pulimento
+rockslide: Avalancha
+rocksmash: Golpe Roca
+rockthrow: Lanzarrocas
+rocktomb: Tumba Rocas
+rockwrecker: Romperrocas
+roleplay: Imitación
+rollingkick: Patada Giro
+rollout: Rodar
+roost: Respiro
+rototiller: Fertilizante
+round: Canon
+ruination: Calamidad
+sacredfire: Fuego Sagrado
+sacredsword: Espada Santa
+safeguard: Velo Sagrado
+saltcure: Salazón
+sandattack: Ataque Arena
+sandsearstorm: Simún de Arena
+sandstorm: Tormenta de Arena
+sandtomb: Bucle Arena
+scald: Escaldar
+scaleshot: Ráfaga Escamas
+scaryface: Cara Susto
+scorchingsands: Arenas Ardientes
+scratch: Arañazo
+screech: Chirrido
+searingshot: Bomba Ígnea
+secretpower: Daño Secreto
+secretsword: Sable Místico
+seedbomb: Bomba Germen
+seedflare: Fulgor Semilla
+seismictoss: Sísmico
+selfdestruct: Autodestrucción
+shadowball: Bola Sombra
+shadowbone: Hueso Sombrío
+shadowclaw: Garra Umbría
+shadowforce: Golpe Umbrío
+shadowpunch: Puño Sombra
+shadowsneak: Sombra Vil
+sharpen: Afilar
+shedtail: Autotomía
+sheercold: Frío Polar
+shellsidearm: Moluscañón
+shellsmash: Rompecoraza
+shelltrap: Coraza Trampa
+shelter: Retracción
+shiftgear: Cambio de Marcha
+shockwave: Onda Voltio
+shoreup: Recogearena
+signalbeam: Rayo Señal
+silktrap: Telatrampa
+silverwind: Viento Plata
+simplebeam: Onda Simple
+sing: Canto
+sketch: Esquema
+skillswap: Intercambio
+skittersmack: Golpe Rastrero
+skullbash: Cabezazo
+skyattack: Ataque Aéreo
+skydrop: Caída Libre
+skyuppercut: Gancho Alto
+slackoff: Relajo
+slam: Atizar
+slash: Cuchillada
+sleeppowder: Somnífero
+sleeptalk: Sonámbulo
+sludge: Residuos
+sludgebomb: Bomba Lodo
+sludgewave: Onda Tóxica
+smackdown: Antiaéreo
+smartstrike: Cuerno Certero
+smellingsalts: Estímulo
+smog: Polución
+smokescreen: Pantalla de Humo
+snaptrap: Cepo
+snarl: Alarido
+snatch: Robo
+snipeshot: Disparo Certero
+snore: Ronquido
+snowscape: Paisaje Nevado
+soak: Empapar
+softboiled: Ovocuración
+solarbeam: Rayo Solar
+solarblade: Cuchilla Solar
+sonicboom: Bomba Sónica
+spacialrend: Corte Vacío
+spark: Chispa
+sparklingaria: Aria Burbuja
+spectralthief: Robasombra
+speedswap: Cambiavelocidad
+spicyextract: Extracto Picante
+spiderweb: Telaraña
+spikecannon: Clavo Cañón
+spikes: Púas
+spikyshield: Barrera Espinosa
+spinout: Quemarrueda
+spiritbreak: Choque Anímico
+spiritshackle: Puntada Sombría
+spite: Rencor
+spitup: Escupir
+splash: Salpicadura
+splishysplash: Salpikasurf
+spore: Espora
+spotlight: Foco
+springtidestorm: Ciclón Primavera
+stealthrock: Trampa Rocas
+steameruption: Chorro de Vapor
+steamroller: Rodillo de Púas
+steelbeam: Metaláser
+steelroller: Allanador Férreo
+steelwing: Ala de Acero
+stickyweb: Red Viscosa
+stockpile: Reserva
+stomp: Pisotón
+stompingtantrum: Pataleta
+stoneaxe: Hachazo Pétreo
+stoneedge: Roca Afilada
+storedpower: Poder Reserva
+stormthrow: Llave Corsé
+strangesteam: Cautivapor
+strength: Fuerza
+strengthsap: Absorbefuerza
+stringshot: Disparo Demora
+strugglebug: Estoicismo
+stuffcheeks: Atiborramiento
+stunspore: Paralizador
+submission: Sumisión
+substitute: Sustituto
+suckerpunch: Golpe Bajo
+sunnyday: Día Soleado
+sunsteelstrike: Meteoimpacto
+supercellslam: Plancha Voltaica
+superfang: Superdiente
+superpower: Fuerza Bruta
+supersonic: Supersónico
+surf: Surf
+surgingstrikes: Azote Torrencial
+swagger: Fanfarronear
+swallow: Tragar
+sweetkiss: Beso Dulce
+sweetscent: Dulce Aroma
+swift: Meteoros
+switcheroo: Trapicheo
+swordsdance: Danza Espada
+synchronoise: Sincrorruido
+synthesis: Fotosíntesis
+syrupbomb: Bomba Caramelo
+tachyoncutter: Tajo Taquión
+tackle: Placaje
+tailglow: Luminicola
+tailslap: Plumerazo
+tailwhip: Agitacola
+tailwind: Viento Afín
+takedown: Derribo
+takeheart: Bálsamo Osado
+tarshot: Alquitranazo
+taunt: Mofa
+tearfullook: Ojos Llorosos
+teatime: Hora del Té
+technoblast: Tecno Shock
+teeterdance: Danza Caos
+telekinesis: Telequinesis
+teleport: Teletransporte
+temperflare: Cólera Ardiente
+terablast: Teraexplosión
+terastarstorm: Teraclúster
+terrainpulse: Pulso de Campo
+thief: Ladrón
+thousandarrows: Mil Flechas
+thousandwaves: Mil Temblores
+thrash: Saña
+throatchop: Golpe Mordaza
+thunder: Trueno
+thunderbolt: Rayo
+thundercage: Electrojaula
+thunderclap: Relámpago Súbito
+thunderfang: Colmillo Rayo
+thunderouskick: Patada Relámpago
+thunderpunch: Puño Trueno
+thundershock: Impactrueno
+thunderwave: Onda Trueno
+tickle: Cosquillas
+tidyup: Limpieza General
+topsyturvy: Reversión
+torchsong: Canto Ardiente
+torment: Tormento
+toxic: Tóxico
+toxicspikes: Púas Tóxicas
+toxicthread: Hilo Venenoso
+trailblaze: Abrecaminos
+transform: Transformación
+triattack: Triataque
+trick: Truco
+trickortreat: Halloween
+trickroom: Espacio Raro
+triplearrows: Triple Flecha
+tripleaxel: Triple Axel
+tripledive: Triple Inmersión
+triplekick: Triple Patada
+tropkick: Patada Tropical
+trumpcard: As Oculto
+twinbeam: Láser Doble
+twineedle: Doble Ataque
+twister: Ciclón
+upperhand: Palma Rauda
+uproar: Alboroto
+uturn: Ida y Vuelta
+vacuumwave: Onda Vacío
+venomdrench: Trampa Venenosa
+venoshock: Carga Tóxica
+victorydance: Danza Triunfal
+vinewhip: Látigo Cepa
+vitalthrow: Llave Vital
+voltswitch: Voltiocambio
+volttackle: Placaje Eléctrico
+wakeupslap: Espabila
+waterfall: Cascada
+watergun: Pistola Agua
+waterpledge: Voto Agua
+waterpulse: Hidropulso
+watershuriken: Shuriken de Agua
+watersport: Hidrochorro
+waterspout: Salpicar
+wavecrash: Envite Acuático
+weatherball: Meteorobola
+whirlpool: Torbellino
+whirlwind: Remolino
+wickedblow: Golpe Oscuro
+wideguard: Vasta Guardia
+wildboltstorm: Electormenta
+wildcharge: Voltio Cruel
+willowisp: Fuego Fatuo
+wingattack: Ataque Ala
+wish: Deseo
+withdraw: Refugio
+wonderroom: Zona Extraña
+woodhammer: Mazazo
+workup: Avivar
+worryseed: Abatidoras
+wrap: Constricción
+wringout: Estrujón
+xscissor: Tijera X
+yawn: Bostezo
+zapcannon: Electrocañón
+zenheadbutt: Cabezazo Zen
+zingzap: Electropunzada
+zippyzap: Pikaturbo
+catastropika: Pikavoltio Letal
+clangoroussoulblaze: Estruendo Implacable
+extremeevoboost: Novena Potencia
+genesissupernova: Supernova Original
+guardianofalola: Cólera del Guardián
+letssnuggleforever: Somanta Amistosa
+lightthatburnsthesky: Fotodestrucción Apocalíptica
+maliciousmoonsault: Hiperplancha Oscura
+maxairstream: Maxiciclón
+maxdarkness: Maxisombra
+maxflare: Maxignición
+maxflutterby: Maxinsecto
+maxgeyser: Maxichorro
+maxguard: Maxibarrera
+maxhailstorm: Maxihelada
+maxknuckle: Maxipuño
+maxlightning: Maxitormenta
+maxmindstorm: Maxionda
+maxooze: Maxiácido
+maxovergrowth: Maxiflora
+maxphantasm: Maxiespectro
+maxquake: Maxitemblor
+maxrockfall: Maxilito
+maxstarfall: Maxiestela
+maxsteelspike: Maximetal
+maxstrike: Maxiataque
+maxwyrmwind: Maxidraco
+menacingmoonrazemaelstrom: Deflagración Lunar
+oceanicoperetta: Sinfonía de la Diva Marina
+pulverizingpancake: Arrojo Intempestivo
+searingsunrazesmash: Embestida Solar
+sinisterarrowraid: Aluvión de Flechas Sombrías
+soulstealing7starstrike: Constelación Robaalmas
+splinteredstormshards: Tempestad Rocosa
+stokedsparksurfer: Surfeo Galvánico
+blazingtorque: Pirochoque
+burnup: Llama Final
+combattorque: Pugnachoque
+corrosivegas: Gas Corrosivo
+cut: Corte
+happyhour: Paga Extra
+holdback: Clemencia
+holdhands: Manos Juntas
+magicaltorque: Feerichoque
+noxioustorque: Ponzochoque
+powershift: Cambiapoder
+struggle: Forcejeo
+vcreate: V de Fuego
+wickedtorque: Ominochoque
+breakneckblitz: Carrera Arrolladora
+alloutpummeling: Ráfaga Demoledora
+supersonicskystrike: Picado Supersónico
+aciddownpour: Diluvio Corrosivo
+tectonicrage: Barrena Telúrica
+continentalcrush: Aplastamiento Gigalítico
+savagespinout: Guadaña Sedosa
+neverendingnightmare: Presa Espectral
+corkscrewcrash: Hélice Trepanadora
+infernooverdrive: Hecatombe Pírica
+hydrovortex: Hidrovórtice Abisal
+bloomdoom: Megatón Floral
+gigavolthavoc: Gigavoltio Destructor
+shatteredpsyche: Disruptor Psíquico
+subzeroslammer: Crioaliento Despiadado
+devastatingdrake: Dracoaliento Devastador
+blackholeeclipse: Agujero Negro Aniquilador
+twinkletackle: Arrumaco Sideral
+visegrip: Agarre
+gmaxvinelash: Gigalianas
+gmaxwildfire: Gigallamarada
+gmaxcannonade: Gigacañonazo
+gmaxbefuddle: Gigaestupor
+gmaxvoltcrash: Gigatronada
+gmaxgoldrush: Gigamonedas
+gmaxchistrike: Gigapuñición
+gmaxterror: Gigaaparición
+gmaxfoamburst: Gigaespuma
+gmaxresonance: Gigamelodía
+gmaxcuddle: Gigaternura
+gmaxreplenish: Gigarreciclaje
+gmaxmalodor: Gigapestilencia
+gmaxmeltdown: Gigafundido
+gmaxdrumsolo: Gigarredoble
+gmaxfireball: Gigaesfera Ígnea
+gmaxhydrosnipe: Gigadisparo
+gmaxwindrage: Gigahuracán
+gmaxgravitas: Gigabóveda
+gmaxstonesurge: Gigatrampa Rocas
+gmaxvolcalith: Gigarroca Ígnea
+gmaxtartness: Gigacorrosión
+gmaxsweetness: Gigaambrosía
+gmaxsandblast: Gigapolvareda
+gmaxstunshock: Gigadescarga
+gmaxcentiferno: Gigacienfuegos
+gmaxsmite: Gigacastigo
+gmaxsnooze: Gigasopor
+gmaxfinale: Gigacolofón
+gmaxsteelsurge: Gigatrampa Acero
+gmaxdepletion: Gigadesgaste
+gmaxoneblow: Gigagolpe Brusco
+gmaxrapidflow: Gigagolpe Fluido
+
+[nombres.item]
+abomasite: Abomasnowita
+absolite: Absolita
+absolitez: Absolita Z
+aerodactylite: Aerodactylita
+aggronite: Aggronita
+alakazite: Alakazamita
+altarianite: Altarianita
+ampharosite: Ampharosita
+audinite: Audinita
+banettite: Banettita
+barbaracite: Barbaraclita
+baxcalibrite: Baxcaliburita
+beedrillite: Beedrillita
+blastoisinite: Blastoisita
+blazikenite: Blazikenita
+blueorb: Prisma Azul
+cameruptite: Cameruptita
+chandelurite: Chandelurita
+charizarditex: Charizardita X
+charizarditey: Charizardita Y
+chesnaughtite: Chesnaughtita
+chimechite: Chimechita
+clefablite: Clefablita
+crabominite: Crabominablita
+darkranite: Darkrainita
+delphoxite: Delphoxita
+diancite: Diancita
+dragalgite: Dragalgita
+dragoninite: Dragonitita
+drampanite: Drampanita
+eelektrossite: Eelektrossita
+emboarite: Emboarita
+excadrite: Excadrillita
+falinksite: Falinksita
+feraligite: Feraligatrita
+floettite: Floettita
+froslassite: Froslassita
+galladite: Galladita
+garchompite: Garchompita
+garchompitez: Garchompita Z
+gardevoirite: Gardevoirita
+gengarite: Gengarita
+glalitite: Glalita
+glimmoranite: Glimmoranita
+golisopite: Golisopodita
+golurkite: Golurkita
+greninjite: Greninjanita
+gyaradosite: Gyaradosita
+hawluchanite: Hawluchanita
+heatranite: Heatranita
+heracronite: Heracrossita
+houndoominite: Houndoomita
+kangaskhanite: Kangaskhanita
+latiasite: Latiasita
+latiosite: Latiosita
+lopunnite: Lopunnita
+lucarionite: Lucarita
+lucarionitez: Lucarita Z
+magearnite: Magearnita
+malamarite: Malamarita
+manectite: Manectricita
+mawilite: Mawilita
+medichamite: Medichamita
+meganiumite: Meganiumita
+meowsticite: Meowsticita
+metagrossite: Metagrossita
+mewtwonitex: Mewtwoita X
+mewtwonitey: Mewtwoita Y
+pidgeotite: Pidgeotita
+pinsirite: Pinsirita
+pyroarite: Pyroarita
+raichunitex: Raichunita X
+raichunitey: Raichunita Y
+redorb: Prisma Rojo
+sablenite: Sableynita
+salamencite: Salamencita
+sceptilite: Sceptilita
+scizorite: Scizorita
+scolipite: Scolipedita
+scovillainite: Scovillainita
+scraftinite: Scraftita
+sharpedonite: Sharpedonita
+skarmorite: Skarmorita
+slowbronite: Slowbronita
+staraptite: Staraptorita
+starminite: Starmita
+steelixite: Steelixita
+swampertite: Swampertita
+tatsugirinite: Tatsugirita
+tyranitarite: Tyranitarita
+venusaurite: Venusaurita
+victreebelite: Victreebelita
+zeraorite: Zeraoranita
+griseouscore: Gran Griseosfera
+adamantcrystal: Gran Diamansfera
+lustrousglobe: Gran Lustresfera
+rustedsword: Espada Oxidada
+rustedshield: Escudo Oxidado
+prisonbottle: Vasija Castigo
+revealglass: Espejo Veraz
+wellspringmask: Máscara Fuente
+hearthflamemask: Máscara Horno
+cornerstonemask: Máscara Cimiento
+gracidea: Gracídea
+leftovers: Restos
+lifeorb: Vidasfera
+choiceband: Cinta Elección
+choicespecs: Gafas Elección
+choicescarf: Pañuelo Elección
+assaultvest: Chaleco Asalto
+focussash: Banda Aguante
+weaknesspolicy: Seguro Debilidad
+heavydutyboots: Botas Gruesas
+eviolite: Mineral Evol
+loadeddice: Dado Trucado
+boosterenergy: Energía Potenciadora
+shellbell: Cascabel Concha
+scopelens: Periscopio
+razorclaw: Garra Afilada
+focusband: Cinta Aguante
+kingsrock: Roca del Rey
+razorfang: Colmillo Agudo
+expertbelt: Cinta Experto
+muscleband: Cinta Fuerte
+wiseglasses: Gafas Especiales
+rockyhelmet: Casco Dentado
+airballoon: Globo Helio
+blacksludge: Lodo Negro
+lightclay: Refleluz
+whiteherb: Hierba Blanca
+mentalherb: Hierba Mental
+powerherb: Hierba Única
+mirrorherb: Hierba Copia
+redcard: Tarjeta Roja
+ejectbutton: Botón Escape
+ejectpack: Mochila Escape
+widelens: Lupa
+zoomlens: Telescopio
+metronome: Metrónomo
+protectivepads: Paracontacto
+safetygoggles: Gafa Protectora
+utilityumbrella: Parasol Multiuso
+clearamulet: Amuleto Puro
+covertcloak: Capa Furtiva
+punchingglove: Guante de Boxeo
+abilityshield: Escudo Habilidad
+throatspray: Espray Bucal
+quickclaw: Garra Rápida
+charcoal: Carbón
+mysticwater: Agua Mística
+miracleseed: Semilla Milagro
+magnet: Imán
+nevermeltice: Hielo Perpetuo
+blackbelt: Cinturón Negro
+poisonbarb: Flecha Venenosa
+softsand: Arena Fina
+sharpbeak: Pico Afilado
+twistedspoon: Cuchara Torcida
+silverpowder: Polvo Plata
+hardstone: Piedra Dura
+spelltag: Hechizo
+dragonfang: Colmillo de Dragón
+blackglasses: Gafas de Sol
+metalcoat: Revest. Metálico
+silkscarf: Pañuelo de Seda
+fairyfeather: Pluma Feérica
+damprock: Roca Lluvia
+heatrock: Roca Calor
+smoothrock: Roca Suave
+icyrock: Roca Helada
+terrainextender: Cubresuelos
+bigroot: Raíz Grande
+bindingband: Banda Atadura
+gripclaw: Garra Garfio
+shedshell: Muda Concha
+roomservice: Servicio Raro
+adrenalineorb: Nerviosfera
+absorbbulb: Tubérculo
+cellbattery: Pila
+luminousmoss: Musgo Brillante
+snowball: Bola de Nieve
+blunderpolicy: Seguro Fallo
+toxicorb: Toxisfera
+flameorb: Llamasfera
+laggingtail: Cola Plúmbea
+ironball: Bola Férrea
+stickybarb: Toxiestrella
+sitrusberry: Baya Zidra
+oranberry: Baya Aranja
+lumberry: Baya Ziuela
+cheriberry: Baya Zreza
+chestoberry: Baya Atania
+pechaberry: Baya Meloc
+rawstberry: Baya Safre
+aspearberry: Baya Perasi
+persimberry: Baya Caquic
+figyberry: Baya Higog
+wikiberry: Baya Wiki
+magoberry: Baya Ango
+aguavberry: Baya Guaya
+iapapaberry: Baya Pabaya
+liechiberry: Baya Lichi
+ganlonberry: Baya Gonlan
+salacberry: Baya Aslac
+petayaberry: Baya Yapati
+apicotberry: Baya Aricoc
+lansatberry: Baya Zonlan
+starfberry: Baya Arabol
+micleberry: Baya Lagro
+custapberry: Baya Chiri
+jabocaberry: Baya Jaboca
+rowapberry: Baya Magua
+keeberry: Baya Biglia
+marangaberry: Baya Maranga
+enigmaberry: Baya Enigma
+occaberry: Baya Caoca
+passhoberry: Baya Pasio
+wacanberry: Baya Gualot
+rindoberry: Baya Tamar
+yacheberry: Baya Rimoya
+chopleberry: Baya Pomaro
+kebiaberry: Baya Kebia
+shucaberry: Baya Acardo
+cobaberry: Baya Kouba
+payapaberry: Baya Payapa
+tangaberry: Baya Yecana
+chartiberry: Baya Alcho
+kasibberry: Baya Drasi
+habanberry: Baya Anjiro
+colburberry: Baya Dillo
+babiriberry: Baya Baribá
+chilanberry: Baya Chilan
+roseliberry: Baya Hibis
+leppaberry: Baya Zanama
+bugmemory: Disco Bicho
+burndrive: PiroROM
+chilldrive: CrioROM
+darkmemory: Disco Siniestro
+dousedrive: HidroROM
+dracoplate: Tabla Draco
+dragonmemory: Disco Dragón
+dreadplate: Tabla Oscura
+earthplate: Tabla Terrax
+electricmemory: Disco Eléctrico
+fairymemory: Disco Hada
+fightingmemory: Disco Lucha
+firememory: Disco Fuego
+fistplate: Tabla Fuerte
+flameplate: Tabla Llama
+flyingmemory: Disco Volador
+ghostmemory: Disco Fantasma
+grassmemory: Disco Planta
+groundmemory: Disco Tierra
+icememory: Disco Hielo
+icicleplate: Tabla Helada
+insectplate: Tabla Bicho
+ironplate: Tabla Acero
+meadowplate: Tabla Pradal
+mindplate: Tabla Mental
+pixieplate: Tabla Duende
+poisonmemory: Disco Veneno
+psychicmemory: Disco Psíquico
+rockmemory: Disco Roca
+shockdrive: FulgoROM
+skyplate: Tabla Cielo
+splashplate: Tabla Linfa
+spookyplate: Tabla Terror
+steelmemory: Disco Acero
+stoneplate: Tabla Pétrea
+toxicplate: Tabla Tóxica
+watermemory: Disco Agua
+zapplate: Tabla Trueno
+tera-orb: Orbe Teracristal
+z-ring: Pulsera Z
+dynamax-band: Maximuñequera
+firestone: Piedra Fuego
+waterstone: Piedra Agua
+thunderstone: Piedra Trueno
+leafstone: Piedra Hoja
+moonstone: Piedra Lunar
+sunstone: Piedra Solar
+shinystone: Piedra Día
+duskstone: Piedra Noche
+dawnstone: Piedra Alba
+icestone: Piedra Hielo
+normaliumz: Normastal Z
+firiumz: Pirostal Z
+wateriumz: Hidrostal Z
+electriumz: Electrostal Z
+grassiumz: Fitostal Z
+iciumz: Criostal Z
+fightiniumz: Lizastal Z
+poisoniumz: Toxistal Z
+groundiumz: Geostal Z
+flyiniumz: Aerostal Z
+psychiumz: Psicostal Z
+buginiumz: Insectostal Z
+rockiumz: Litostal Z
+ghostiumz: Espectrostal Z
+dragoniumz: Dracostal Z
+darkiniumz: Nictostal Z
+steeliumz: Metalostal Z
+fairiumz: Feeristal Z
+pikaniumz: Pikastal Z
+decidiumz: Dueyestal Z
+inciniumz: Incinostal Z
+primariumz: Primastal Z
+tapuniumz: Tapistal Z
+marshadiumz: Marshastal Z
+aloraichiumz: Alo-Raistal Z
+snorliumz: Snorlastal Z
+eeviumz: Eeveestal Z
+mewniumz: Mewstal Z
+pikashuniumz: Ash-Pikastal Z
+solganiumz: Solgaleostal Z
+lunaliumz: Lunalastal Z
+ultranecroziumz: Ultranecrostal Z
+mimikiumz: Mimikyustal Z
+lycaniumz: Lycanrostal Z
+kommoniumz: Kommostal Z
+reinsofunityglastrier: Riendas Unión (Glastrier)
+reinsofunityspectrier: Riendas Unión (Spectrier)
+nsolarizer: Necrosol
+nlunarizer: Necroluna
+dnasplicerszekrom: Punta ADN (Zekrom)
+dnasplicersreshiram: Punta ADN (Reshiram)
+meteoriteattack: Meteorito (Ataque)
+meteoritedefense: Meteorito (Defensa)
+meteoritespeed: Meteorito (Velocidad)
+rotomcatalogheat: Catálogo Rotom (Calor)
+rotomcatalogwash: Catálogo Rotom (Lavado)
+rotomcatalogfrost: Catálogo Rotom (Frío)
+rotomcatalogfan: Catálogo Rotom (Ventilador)
+rotomcatalogmow: Catálogo Rotom (Corte)
+youth-candy: Caramelo Juventud
+
+[nombres.ability]
+adaptability: Adaptable
+aerilate: Piel Celeste
+aftermath: Detonación
+airlock: Bucle Aire
+analytic: Cálculo Final
+angerpoint: Irascible
+angershell: Coraza Ira
+anticipation: Anticipación
+arenatrap: Trampa Arena
+armortail: Cola Armadura
+aromaveil: Velo Aroma
+asoneglastrier: Unidad Ecuestre
+asonespectrier: Unidad Ecuestre
+aurabreak: Rompeaura
+baddreams: Mal Sueño
+ballfetch: Recogebolas
+battery: Batería
+battlearmor: Armadura Batalla
+battlebond: Fuerte Afecto
+beadsofruin: Abalorio Debacle
+beastboost: Ultraimpulso
+berserk: Cólera
+bigpecks: Sacapecho
+blaze: Mar Llamas
+bulletproof: Antibalas
+cheekpouch: Carrillo
+chillingneigh: Relincho Blanco
+chlorophyll: Clorofila
+clearbody: Cuerpo Puro
+cloudnine: Aclimatación
+colorchange: Cambio Color
+comatose: Letargo Perenne
+commander: Comandar
+competitive: Tenacidad
+compoundeyes: Ojo Compuesto
+contrary: Respondón
+corrosion: Corrosión
+costar: Unísono
+cottondown: Pelusa
+cudchew: Rumia
+curiousmedicine: Medicina Extraña
+cursedbody: Cuerpo Maldito
+cutecharm: Gran Encanto
+damp: Humedad
+dancer: Pareja de Baile
+darkaura: Aura Oscura
+dauntlessshield: Escudo Recio
+dazzling: Cuerpo Vívido
+defeatist: Flaqueza
+defiant: Competitivo
+deltastream: Ráfaga Delta
+desolateland: Tierra del Ocaso
+disguise: Disfraz
+download: Descarga
+dragonize: Piel Dragontina
+dragonsmaw: Mandíbula Dragón
+drizzle: Llovizna
+drought: Sequía
+dryskin: Piel Seca
+earlybird: Madrugar
+eartheater: Geofagia
+eelevate: Impulso Anguila
+effectspore: Efecto Espora
+electricsurge: Electrogénesis
+electromorphosis: Dinamo
+embodyaspectcornerstone: Evocarrecuerdos
+embodyaspecthearthflame: Evocarrecuerdos
+embodyaspectteal: Evocarrecuerdos
+embodyaspectwellspring: Evocarrecuerdos
+emergencyexit: Retirada
+fairyaura: Aura Feérica
+filter: Filtro
+firemane: Crin de Fuego
+flamebody: Cuerpo Llama
+flareboost: Ímpetu Ardiente
+flashfire: Absorbe Fuego
+flowergift: Don Floral
+flowerveil: Velo Flor
+fluffy: Peluche
+forecast: Predicción
+forewarn: Alerta
+friendguard: Compiescolta
+frisk: Cacheo
+fullmetalbody: Guardia Metálica
+furcoat: Pelaje Recio
+galewings: Alas Vendaval
+galvanize: Piel Eléctrica
+gluttony: Gula
+goodasgold: Cuerpo Áureo
+gooey: Baba
+gorillatactics: Monotema
+grasspelt: Manto Frondoso
+grassysurge: Herbogénesis
+grimneigh: Relincho Negro
+guarddog: Perro Guardián
+gulpmissile: Tragamisil
+guts: Agallas
+hadronengine: Motor Hadrónico
+harvest: Cosecha
+healer: Alma Cura
+heatproof: Ignífugo
+heavymetal: Metal Pesado
+honeygather: Recogemiel
+hospitality: Hospitalidad
+hugepower: Potencia
+hungerswitch: Mutapetito
+hustle: Entusiasmo
+hydration: Hidratación
+hypercutter: Corte Fuerte
+icebody: Gélido
+iceface: Cara de Hielo
+icescales: Escama de Hielo
+illuminate: Iluminación
+illusion: Ilusión
+immunity: Inmunidad
+imposter: Impostor
+infiltrator: Allanamiento
+innardsout: Revés
+innerfocus: Fuerza Mental
+insomnia: Insomnio
+intimidate: Intimidación
+intrepidsword: Espada Indómita
+ironbarbs: Punta Acero
+ironfist: Puño Férreo
+justified: Justiciero
+keeneye: Vista Lince
+klutz: Zoquete
+leafguard: Defensa Hoja
+levitate: Levitación
+libero: Líbero
+lightmetal: Metal Liviano
+lightningrod: Pararrayos
+limber: Flexibilidad
+lingeringaroma: Olor Persistente
+liquidooze: Lodo Líquido
+liquidvoice: Voz Fluida
+longreach: Remoto
+magicbounce: Espejo Mágico
+magicguard: Muro Mágico
+magician: Prestidigitador
+magmaarmor: Escudo Magma
+magnetpull: Imán
+marvelscale: Escama Especial
+megalauncher: Megadisparador
+megasol: Megasolar
+merciless: Ensañamiento
+mimicry: Mimetismo
+mindseye: Ojo Mental
+minus: Menos
+mirrorarmor: Coraza Reflejo
+mistysurge: Nebulogénesis
+moldbreaker: Rompemoldes
+moody: Veleta
+motordrive: Electromotor
+moxie: Autoestima
+multiscale: Multiescamas
+multitype: Multitipo
+mummy: Momia
+myceliummight: Poder Fúngico
+naturalcure: Cura Natural
+neuroforce: Fuerza Cerebral
+neutralizinggas: Gas Reactivo
+noguard: Indefenso
+normalize: Normalidad
+oblivious: Despiste
+opportunist: Oportunista
+orichalcumpulse: Latido Oricalco
+overcoat: Funda
+overgrow: Espesura
+owntempo: Ritmo Propio
+parentalbond: Amor Filial
+pastelveil: Velo Pastel
+perishbody: Cuerpo Mortal
+pickpocket: Hurto
+pickup: Recogida
+piercingdrill: Turbotaladro
+pixilate: Piel Feérica
+plus: Más
+poisonheal: Antídoto
+poisonpoint: Punto Tóxico
+poisonpuppeteer: Títere Tóxico
+poisontouch: Toque Tóxico
+powerconstruct: Agrupamiento
+powerofalchemy: Reacción Química
+powerspot: Fuente Energía
+prankster: Bromista
+pressure: Presión
+primordialsea: Mar del Albor
+prismarmor: Armadura Prisma
+propellertail: Hélice Caudal
+protean: Mutatipo
+protosynthesis: Paleosíntesis
+psychicsurge: Psicogénesis
+punkrock: Punk Rock
+purepower: Energía Pura
+purifyingsalt: Sal Purificadora
+quarkdrive: Carga Cuark
+queenlymajesty: Regia Presencia
+quickdraw: Mano Rápida
+quickfeet: Pies Rápidos
+raindish: Cura Lluvia
+rattled: Cobardía
+receiver: Receptor
+reckless: Audaz
+refrigerate: Piel Helada
+regenerator: Regeneración
+ripen: Maduración
+rivalry: Rivalidad
+rkssystem: Sistema Alfa
+rockhead: Cabeza Roca
+rockypayload: Transportarrocas
+roughskin: Piel Tosca
+runaway: Fuga
+sandforce: Poder Arena
+sandrush: Ímpetu Arena
+sandspit: Expulsarena
+sandstream: Chorro Arena
+sandveil: Velo Arena
+sapsipper: Herbívoro
+schooling: Banco
+scrappy: Intrépido
+screencleaner: Antibarrera
+seedsower: Disemillar
+serenegrace: Dicha
+shadowshield: Guardia Espectro
+shadowtag: Sombra Trampa
+sharpness: Cortante
+shedskin: Mudar
+sheerforce: Potencia Bruta
+shellarmor: Caparazón
+shielddust: Polvo Escudo
+shieldsdown: Escudo Limitado
+simple: Simple
+skilllink: Encadenado
+slowstart: Inicio Lento
+slushrush: Quitanieves
+sniper: Francotirador
+snowcloak: Manto Níveo
+snowwarning: Nevada
+solarpower: Poder Solar
+solidrock: Roca Sólida
+soulheart: Coránima
+soundproof: Insonorizar
+speedboost: Impulso
+spicyspray: Salpicante
+stakeout: Vigilante
+stall: Rezagado
+stalwart: Acérrimo
+stamina: Firmeza
+stancechange: Cambio Táctico
+static: Electricidad Estática
+steadfast: Impasible
+steamengine: Combustible
+steelworker: Acero Templado
+steelyspirit: Alma Acerada
+stench: Hedor
+stickyhold: Viscosidad
+stormdrain: Colector
+strongjaw: Mandíbula Fuerte
+sturdy: Robustez
+suctioncups: Ventosas
+superluck: Afortunado
+supersweetsyrup: Néctar Dulce
+supremeoverlord: General Supremo
+surgesurfer: Cola Surf
+swarm: Enjambre
+sweetveil: Velo Dulce
+swiftswim: Nado Rápido
+swordofruin: Espada Debacle
+symbiosis: Simbiosis
+synchronize: Sincronía
+tabletsofruin: Tablilla Debacle
+tangledfeet: Tumbos
+tanglinghair: Rizos Rebeldes
+technician: Experto
+telepathy: Telepatía
+teraformzero: Teraformación 0
+terashell: Teracaparazón
+terashift: Teracambio
+teravolt: Terravoltaje
+thermalexchange: Termoconversión
+thickfat: Sebo
+tintedlens: Cromolente
+torrent: Torrente
+toughclaws: Garra Dura
+toxicboost: Ímpetu Tóxico
+toxicchain: Cadena Tóxica
+toxicdebris: Capa Tóxica
+trace: Calco
+transistor: Transistor
+triage: Primer Auxilio
+truant: Ausente
+turboblaze: Turbollama
+unaware: Ignorante
+unburden: Liviano
+unnerve: Nerviosismo
+unseenfist: Puño Invisible
+vesselofruin: Caldero Debacle
+victorystar: Tinovictoria
+vitalspirit: Espíritu Vital
+voltabsorb: Absorbe Electricidad
+wanderingspirit: Alma Errante
+waterabsorb: Absorbe Agua
+waterbubble: Pompa
+watercompaction: Hidrorrefuerzo
+waterveil: Velo Agua
+weakarmor: Armadura Frágil
+wellbakedbody: Cuerpo Horneado
+whitesmoke: Humo Blanco
+wimpout: Huida
+windpower: Energía Eólica
+windrider: Surcavientos
+wonderguard: Superguarda
+wonderskin: Piel Milagro
+zenmode: Modo Daruma
+zerotohero: Cambio Heroico
+
+[nombres.moveDesc]
+absorb: El usuario recupera el 50 % del daño causado.
+accelerock: Suele golpear primero.
+acid: 10 % de bajar 1 nivel la Def. Esp. de los rivales.
+acidarmor: Sube 2 niveles la Defensa del usuario.
+acidspray: 100 % de bajar 2 niveles la Def. Esp. del objetivo.
+acrobatics: Pega el doble si el usuario no lleva objeto.
+acupressure: Sube 2 niveles una característica al azar del usuario o de un aliado.
+aerialace: No puede fallar.
+aeroblast: Suele ser un golpe crítico.
+afteryou: El objetivo actúa justo después del usuario.
+agility: Sube 2 niveles la Velocidad del usuario.
+aircutter: Suele ser un golpe crítico. Golpea a los rivales adyacentes.
+airslash: 30 % de amedrentar al objetivo.
+alluringvoice: 100 % de confundir al objetivo si ha subido alguna característica este turno.
+allyswitch: El usuario y su aliado se cambian de sitio; si se repite, puede fallar.
+amnesia: Sube 2 niveles la Def. Esp. del usuario.
+anchorshot: El objetivo no puede retirarse.
+ancientpower: 10 % de subir 1 nivel todas las características (salvo Precisión y Evasión).
+appleacid: 100 % de bajar 1 nivel la Def. Esp. del objetivo.
+aquacutter: Suele ser un golpe crítico.
+aquajet: Suele golpear primero.
+aquaring: El usuario recupera 1/16 de sus PS máximos cada turno.
+aquastep: 100 % de subir 1 nivel la Velocidad del usuario.
+aquatail: Sin efecto adicional.
+armorcannon: Baja 1 nivel la Defensa y la Def. Esp. del usuario.
+armthrust: Golpea de 2 a 5 veces en un turno.
+aromatherapy: Cura los problemas de estado de todo el equipo.
+aromaticmist: Sube 1 nivel la Def. Esp. de un aliado.
+assist: Usa al azar un movimiento de un compañero de equipo.
+assurance: Pega el doble si el objetivo ya ha recibido daño este turno.
+astonish: 30 % de amedrentar al objetivo.
+astralbarrage: Sin efecto adicional. Golpea a los rivales adyacentes.
+attackorder: Suele ser un golpe crítico.
+attract: Enamora al objetivo si es del sexo opuesto.
+aurasphere: No puede fallar.
+aurawheel: Morpeko: Eléctrico, o Siniestro en Forma Voraz; 100 % de +1 Velocidad.
+aurorabeam: 10 % de bajar 1 nivel el Ataque del objetivo.
+auroraveil: Durante 5 turnos los aliados reciben la mitad de daño. Solo si nieva.
+autotomize: Sube 2 niveles la Velocidad del usuario, que pierde 100 kg.
+avalanche: Pega el doble si el objetivo ha dañado al usuario este turno.
+axekick: 30 % de confundir. Si falla, el usuario pierde el 50 % de sus PS máximos.
+babydolleyes: Baja 1 nivel el Ataque del objetivo.
+banefulbunker: Protege de los movimientos. Si hay contacto: envenena.
+barbbarrage: 50 % de envenenar. Pega el doble si el objetivo ya está envenenado.
+barrage: Golpea de 2 a 5 veces en un turno.
+barrier: Sube 2 niveles la Defensa del usuario.
+batonpass: El usuario se retira y pasa sus cambios de características y demás efectos.
+beakblast: Quema a quien haga contacto con el usuario antes de que actúe.
+beatup: Todos los compañeros sanos ayudan a golpear al objetivo.
+behemothbash: Sin efecto adicional.
+behemothblade: Sin efecto adicional.
+belch: No se puede elegir hasta que el usuario se coma una baya.
+bellydrum: El usuario pierde el 50 % de sus PS máximos. Sube el Ataque al máximo.
+bestow: El usuario da al objetivo el objeto que lleva.
+bide: Espera 2 turnos y devuelve el doble del daño recibido.
+bind: Atrapa y daña al objetivo durante 4 o 5 turnos.
+bite: 30 % de amedrentar al objetivo.
+bitterblade: El usuario recupera el 50 % del daño causado.
+bittermalice: 100 % de bajar 1 nivel el Ataque del objetivo.
+blastburn: El usuario no puede moverse en el turno siguiente.
+blazekick: Suele ser un golpe crítico. 10 % de quemar.
+bleakwindstorm: 30 % de bajar 1 nivel la Velocidad de los rivales. No falla si llueve.
+blizzard: 10 % de congelar a los rivales. No falla si nieva.
+block: El objetivo no puede retirarse.
+bloodmoon: No se puede usar dos turnos seguidos.
+blueflare: 20 % de quemar al objetivo.
+bodypress: El daño se calcula con la Defensa del usuario en lugar del Ataque.
+bodyslam: 30 % de paralizar al objetivo.
+boltbeak: Pega el doble si el usuario actúa antes que el objetivo.
+boltstrike: 20 % de paralizar al objetivo.
+boneclub: 10 % de amedrentar al objetivo.
+bonemerang: Golpea 2 veces en un turno.
+bonerush: Golpea de 2 a 5 veces en un turno.
+boomburst: Sin efecto adicional. Golpea a los Pokémon adyacentes.
+bounce: Bota en el turno 1 y golpea en el 2. 30 % de paralizar.
+branchpoke: Sin efecto adicional.
+bravebird: El usuario recibe el 33 % del daño causado.
+breakingswipe: 100 % de bajar 1 nivel el Ataque de los rivales.
+brickbreak: Rompe las pantallas, salvo que el objetivo sea inmune.
+brine: Pega el doble si al objetivo le queda el 50 % de los PS o menos.
+brutalswing: Sin efecto adicional. Golpea a los Pokémon adyacentes.
+bubble: 10 % de bajar 1 nivel la Velocidad de los rivales.
+bubblebeam: 10 % de bajar 1 nivel la Velocidad del objetivo.
+bugbite: El usuario roba la baya del objetivo y se la come.
+bugbuzz: 10 % de bajar 1 nivel la Def. Esp. del objetivo.
+bulkup: Sube 1 nivel el Ataque y la Defensa del usuario.
+bulldoze: 100 % de bajar 1 nivel la Velocidad de los adyacentes.
+bulletpunch: Suele golpear primero.
+bulletseed: Golpea de 2 a 5 veces en un turno.
+burningbulwark: Protege de los ataques. Si hay contacto: quema.
+burningjealousy: 100 % de quemar al objetivo si ha subido alguna característica este turno.
+calmmind: Sube 1 nivel el At. Esp. y la Def. Esp. del usuario.
+camouflage: Cambia el tipo del usuario según el campo (normalmente, Normal).
+captivate: Baja 2 niveles el At. Esp. de los rivales del sexo opuesto.
+ceaselessedge: Coloca una capa de Púas en el lado rival.
+celebrate: No sirve en competición.
+charge: +1 Def. Esp.; su próximo movimiento Eléctrico pega el doble.
+chargebeam: 70 % de subir 1 nivel el At. Esp. del usuario.
+charm: Baja 2 niveles el Ataque del objetivo.
+chatter: 100 % de confundir al objetivo.
+chillingwater: 100 % de bajar 1 nivel el Ataque del objetivo.
+chillyreception: Hace nevar. El usuario se retira.
+chipaway: Ignora los cambios de características del objetivo.
+chloroblast: El usuario pierde el 50 % de sus PS máximos.
+circlethrow: Obliga al objetivo a cambiarse por un compañero al azar.
+clamp: Atrapa y daña al objetivo durante 4 o 5 turnos.
+clangingscales: Baja 1 nivel la Defensa del usuario.
+clangoroussoul: El usuario pierde el 33 % de sus PS máximos. +1 a todas las características.
+clearsmog: Pone a 0 los cambios de características del objetivo.
+closecombat: Baja 1 nivel la Defensa y la Def. Esp. del usuario.
+coaching: Sube 1 nivel el Ataque y la Defensa de un aliado.
+coil: Sube 1 nivel el Ataque, la Defensa y la Precisión del usuario.
+collisioncourse: Hace x1,33 de daño si es muy eficaz.
+cometpunch: Golpea de 2 a 5 veces en un turno.
+comeuppance: Si recibe un ataque, devuelve x1,5 del daño.
+confide: Baja 1 nivel el At. Esp. del objetivo.
+confuseray: Confunde al objetivo.
+confusion: 10 % de confundir al objetivo.
+constrict: 10 % de bajar 1 nivel la Velocidad del objetivo.
+conversion: El usuario toma el tipo de su primer movimiento.
+conversion2: El usuario toma un tipo que resiste el último movimiento del objetivo.
+copycat: Usa el último movimiento usado en el combate.
+coreenforcer: Anula la habilidad de los rivales que hayan actuado antes.
+cosmicpower: Sube 1 nivel la Defensa y la Def. Esp. del usuario.
+cottonguard: Sube 3 niveles la Defensa del usuario.
+cottonspore: Baja 2 niveles la Velocidad del objetivo.
+counter: Si recibe un ataque físico, devuelve el doble del daño.
+courtchange: Intercambia los efectos de campo de los dos lados.
+covet: Si el usuario no lleva objeto, roba el del objetivo.
+crabhammer: Suele ser un golpe crítico.
+craftyshield: Protege a los aliados de los movimientos de estado este turno.
+crosschop: Suele ser un golpe crítico.
+crosspoison: Suele ser un golpe crítico. 10 % de envenenar.
+crunch: 20 % de bajar 1 nivel la Defensa del objetivo.
+crushclaw: 50 % de bajar 1 nivel la Defensa del objetivo.
+crushgrip: Pega más cuantos más PS le queden al objetivo.
+curse: Si es Fantasma, maldice; si no, -1 Velocidad, +1 Ataque y +1 Defensa.
+darkestlariat: Ignora los cambios de características del objetivo.
+darkpulse: 20 % de amedrentar al objetivo.
+darkvoid: Darkrai: duerme a los rivales.
+dazzlinggleam: Sin efecto adicional. Golpea a los rivales adyacentes.
+decorate: Sube 2 niveles el Ataque y el At. Esp. del objetivo.
+defendorder: Sube 1 nivel la Defensa y la Def. Esp. del usuario.
+defensecurl: Sube 1 nivel la Defensa del usuario.
+defog: -1 Evasión; elimina trampas y campos de ambos lados.
+destinybond: Si un rival debilita al usuario, él también se debilita.
+detect: Ningún movimiento afecta al usuario este turno.
+diamondstorm: 50 % de subir 2 niveles la Defensa del usuario.
+dig: Se mete bajo tierra en el turno 1 y golpea en el 2.
+direclaw: 50 % de dormir, envenenar o paralizar al objetivo.
+disable: Durante 4 turnos anula el último movimiento del objetivo.
+disarmingvoice: No puede fallar. Golpea a los rivales.
+discharge: 30 % de paralizar a los Pokémon adyacentes.
+dive: Se sumerge en el turno 1 y golpea en el 2.
+dizzypunch: 20 % de confundir al objetivo.
+doodle: El usuario y su aliado toman la habilidad del objetivo.
+doomdesire: Golpea dos turnos después de usarlo.
+doubleedge: El usuario recibe el 33 % del daño causado.
+doublehit: Golpea 2 veces en un turno.
+doubleironbash: Golpea 2 veces. 30 % de amedrentar al objetivo.
+doublekick: Golpea 2 veces en un turno.
+doubleshock: El usuario pierde su tipo Eléctrico; tiene que ser Eléctrico.
+doubleslap: Golpea de 2 a 5 veces en un turno.
+doubleteam: Sube 1 nivel la Evasión del usuario.
+dracometeor: Baja 2 niveles el At. Esp. del usuario.
+dragonascent: Baja 1 nivel la Defensa y la Def. Esp. del usuario.
+dragonbreath: 30 % de paralizar al objetivo.
+dragoncheer: Aliado: +1 al índice de críticos, o +2 si es de tipo Dragón.
+dragonclaw: Sin efecto adicional.
+dragondance: Sube 1 nivel el Ataque y la Velocidad del usuario.
+dragondarts: Golpea 2 veces. En dobles intenta dar una vez a cada rival.
+dragonenergy: Pega menos cuantos menos PS tenga el usuario. Golpea a los rivales.
+dragonhammer: Sin efecto adicional.
+dragonpulse: Sin efecto adicional.
+dragonrage: Quita 40 PS al objetivo.
+dragonrush: 20 % de amedrentar al objetivo.
+dragontail: Obliga al objetivo a cambiarse por un compañero al azar.
+drainingkiss: El usuario recupera el 75 % del daño causado.
+drainpunch: El usuario recupera el 50 % del daño causado.
+dreameater: El usuario recupera 1/2 del daño causado. Solo contra dormidos.
+drillpeck: Sin efecto adicional.
+drillrun: Suele ser un golpe crítico.
+drumbeating: 100 % de bajar 1 nivel la Velocidad del objetivo.
+dualchop: Golpea 2 veces en un turno.
+dualwingbeat: Golpea 2 veces en un turno.
+dynamaxcannon: Sin efecto adicional.
+dynamicpunch: 100 % de confundir al objetivo.
+earthpower: 10 % de bajar 1 nivel la Def. Esp. del objetivo.
+earthquake: Golpea a los adyacentes. Doble de daño a quien use Excavar.
+echoedvoice: Pega más si se usa en turnos seguidos.
+eerieimpulse: Baja 2 niveles el At. Esp. del objetivo.
+eeriespell: Quita 3 PP al último movimiento del objetivo.
+eggbomb: Sin efecto adicional.
+electricterrain: 5 turnos. En el suelo: Eléctrico pega más y nadie se duerme.
+electrify: El movimiento del objetivo pasa a ser Eléctrico este turno.
+electroball: Pega más cuanto más rápido sea el usuario que el objetivo.
+electrodrift: Hace x1,33 de daño si es muy eficaz.
+electroshot: Sube 1 nivel el At. Esp. y golpea en el turno 2. Con lluvia no se carga.
+electroweb: 100 % de bajar 1 nivel la Velocidad de los rivales.
+embargo: Durante 5 turnos el objeto del objetivo no tiene efecto.
+ember: 10 % de quemar al objetivo.
+encore: El objetivo repite su último movimiento en sus 3 próximos turnos.
+endeavor: Deja los PS del objetivo igual que los del usuario.
+endure: Este turno el usuario aguanta los ataques con al menos 1 PS.
+energyball: 10 % de bajar 1 nivel la Def. Esp. del objetivo.
+entrainment: La habilidad del objetivo pasa a ser la del usuario.
+eruption: Pega menos cuantos menos PS tenga el usuario. Golpea a los rivales.
+esperwing: 100 % de subir 1 nivel la Velocidad del usuario. Muchos críticos.
+eternabeam: El usuario no puede moverse en el turno siguiente.
+expandingforce: En campo psíquico pega x1,5 y golpea a los rivales.
+explosion: Golpea a los adyacentes. El usuario se debilita.
+extrasensory: 10 % de amedrentar al objetivo.
+extremespeed: Casi siempre golpea primero.
+facade: Pega el doble si el usuario está quemado, envenenado o paralizado.
+fairylock: Nadie puede retirarse en el turno siguiente.
+fairywind: Sin efecto adicional.
+fakeout: Golpea primero. Solo en el primer turno. 100 % de amedrentar.
+faketears: Baja 2 niveles la Def. Esp. del objetivo.
+falsesurrender: No puede fallar.
+falseswipe: Siempre deja al objetivo con al menos 1 PS.
+featherdance: Baja 2 niveles el Ataque del objetivo.
+feint: Anula Detección, Protección, Anticipo y Vasta Guardia.
+feintattack: No puede fallar.
+fellstinger: Sube 3 niveles el Ataque del usuario si debilita al objetivo.
+ficklebeam: 30 % de que la potencia sea el doble.
+fierydance: 50 % de subir 1 nivel el At. Esp. del usuario.
+fierywrath: 20 % de amedrentar a los rivales.
+filletaway: +2 Ataque, At. Esp. y Velocidad a cambio de 1/2 de los PS máximos.
+finalgambit: Quita tantos PS como tenga el usuario, que se debilita.
+fireblast: 10 % de quemar al objetivo.
+firefang: 10 % de quemar. 10 % de amedrentar.
+firelash: 100 % de bajar 1 nivel la Defensa del objetivo.
+firepledge: Tiene un efecto adicional si se combina con Voto Planta o Voto Agua.
+firepunch: 10 % de quemar al objetivo.
+firespin: Atrapa y daña al objetivo durante 4 o 5 turnos.
+firstimpression: Casi siempre golpea primero. Solo en el primer turno.
+fishiousrend: Pega el doble si el usuario actúa antes que el objetivo.
+fissure: Debilita al objetivo de un golpe.
+flail: Pega más cuantos menos PS le queden al usuario.
+flameburst: También daña a los Pokémon que estén junto al objetivo.
+flamecharge: 100 % de subir 1 nivel la Velocidad del usuario.
+flamethrower: 10 % de quemar al objetivo.
+flamewheel: 10 % de quemar al objetivo. Descongela al usuario.
+flareblitz: El usuario recibe el 33 % del daño causado. 10 % de quemar. Lo descongela.
+flash: Baja 1 nivel la Precisión del objetivo.
+flashcannon: 10 % de bajar 1 nivel la Def. Esp. del objetivo.
+flatter: Sube 1 nivel el At. Esp. del objetivo y lo confunde.
+fleurcannon: Baja 2 niveles el At. Esp. del usuario.
+fling: Lanza al objetivo el objeto que lleva. La potencia depende del objeto.
+flipturn: El usuario se retira tras dañar al objetivo.
+floatyfall: 30 % de amedrentar al objetivo.
+floralhealing: El objetivo recupera el 50 % de sus PS máximos.
+flowershield: Sube 1 nivel la Defensa de todos los tipo Planta en combate.
+flowertrick: Siempre es un golpe crítico y no puede fallar.
+fly: Echa a volar en el turno 1 y golpea en el 2.
+flyingpress: Su eficacia también cuenta como tipo Volador.
+focusblast: 10 % de bajar 1 nivel la Def. Esp. del objetivo.
+focusenergy: Sube 2 niveles el índice de críticos del usuario.
+focuspunch: Falla si el usuario recibe daño antes de golpear.
+followme: Este turno los movimientos de los rivales van al usuario.
+forcepalm: 30 % de paralizar al objetivo.
+foresight: Lucha y Normal alcanzan a Fantasma. Ignora la Evasión.
+forestscurse: Añade el tipo Planta al objetivo.
+foulplay: El daño se calcula con el Ataque del objetivo.
+freezedry: 10 % de congelar. Muy eficaz contra Agua.
+freezeshock: Se carga en el turno 1 y golpea en el 2. 30 % de paralizar.
+freezingglare: 10 % de congelar al objetivo.
+frenzyplant: El usuario no puede moverse en el turno siguiente.
+frostbreath: Siempre es un golpe crítico.
+frustration: Potencia 102 con la amistad al mínimo.
+furyattack: Golpea de 2 a 5 veces en un turno.
+furycutter: La potencia se dobla con cada golpe, hasta 160.
+furyswipes: Golpea de 2 a 5 veces en un turno.
+fusionbolt: Pega el doble si se usa tras Llama Fusión este turno.
+fusionflare: Pega el doble si se usa tras Rayo Fusión este turno.
+futuresight: Golpea dos turnos después de usarlo.
+gastroacid: Anula la habilidad del objetivo.
+geargrind: Golpea 2 veces en un turno.
+gearup: Sube 1 nivel Ataque y At. Esp. de los aliados con Más o Menos.
+geomancy: Se carga y en el turno 2 sube 2 niveles At. Esp., Def. Esp. y Velocidad.
+gigadrain: El usuario recupera el 50 % del daño causado.
+gigaimpact: El usuario no puede moverse en el turno siguiente.
+gigatonhammer: No se puede usar dos turnos seguidos.
+glaciallance: Sin efecto adicional. Golpea a los rivales adyacentes.
+glaciate: 100 % de bajar 1 nivel la Velocidad de los rivales.
+glaiverush: Hasta su próximo turno, el usuario recibe el doble de daño y no le fallan.
+glare: Paraliza al objetivo.
+grassknot: Pega más cuanto más pese el objetivo.
+grasspledge: Tiene un efecto adicional si se combina con Voto Fuego o Voto Agua.
+grasswhistle: Duerme al objetivo.
+grassyglide: En campo de hierba: +1 de prioridad.
+grassyterrain: 5 turnos. En el suelo: Planta pega más y se recupera 1/16 de los PS máximos.
+gravapple: Objetivo: 100 % de -1 Defensa. Con Gravedad pega x1,5.
+gravity: 5 turnos: nadie es inmune a Tierra y la Precisión es x1,67.
+growl: Baja 1 nivel el Ataque de los rivales.
+growth: Sube 1 nivel el Ataque y el At. Esp. del usuario; 2 con sol.
+grudge: Si el usuario se debilita, el ataque que lo hizo pierde todos sus PP.
+guardsplit: Iguala con el objetivo la Defensa y la Def. Esp. (media de ambos).
+guardswap: Intercambia con el objetivo los cambios de Defensa y Def. Esp.
+guillotine: Debilita al objetivo de un golpe.
+gunkshot: 30 % de envenenar al objetivo.
+gust: Pega el doble a quien use Bote, Vuelo o Caída Libre.
+gyroball: Pega más cuanto más lento sea el usuario que el objetivo.
+hail: Granizo durante 5 turnos.
+hammerarm: Baja 1 nivel la Velocidad del usuario.
+harden: Sube 1 nivel la Defensa del usuario.
+hardpress: Pega más cuantos más PS le queden al objetivo.
+haze: Elimina todos los cambios de características.
+headbutt: 30 % de amedrentar al objetivo.
+headcharge: El usuario recibe 1/4 del daño causado.
+headlongrush: Baja 1 nivel la Defensa y la Def. Esp. del usuario.
+headsmash: El usuario recibe 1/2 del daño causado.
+healbell: Cura los problemas de estado de todo el equipo.
+healblock: Durante 5 turnos los rivales no pueden recuperar PS.
+healingwish: El usuario se debilita. El próximo Pokémon herido se cura del todo.
+healorder: El usuario recupera el 50 % de sus PS máximos.
+healpulse: El objetivo recupera el 50 % de sus PS máximos.
+heartstamp: 30 % de amedrentar al objetivo.
+heartswap: Intercambia con el objetivo todos los cambios de características.
+heatcrash: Pega más cuanto más pese el usuario que el objetivo.
+heatwave: 10 % de quemar a los rivales.
+heavyslam: Pega más cuanto más pese el usuario que el objetivo.
+helpinghand: El movimiento de un aliado adyacente pega x1,5 este turno.
+hex: Pega el doble si el objetivo tiene un problema de estado.
+hiddenpower: El tipo depende de los valores individuales del usuario.
+highhorsepower: Sin efecto adicional.
+highjumpkick: Si falla, el usuario pierde el 50 % de sus PS máximos.
+honeclaws: Sube 1 nivel el Ataque y la Precisión del usuario.
+hornattack: Sin efecto adicional.
+horndrill: Debilita al objetivo de un golpe.
+hornleech: El usuario recupera el 50 % del daño causado.
+howl: Sube 1 nivel el Ataque del usuario y de su aliado.
+hurricane: 30 % de confundir al objetivo. No falla si llueve.
+hydrocannon: El usuario no puede moverse en el turno siguiente.
+hydropump: Sin efecto adicional.
+hydrosteam: Con sol hace x1,5 de daño en vez de la mitad.
+hyperbeam: El usuario no puede moverse en el turno siguiente.
+hyperdrill: Atraviesa la protección sin romperla.
+hyperfang: 10 % de amedrentar al objetivo.
+hyperspacefury: Hoopa Desatado: baja 1 nivel su Defensa; rompe la protección.
+hyperspacehole: Rompe la protección del objetivo este turno.
+hypervoice: Sin efecto adicional. Golpea a los rivales adyacentes.
+hypnosis: Duerme al objetivo.
+iceball: La potencia se dobla con cada golpe. Se repite 5 turnos.
+icebeam: 10 % de congelar al objetivo.
+iceburn: Se carga en el turno 1 y golpea en el 2. 30 % de quemar.
+icefang: 10 % de congelar. 10 % de amedrentar.
+icehammer: Baja 1 nivel la Velocidad del usuario.
+icepunch: 10 % de congelar al objetivo.
+iceshard: Suele golpear primero.
+icespinner: Elimina los efectos del campo.
+iciclecrash: 30 % de amedrentar al objetivo.
+iciclespear: Golpea de 2 a 5 veces en un turno.
+icywind: 100 % de bajar 1 nivel la Velocidad de los rivales.
+imprison: Ningún rival puede usar movimientos que conozca el usuario.
+incinerate: Destruye la baya o gema de los rivales.
+infernalparade: 30 % de quemar. Pega el doble si el objetivo ya tiene un problema de estado.
+inferno: 100 % de quemar al objetivo.
+infestation: Atrapa y daña al objetivo durante 4 o 5 turnos.
+ingrain: El usuario no puede retirarse; recupera 1/16 de sus PS máximos cada turno.
+instruct: El objetivo repite al momento su último movimiento.
+iondeluge: Los movimientos de tipo Normal pasan a ser Eléctricos este turno.
+irondefense: Sube 2 niveles la Defensa del usuario.
+ironhead: 30 % de amedrentar al objetivo.
+irontail: 30 % de bajar 1 nivel la Defensa del objetivo.
+ivycudgel: Suele ser un golpe crítico. El tipo depende de la forma del usuario.
+jawlock: Ni el usuario ni el objetivo pueden retirarse.
+jetpunch: Suele golpear primero.
+judgment: El tipo depende de la tabla equipada.
+jumpkick: Si falla, el usuario pierde el 50 % de sus PS máximos.
+junglehealing: Usuario y aliados: recuperan 1/4 de los PS máximos y se curan los estados.
+karatechop: Suele ser un golpe crítico.
+kinesis: Baja 1 nivel la Precisión del objetivo.
+kingsshield: Protege de los ataques. Si hay contacto: -1 Ataque.
+knockoff: Pega x1,5 si el rival lleva un objeto. Se lo quita.
+kowtowcleave: No puede fallar.
+landswrath: Sin efecto adicional. Golpea a los rivales adyacentes.
+laserfocus: Hasta acabar el próximo turno, los golpes del usuario son críticos.
+lashout: Pega el doble si al usuario le han bajado una característica este turno.
+lastresort: Falla si no se han usado ya todos los demás movimientos.
+lastrespects: +50 de potencia por cada compañero debilitado.
+lavaplume: 30 % de quemar a los Pokémon adyacentes.
+leafage: Sin efecto adicional.
+leafblade: Suele ser un golpe crítico.
+leafstorm: Baja 2 niveles el At. Esp. del usuario.
+leaftornado: 50 % de bajar 1 nivel la Precisión del objetivo.
+leechlife: El usuario recupera el 50 % del daño causado.
+leechseed: Cada turno el usuario recupera 1/8 de los PS del objetivo.
+leer: Baja 1 nivel la Defensa de los rivales.
+lick: 30 % de paralizar al objetivo.
+lifedew: El usuario y sus aliados recuperan 1/4 de sus PS máximos.
+lightofruin: El usuario recibe 1/2 del daño causado.
+lightscreen: Durante 5 turnos los aliados reciben la mitad de daño especial.
+liquidation: 20 % de bajar 1 nivel la Defensa del objetivo.
+lockon: El próximo movimiento del usuario no fallará.
+lovelykiss: Duerme al objetivo.
+lowkick: Pega más cuanto más pese el objetivo.
+lowsweep: 100 % de bajar 1 nivel la Velocidad del objetivo.
+luckychant: Durante 5 turnos el equipo no recibe golpes críticos.
+luminacrash: 100 % de bajar 2 niveles la Def. Esp. del objetivo.
+lunarblessing: Usuario y aliados: recuperan 1/4 de los PS máximos y se curan los estados.
+lunardance: El usuario se debilita. El próximo herido recupera todos los PS y PP y se cura.
+lunge: 100 % de bajar 1 nivel el Ataque del objetivo.
+lusterpurge: 50 % de bajar 1 nivel la Def. Esp. del objetivo.
+machpunch: Suele golpear primero.
+magicalleaf: No puede fallar.
+magiccoat: Devuelve algunos movimientos que no hacen daño.
+magicpowder: El objetivo pasa a ser de tipo Psíquico.
+magicroom: Durante 5 turnos los objetos equipados no tienen efecto.
+magmastorm: Atrapa y daña al objetivo durante 4 o 5 turnos.
+magnetbomb: No puede fallar.
+magneticflux: Sube 1 nivel Defensa y Def. Esp. de los aliados con Más o Menos.
+magnetrise: Durante 5 turnos el usuario es inmune a Tierra.
+magnitude: Golpea a los adyacentes. Potencia variable; el doble a quien use Excavar.
+makeitrain: Baja 1 nivel el At. Esp. del usuario. Golpea a los rivales.
+malignantchain: 50 % de envenenar gravemente al objetivo.
+matblock: Protege a los aliados de los ataques. Solo en el primer turno.
+matchagotcha: 20 % de quemar. Recupera el 50 % del daño causado. Descongela a los rivales.
+meanlook: El objetivo no puede retirarse.
+meditate: Sube 1 nivel el Ataque del usuario.
+mefirst: Copia el ataque del rival con potencia x1,5. Hay que ser más rápido.
+megadrain: El usuario recupera el 50 % del daño causado.
+megahorn: Sin efecto adicional.
+megakick: Sin efecto adicional.
+megapunch: Sin efecto adicional.
+memento: Baja 2 niveles Ataque y At. Esp. del objetivo. El usuario se debilita.
+metalburst: Si recibe un ataque, devuelve x1,5 del daño.
+metalclaw: 10 % de subir 1 nivel el Ataque del usuario.
+metalsound: Baja 2 niveles la Def. Esp. del objetivo.
+meteorassault: El usuario no puede moverse en el turno siguiente.
+meteorbeam: Sube 1 nivel el At. Esp. del usuario en el turno 1. Golpea en el 2.
+meteormash: 20 % de subir 1 nivel el Ataque del usuario.
+metronome: Usa un movimiento al azar.
+mightycleave: Atraviesa la protección sin romperla.
+milkdrink: El usuario recupera el 50 % de sus PS máximos.
+mimic: Se sustituye por el último movimiento que usó el objetivo.
+mindblown: El usuario pierde el 50 % de sus PS máximos. Golpea a los adyacentes.
+mindreader: El próximo movimiento del usuario no fallará.
+minimize: Sube 2 niveles la Evasión del usuario.
+miracleeye: Psíquico alcanza a Siniestro. Ignora la Evasión.
+mirrorcoat: Si recibe un ataque especial, devuelve el doble del daño.
+mirrormove: El usuario usa contra el objetivo el último movimiento de este.
+mirrorshot: 30 % de bajar 1 nivel la Precisión del objetivo.
+mist: Durante 5 turnos no bajan las características del equipo.
+mistball: 50 % de bajar 1 nivel el At. Esp. del objetivo.
+mistyexplosion: El usuario se debilita. En campo de niebla pega x1,5.
+mistyterrain: 5 turnos. En el suelo: sin problemas de estado y Dragón pega menos.
+moonblast: 30 % de bajar 1 nivel el At. Esp. del objetivo.
+moongeistbeam: Ignora las habilidades de los demás Pokémon.
+moonlight: El usuario recupera PS según el tiempo atmosférico.
+morningsun: El usuario recupera PS según el tiempo atmosférico.
+mortalspin: Envenena a los rivales y libra al usuario de trampas, ataduras y Drenadoras.
+mountaingale: 30 % de amedrentar al objetivo.
+mudbomb: 30 % de bajar 1 nivel la Precisión del objetivo.
+muddywater: 30 % de bajar 1 nivel la Precisión de los rivales.
+mudshot: 100 % de bajar 1 nivel la Velocidad del objetivo.
+mudslap: 100 % de bajar 1 nivel la Precisión del objetivo.
+mudsport: Durante 5 turnos los ataques Eléctricos tienen 1/3 de su potencia.
+multiattack: El tipo depende del disco equipado.
+mysticalfire: 100 % de bajar 1 nivel el At. Esp. del objetivo.
+mysticalpower: 100 % de subir 1 nivel el At. Esp. del usuario.
+nastyplot: Sube 2 niveles el At. Esp. del usuario.
+naturalgift: La potencia y el tipo dependen de la baya del usuario.
+naturepower: El ataque cambia según el campo (normalmente, Triataque).
+naturesmadness: Quita la mitad de los PS que le queden al objetivo.
+needlearm: 30 % de amedrentar al objetivo.
+nightdaze: 40 % de bajar 1 nivel la Precisión del objetivo.
+nightmare: Un objetivo dormido pierde 1/4 de sus PS máximos cada turno.
+nightshade: Siempre quita {L} PS.
+nightslash: Suele ser un golpe crítico.
+nobleroar: Baja 1 nivel el Ataque y el At. Esp. del objetivo.
+noretreat: Sube 1 nivel todo (salvo Precisión y Evasión). El usuario no puede retirarse.
+nuzzle: 100 % de paralizar al objetivo.
+oblivionwing: El usuario recupera el 75 % del daño causado.
+obstruct: Protege de los ataques. Si hay contacto: -2 Defensa.
+octazooka: 50 % de bajar 1 nivel la Precisión del objetivo.
+octolock: Atrapa al objetivo y baja 1 nivel su Defensa y Def. Esp. cada turno.
+odorsleuth: Lucha y Normal alcanzan a Fantasma. Ignora la Evasión.
+ominouswind: 10 % de subir 1 nivel todas las características (salvo Precisión y Evasión).
+orderup: Curvada, Lánguida o Recta: +1 Ataque, Defensa o Velocidad al comerse al aliado.
+originpulse: Sin efecto adicional. Golpea a los rivales adyacentes.
+outrage: Dura 2 o 3 turnos. Después el usuario queda confuso.
+overdrive: Sin efecto adicional. Golpea a los rivales.
+overheat: Baja 2 niveles el At. Esp. del usuario.
+painsplit: Reparte por igual los PS del usuario y del objetivo.
+paraboliccharge: El usuario recupera el 50 % del daño causado.
+partingshot: Baja 1 nivel Ataque y At. Esp. del objetivo. El usuario se retira.
+payback: Pega el doble si el usuario actúa después del objetivo.
+payday: Esparce monedas.
+peck: Sin efecto adicional.
+perishsong: Todos los Pokémon en combate se debilitan en 3 turnos.
+petalblizzard: Sin efecto adicional. Golpea a los Pokémon adyacentes.
+petaldance: Dura 2 o 3 turnos. Después el usuario queda confuso.
+phantomforce: Desaparece en el turno 1 y golpea en el 2. Rompe la protección.
+photongeyser: Es físico si el Ataque del usuario supera su At. Esp. Ignora las habilidades.
+pikapapow: Con la amistad al máximo, potencia 102. No puede fallar.
+pinmissile: Golpea de 2 a 5 veces en un turno.
+plasmafists: Los movimientos de tipo Normal pasan a ser Eléctricos este turno.
+playnice: Baja 1 nivel el Ataque del objetivo.
+playrough: 10 % de bajar 1 nivel el Ataque del objetivo.
+pluck: El usuario roba la baya del objetivo y se la come.
+poisonfang: 50 % de envenenar gravemente al objetivo.
+poisongas: Envenena a los rivales.
+poisonjab: 30 % de envenenar al objetivo.
+poisonpowder: Envenena al objetivo.
+poisonsting: 30 % de envenenar al objetivo.
+poisontail: Suele ser un golpe crítico. 10 % de envenenar.
+pollenpuff: Si el objetivo es un aliado, recupera el 50 % de sus PS máximos.
+poltergeist: Falla si el objetivo no lleva ningún objeto.
+populationbomb: Golpea 10 veces. Cada golpe puede fallar.
+pounce: 100 % de bajar 1 nivel la Velocidad del objetivo.
+pound: Sin efecto adicional.
+powder: Si usa un movimiento de Fuego, el objetivo pierde 1/4 de sus PS máximos.
+powdersnow: 10 % de congelar a los rivales.
+powergem: Sin efecto adicional.
+powersplit: Iguala con el objetivo el Ataque y el At. Esp. (media de ambos).
+powerswap: Intercambia con el objetivo los cambios de Ataque y At. Esp.
+powertrick: Intercambia el Ataque y la Defensa del usuario.
+powertrip: +20 de potencia por cada mejora de características del usuario.
+poweruppunch: 100 % de subir 1 nivel el Ataque del usuario.
+powerwhip: Sin efecto adicional.
+precipiceblades: Sin efecto adicional. Golpea a los rivales adyacentes.
+present: Potencia 40, 80 o 120, o cura al objetivo 1/4 de sus PS máximos.
+prismaticlaser: El usuario no puede moverse en el turno siguiente.
+protect: Ningún movimiento afecta al usuario este turno.
+psybeam: 10 % de confundir al objetivo.
+psyblade: En campo eléctrico pega x1,5.
+psychic: 10 % de bajar 1 nivel la Def. Esp. del objetivo.
+psychicfangs: Rompe las pantallas, salvo que el objetivo sea inmune.
+psychicnoise: Durante 2 turnos el objetivo no puede recuperar PS.
+psychicterrain: 5 turnos. En el suelo: Psíquico pega más y la prioridad no afecta.
+psychoboost: Baja 2 niveles el At. Esp. del usuario.
+psychocut: Suele ser un golpe crítico.
+psychoshift: Pasa al objetivo el problema de estado del usuario.
+psychup: Copia los cambios de características del objetivo.
+psyshieldbash: 100 % de subir 1 nivel la Defensa del usuario.
+psyshock: El daño depende de la Defensa del objetivo, no de la Def. Esp.
+psystrike: El daño depende de la Defensa del objetivo, no de la Def. Esp.
+psywave: Quita una cantidad fija al azar, entre {L/2} y {3L/2} PS.
+punishment: Potencia 60, +20 por cada mejora de características del objetivo.
+purify: Cura el estado del objetivo; si lo hace, el usuario recupera 1/2 de sus PS máximos.
+pursuit: Si un rival se está retirando, lo golpea con el doble de potencia.
+pyroball: 10 % de quemar al objetivo. Descongela al usuario.
+quash: Obliga al objetivo a actuar el último este turno.
+quickattack: Suele golpear primero.
+quickguard: Protege a los aliados de los ataques con prioridad este turno.
+quiverdance: Sube 1 nivel el At. Esp., la Def. Esp. y la Velocidad del usuario.
+rage: Sube 1 nivel el Ataque del usuario si lo golpean mientras lo usa.
+ragefist: +50 de potencia por cada golpe recibido. Máximo, 6 golpes.
+ragepowder: Este turno los movimientos de los rivales van al usuario.
+ragingbull: Rompe las pantallas. El tipo depende de la forma del usuario.
+ragingfury: Dura 2 o 3 turnos. Después el usuario queda confuso.
+raindance: Lluvia durante 5 turnos: potencia los movimientos de Agua.
+rapidspin: Libra al usuario de trampas, ataduras y Drenadoras; +1 Velocidad.
+razorleaf: Suele ser un golpe crítico. Golpea a los rivales adyacentes.
+razorshell: 50 % de bajar 1 nivel la Defensa del objetivo.
+razorwind: Se carga y golpea a los rivales en el turno 2. Muchos críticos.
+recover: El usuario recupera el 50 % de sus PS máximos.
+recycle: Recupera el último objeto que usó el usuario.
+reflect: Durante 5 turnos los aliados reciben la mitad de daño físico.
+reflecttype: El usuario toma el tipo del objetivo.
+refresh: Cura la quemadura, el veneno o la parálisis del usuario.
+relicsong: 10 % de dormir a los rivales. Meloetta cambia de forma.
+rest: El usuario duerme 2 turnos y recupera todos los PS y cura su estado.
+retaliate: Pega el doble si un aliado se debilitó el turno anterior.
+return: Potencia 102 con la amistad al máximo.
+revelationdance: El tipo es el tipo principal del usuario.
+revenge: Pega el doble si el objetivo ha dañado al usuario este turno.
+reversal: Pega más cuantos menos PS le queden al usuario.
+revivalblessing: Revive a un Pokémon debilitado con el 50 % de los PS.
+risingvoltage: Pega el doble si el objetivo toca el suelo en un campo eléctrico.
+roar: Obliga al objetivo a cambiarse por un compañero al azar.
+roaroftime: El usuario no puede moverse en el turno siguiente.
+rockblast: Golpea de 2 a 5 veces en un turno.
+rockclimb: 20 % de confundir al objetivo.
+rockpolish: Sube 2 niveles la Velocidad del usuario.
+rockslide: 30 % de amedrentar a los rivales.
+rocksmash: 50 % de bajar 1 nivel la Defensa del objetivo.
+rockthrow: Sin efecto adicional.
+rocktomb: 100 % de bajar 1 nivel la Velocidad del objetivo.
+rockwrecker: El usuario no puede moverse en el turno siguiente.
+roleplay: El usuario cambia su habilidad por la del objetivo.
+rollingkick: 30 % de amedrentar al objetivo.
+rollout: La potencia se dobla con cada golpe. Se repite 5 turnos.
+roost: Recupera el 50 % de los PS. Pierde el tipo Volador hasta acabar el turno.
+rototiller: Sube 1 nivel Ataque y At. Esp. de los tipo Planta que tocan el suelo.
+round: Pega el doble si otro ha usado Canon este turno.
+ruination: Quita la mitad de los PS que le queden al objetivo.
+sacredfire: 50 % de quemar al objetivo. Descongela al usuario.
+sacredsword: Ignora los cambios de características del objetivo.
+safeguard: Durante 5 turnos el equipo no sufre problemas de estado.
+saltcure: Quita 1/8 de los PS máximos cada turno; 1/4 a los tipos Acero y Agua.
+sandattack: Baja 1 nivel la Precisión del objetivo.
+sandsearstorm: 20 % de quemar a los rivales. No falla si llueve.
+sandstorm: Tormenta de arena durante 5 turnos. Roca: Def. Esp. x1,5.
+sandtomb: Atrapa y daña al objetivo durante 4 o 5 turnos.
+scald: 30 % de quemar al objetivo. Lo descongela.
+scaleshot: Golpea de 2 a 5 veces. Usuario: -1 Defensa y +1 Velocidad tras el último golpe.
+scaryface: Baja 2 niveles la Velocidad del objetivo.
+scorchingsands: 30 % de quemar al objetivo. Lo descongela.
+scratch: Sin efecto adicional.
+screech: Baja 2 niveles la Defensa del objetivo.
+searingshot: 30 % de quemar a los Pokémon adyacentes.
+secretpower: El efecto cambia según el campo (30 % de paralizar).
+secretsword: El daño depende de la Defensa del objetivo, no de la Def. Esp.
+seedbomb: Sin efecto adicional.
+seedflare: 40 % de bajar 2 niveles la Def. Esp. del objetivo.
+seismictoss: Siempre quita {L} PS.
+selfdestruct: Golpea a los adyacentes. El usuario se debilita.
+shadowball: 20 % de bajar 1 nivel la Def. Esp. del objetivo.
+shadowbone: 20 % de bajar 1 nivel la Defensa del objetivo.
+shadowclaw: Suele ser un golpe crítico.
+shadowforce: Desaparece en el turno 1 y golpea en el 2. Rompe la protección.
+shadowpunch: No puede fallar.
+shadowsneak: Suele golpear primero.
+sharpen: Sube 1 nivel el Ataque del usuario.
+shedtail: El usuario gasta 1/2 de sus PS máximos para dejar un sustituto al relevo.
+sheercold: Debilita de un golpe salvo a los tipo Hielo.
+shellsidearm: 20 % de envenenar. Es físico y de contacto si así pega más.
+shellsmash: Baja 1 nivel Defensa y Def. Esp.; sube 2 Ataque, At. Esp. y Velocidad.
+shelltrap: El usuario tiene que recibir daño físico antes de actuar.
+shelter: Sube 2 niveles la Defensa del usuario.
+shiftgear: Sube 2 niveles la Velocidad y 1 el Ataque del usuario.
+shockwave: No puede fallar.
+shoreup: El usuario recupera 1/2 de sus PS máximos; 2/3 con tormenta de arena.
+signalbeam: 10 % de confundir al objetivo.
+silktrap: Protege de los ataques. Si hay contacto: -1 Velocidad.
+silverwind: 10 % de subir 1 nivel todas las características (salvo Precisión y Evasión).
+simplebeam: La habilidad del objetivo pasa a ser Simple.
+sing: Duerme al objetivo.
+sketch: Copia para siempre el último movimiento del objetivo.
+skillswap: El usuario y el objetivo intercambian habilidades.
+skittersmack: 100 % de bajar 1 nivel el At. Esp. del objetivo.
+skullbash: Sube 1 nivel la Defensa del usuario en el turno 1. Golpea en el 2.
+skyattack: Se carga y golpea en el turno 2. 30 % de amedrentar. Muchos críticos.
+skydrop: Se lleva al rival por los aires en el turno 1. Daña en el 2.
+skyuppercut: Alcanza a quien esté usando Bote, Vuelo o Caída Libre.
+slackoff: El usuario recupera el 50 % de sus PS máximos.
+slam: Sin efecto adicional.
+slash: Suele ser un golpe crítico.
+sleeppowder: Duerme al objetivo.
+sleeptalk: El usuario tiene que estar dormido. Usa otro de sus movimientos.
+sludge: 30 % de envenenar al objetivo.
+sludgebomb: 30 % de envenenar al objetivo.
+sludgewave: 10 % de envenenar a los Pokémon adyacentes.
+smackdown: El objetivo deja de ser inmune a Tierra.
+smartstrike: No puede fallar.
+smellingsalts: Pega el doble si el objetivo está paralizado, y lo cura.
+smog: 40 % de envenenar al objetivo.
+smokescreen: Baja 1 nivel la Precisión del objetivo.
+snaptrap: Atrapa y daña al objetivo durante 4 o 5 turnos.
+snarl: 100 % de bajar 1 nivel el At. Esp. de los rivales.
+snatch: El usuario roba ciertos movimientos de apoyo y los usa él.
+snipeshot: Suele ser un golpe crítico. No se puede desviar.
+snore: El usuario tiene que estar dormido. 30 % de amedrentar al objetivo.
+snowscape: Nieve durante 5 turnos. Hielo: Defensa x1,5.
+soak: El objetivo pasa a ser de tipo Agua.
+softboiled: El usuario recupera el 50 % de sus PS máximos.
+solarbeam: Se carga en el turno 1 y golpea en el 2. Con sol no necesita cargarse.
+solarblade: Se carga en el turno 1 y golpea en el 2. Con sol no necesita cargarse.
+sonicboom: Siempre quita 20 PS.
+spacialrend: Suele ser un golpe crítico.
+spark: 30 % de paralizar al objetivo.
+sparklingaria: Cura la quemadura del objetivo.
+spectralthief: Roba las mejoras del objetivo antes de hacer daño.
+speedswap: Intercambia la Velocidad con el objetivo.
+spicyextract: Sube 2 niveles el Ataque del objetivo y baja 2 su Defensa.
+spiderweb: El objetivo no puede retirarse.
+spikecannon: Golpea de 2 a 5 veces en un turno.
+spikes: Daña a los rivales que tocan el suelo al entrar. Máximo, 3 capas.
+spikyshield: Protege de los movimientos. Si hay contacto: quita 1/8 de los PS máximos.
+spinout: Baja 2 niveles la Velocidad del usuario.
+spiritbreak: 100 % de bajar 1 nivel el At. Esp. del objetivo.
+spiritshackle: El objetivo no puede retirarse.
+spite: Quita 4 PP al último movimiento del objetivo.
+spitup: Pega más cuantas más veces se haya usado Reserva.
+splash: No sirve en competición.
+splishysplash: 30 % de paralizar al objetivo.
+spore: Duerme al objetivo.
+spotlight: Este turno los rivales del objetivo solo pueden atacarlo a él.
+springtidestorm: 30 % de bajar 1 nivel el Ataque de los rivales.
+stealthrock: Daña a los rivales al entrar, según su debilidad a Roca.
+steameruption: 30 % de quemar al objetivo. Lo descongela.
+steamroller: 30 % de amedrentar al objetivo.
+steelbeam: El usuario pierde el 50 % de sus PS máximos.
+steelroller: Falla si no hay ningún campo activo. Elimina el campo.
+steelwing: 10 % de subir 1 nivel la Defensa del usuario.
+stickyweb: Baja 1 nivel la Velocidad de los rivales que tocan el suelo al entrar.
+stockpile: Sube 1 nivel la Defensa y la Def. Esp. del usuario. Máximo, 3 usos.
+stomp: 30 % de amedrentar al objetivo.
+stompingtantrum: Pega el doble si el último movimiento del usuario falló.
+stoneaxe: Coloca Trampa Rocas en el lado del objetivo.
+stoneedge: Suele ser un golpe crítico.
+storedpower: +20 de potencia por cada mejora de características del usuario.
+stormthrow: Siempre es un golpe crítico.
+strangesteam: 20 % de confundir al objetivo.
+strength: Sin efecto adicional.
+strengthsap: Recupera PS según el Ataque del objetivo y le baja 1 nivel el Ataque.
+stringshot: Baja 2 niveles la Velocidad de los rivales.
+strugglebug: 100 % de bajar 1 nivel el At. Esp. de los rivales.
+stuffcheeks: Hay que llevar una baya: el usuario se la come y sube 2 niveles su Defensa.
+stunspore: Paraliza al objetivo.
+submission: El usuario recibe 1/4 del daño causado.
+substitute: El usuario gasta 1/4 de sus PS máximos para crear un sustituto.
+suckerpunch: Suele golpear primero. Falla si el objetivo no va a atacar.
+sunnyday: Sol intenso durante 5 turnos: potencia los movimientos de Fuego.
+sunsteelstrike: Ignora las habilidades de los demás Pokémon.
+supercellslam: Si falla, el usuario pierde el 50 % de sus PS máximos.
+superfang: Quita la mitad de los PS que le queden al objetivo.
+superpower: Baja 1 nivel el Ataque y la Defensa del usuario.
+supersonic: Confunde al objetivo.
+surf: Golpea a los adyacentes. Doble de daño a quien use Buceo.
+surgingstrikes: Siempre es un golpe crítico. Golpea 3 veces.
+swagger: Sube 2 niveles el Ataque del objetivo y lo confunde.
+swallow: El usuario recupera PS según las veces que haya usado Reserva.
+sweetkiss: Confunde al objetivo.
+sweetscent: Baja 2 niveles la Evasión de los rivales.
+swift: No puede fallar. Golpea a los rivales.
+switcheroo: El usuario intercambia su objeto con el del objetivo.
+swordsdance: Sube 2 niveles el Ataque del usuario.
+synchronoise: Golpea a los adyacentes que compartan tipo con el usuario.
+synthesis: El usuario recupera PS según el tiempo atmosférico.
+syrupbomb: Baja 1 nivel la Velocidad del objetivo durante 3 turnos.
+tachyoncutter: Golpea 2 veces. No puede fallar.
+tackle: Sin efecto adicional.
+tailglow: Sube 3 niveles el At. Esp. del usuario.
+tailslap: Golpea de 2 a 5 veces en un turno.
+tailwhip: Baja 1 nivel la Defensa de los rivales.
+tailwind: Durante 4 turnos los aliados tienen el doble de Velocidad.
+takedown: El usuario recibe 1/4 del daño causado.
+takeheart: Cura el estado del usuario y sube 1 nivel su At. Esp. y Def. Esp.
+tarshot: -1 Velocidad al objetivo, que se vuelve más débil a Fuego.
+taunt: El objetivo no puede usar movimientos de estado en sus 3 próximos turnos.
+tearfullook: Baja 1 nivel el Ataque y el At. Esp. del objetivo.
+teatime: Todos los Pokémon en combate se comen la baya que lleven.
+technoblast: El tipo depende de la ROM equipada.
+teeterdance: Confunde a los Pokémon adyacentes.
+telekinesis: Durante 3 turnos el objetivo levita, pero los ataques no le fallan.
+teleport: El usuario se retira.
+temperflare: Pega el doble si el último movimiento del usuario falló.
+terablast: Teracristalizado: es físico si Ataque > At. Esp. y toma su teratipo.
+terastarstorm: Terapagos Forma Astral: tipo Astral y golpea a los dos rivales.
+terrainpulse: Si hay un campo activo, pega el doble y cambia de tipo.
+thief: Si el usuario no lleva objeto, roba el del objetivo.
+thousandarrows: Derriba a los rivales adyacentes. El primer golpe es neutro contra Volador.
+thousandwaves: Golpea a los rivales adyacentes y les impide retirarse.
+thrash: Dura 2 o 3 turnos. Después el usuario queda confuso.
+throatchop: Durante 2 turnos el objetivo no puede usar movimientos de sonido.
+thunder: 30 % de paralizar. No falla si llueve.
+thunderbolt: 10 % de paralizar al objetivo.
+thundercage: Atrapa y daña al objetivo durante 4 o 5 turnos.
+thunderclap: Suele golpear primero. Falla si el objetivo no va a atacar.
+thunderfang: 10 % de paralizar. 10 % de amedrentar.
+thunderouskick: 100 % de bajar 1 nivel la Defensa del objetivo.
+thunderpunch: 10 % de paralizar al objetivo.
+thundershock: 10 % de paralizar al objetivo.
+thunderwave: Paraliza al objetivo.
+tickle: Baja 1 nivel el Ataque y la Defensa del objetivo.
+tidyup: Usuario: +1 Ataque y Velocidad. Elimina todos los sustitutos y trampas.
+topsyturvy: Invierte los cambios de características del objetivo.
+torchsong: 100 % de subir 1 nivel el At. Esp. del usuario.
+torment: El objetivo no puede usar el mismo movimiento dos veces seguidas.
+toxic: Envenena gravemente al objetivo. No falla si lo usa un tipo Veneno.
+toxicspikes: Envenena a los rivales que tocan el suelo al entrar. Máximo, 2 capas.
+toxicthread: Baja 1 nivel la Velocidad del objetivo y lo envenena.
+trailblaze: 100 % de subir 1 nivel la Velocidad del usuario.
+transform: Copia las características, movimientos, tipos y habilidad del objetivo.
+triattack: 20 % de paralizar, quemar o congelar al objetivo.
+trick: El usuario intercambia su objeto con el del objetivo.
+trickortreat: Añade el tipo Fantasma al objetivo.
+trickroom: Actúa el último. Durante 5 turnos se invierte el orden de los turnos.
+triplearrows: Muchos críticos. Objetivo: 50 % de -1 Defensa y 30 % de amedrentar.
+tripleaxel: Golpea 3 veces. Cada golpe puede fallar, pero la potencia va subiendo.
+tripledive: Golpea 3 veces.
+triplekick: Golpea 3 veces. Cada golpe puede fallar, pero la potencia va subiendo.
+tropkick: 100 % de bajar 1 nivel el Ataque del objetivo.
+trumpcard: Pega más cuantos menos PP le queden.
+twinbeam: Golpea 2 veces en un turno.
+twineedle: Golpea 2 veces. Cada golpe tiene un 20 % de envenenar.
+twister: 20 % de amedrentar a los rivales.
+upperhand: 100 % de amedrentar. Falla si el objetivo no usa un movimiento con prioridad.
+uproar: Dura 3 turnos. Nadie puede dormirse.
+uturn: El usuario se retira tras dañar al objetivo.
+vacuumwave: Suele golpear primero.
+venomdrench: Baja 1 nivel Ataque, At. Esp. y Velocidad de los rivales envenenados.
+venoshock: Pega el doble si el objetivo está envenenado.
+victorydance: Sube 1 nivel el Ataque, la Defensa y la Velocidad del usuario.
+vinewhip: Sin efecto adicional.
+visegrip: Sin efecto adicional.
+vitalthrow: No puede fallar. Actúa el último.
+voltswitch: El usuario se retira tras dañar al objetivo.
+volttackle: El usuario recibe el 33 % del daño causado. 10 % de paralizar al objetivo.
+wakeupslap: Pega el doble si el objetivo está dormido, y lo despierta.
+waterfall: 20 % de amedrentar al objetivo.
+watergun: Sin efecto adicional.
+waterpledge: Tiene un efecto adicional si se combina con Voto Planta o Voto Fuego.
+waterpulse: 20 % de confundir al objetivo.
+watershuriken: Suele golpear primero. Golpea de 2 a 5 veces en un turno.
+watersport: Durante 5 turnos los ataques de Fuego tienen 1/3 de su potencia.
+waterspout: Pega menos cuantos menos PS tenga el usuario. Golpea a los rivales.
+wavecrash: El usuario recibe el 33 % del daño causado.
+weatherball: Pega el doble y cambia de tipo según el tiempo atmosférico.
+whirlpool: Atrapa y daña al objetivo durante 4 o 5 turnos.
+whirlwind: Obliga al objetivo a cambiarse por un compañero al azar.
+wickedblow: Siempre es un golpe crítico.
+wideguard: Protege a los aliados de los movimientos de área este turno.
+wildboltstorm: 20 % de paralizar a los rivales. No falla si llueve.
+wildcharge: El usuario recibe 1/4 del daño causado.
+willowisp: Quema al objetivo.
+wingattack: Sin efecto adicional.
+wish: En el turno siguiente se recupera el 50 % de los PS máximos del usuario.
+withdraw: Sube 1 nivel la Defensa del usuario.
+wonderroom: Durante 5 turnos se intercambian la Defensa y la Def. Esp. de todos.
+woodhammer: El usuario recibe el 33 % del daño causado.
+workup: Sube 1 nivel el Ataque y el At. Esp. del usuario.
+worryseed: La habilidad del objetivo pasa a ser Insomnio.
+wrap: Atrapa y daña al objetivo durante 4 o 5 turnos.
+wringout: Pega más cuantos más PS le queden al objetivo.
+xscissor: Sin efecto adicional.
+yawn: Duerme al objetivo al cabo de 1 turno.
+zapcannon: 100 % de paralizar al objetivo.
+zenheadbutt: 20 % de amedrentar al objetivo.
+zingzap: 30 % de amedrentar al objetivo.
+zippyzap: Golpea primero. Sube 1 nivel la Evasión del usuario.
+aciddownpour: La potencia es la del movimiento base como movimiento Z.
+alloutpummeling: La potencia es la del movimiento base como movimiento Z.
+blackholeeclipse: La potencia es la del movimiento base como movimiento Z.
+bloomdoom: La potencia es la del movimiento base como movimiento Z.
+breakneckblitz: La potencia es la del movimiento base como movimiento Z.
+catastropika: Sin efecto adicional.
+clangoroussoulblaze: Sube 1 nivel Ataque, Defensa, At. Esp., Def. Esp. y Velocidad del usuario.
+continentalcrush: La potencia es la del movimiento base como movimiento Z.
+corkscrewcrash: La potencia es la del movimiento base como movimiento Z.
+devastatingdrake: La potencia es la del movimiento base como movimiento Z.
+extremeevoboost: Sube 2 niveles Ataque, Defensa, At. Esp., Def. Esp. y Velocidad del usuario.
+genesissupernova: Crea un campo psíquico.
+gigavolthavoc: La potencia es la del movimiento base como movimiento Z.
+gmaxbefuddle: Potencia según el movimiento base. Rivales: dormidos, envenenados o paralizados.
+gmaxcannonade: Potencia según el movimiento base. Rivales: pierden 1/6 de los PS durante 4 turnos.
+gmaxcentiferno: Potencia según el movimiento base. Rivales: atrapados 4 o 5 turnos.
+gmaxchistrike: Potencia según el movimiento base. Aliados: +1 al índice de críticos.
+gmaxcuddle: Potencia según el movimiento base. Rivales: enamorados.
+gmaxdepletion: Potencia según el movimiento base. Rivales: -2 PP en su último movimiento.
+gmaxdrumsolo: Potencia siempre 160. Ignora las habilidades.
+gmaxfinale: Potencia según el movimiento base. Aliados: recuperan 1/6 de sus PS máximos.
+gmaxfireball: Potencia siempre 160. Ignora las habilidades.
+gmaxfoamburst: Potencia según el movimiento base. Rivales: -2 Velocidad.
+gmaxgoldrush: Potencia según el movimiento base. Rivales: confusos.
+gmaxgravitas: Potencia según el movimiento base. Activa Gravedad.
+gmaxhydrosnipe: Potencia siempre 160. Ignora las habilidades.
+gmaxmalodor: Potencia según el movimiento base. Rivales: envenenados.
+gmaxmeltdown: Potencia según el movimiento base. Rivales: Tormento.
+gmaxoneblow: Potencia según el movimiento base. Atraviesa Maxibarrera.
+gmaxrapidflow: Potencia según el movimiento base. Atraviesa Maxibarrera.
+gmaxreplenish: Potencia según el movimiento base. 50 % de recuperar las bayas.
+gmaxresonance: Potencia según el movimiento base. Aliados: Velo Aurora.
+gmaxsandblast: Potencia según el movimiento base. Rivales: atrapados 4 o 5 turnos.
+gmaxsmite: Potencia según el movimiento base. Rivales: confusos.
+gmaxsnooze: Potencia según el movimiento base. Objetivo: 50 % de adormecerlo.
+gmaxsteelsurge: Potencia según el movimiento base. Rivales: trampa de tipo Acero.
+gmaxstonesurge: Potencia según el movimiento base. Rivales: Trampa Rocas.
+gmaxstunshock: Potencia según el movimiento base. Rivales: envenenados o paralizados.
+gmaxsweetness: Potencia según el movimiento base. Aliados: cura los problemas de estado.
+gmaxtartness: Potencia según el movimiento base. Rivales: -1 Evasión.
+gmaxterror: Potencia según el movimiento base. Rivales: no pueden retirarse.
+gmaxvinelash: Potencia según el movimiento base. Rivales: pierden 1/6 de los PS durante 4 turnos.
+gmaxvolcalith: Potencia según el movimiento base. Rivales: pierden 1/6 de los PS durante 4 turnos.
+gmaxvoltcrash: Potencia según el movimiento base. Rivales: paralizados.
+gmaxwildfire: Potencia según el movimiento base. Rivales: pierden 1/6 de los PS durante 4 turnos.
+gmaxwindrage: Potencia según el movimiento base. Elimina campos y trampas.
+guardianofalola: Quita 3/4 de los PS que le queden al objetivo.
+hydrovortex: La potencia es la del movimiento base como movimiento Z.
+infernooverdrive: La potencia es la del movimiento base como movimiento Z.
+letssnuggleforever: Sin efecto adicional.
+lightthatburnsthesky: Es físico si el Ataque del usuario supera su At. Esp. Ignora las habilidades.
+maliciousmoonsault: Hace el doble de daño si el objetivo ha usado Reducción.
+maxairstream: Potencia según el movimiento base. Aliados: +1 Velocidad.
+maxdarkness: Potencia según el movimiento base. Rivales: -1 Def. Esp.
+maxflare: Potencia según el movimiento base. Hace brillar el sol.
+maxflutterby: Potencia según el movimiento base. Rivales: -1 At. Esp.
+maxgeyser: Potencia según el movimiento base. Hace llover.
+maxguard: Protege al usuario de movimientos y movimientos dinamax este turno.
+maxhailstorm: Potencia según el movimiento base. Hace granizar.
+maxknuckle: Potencia según el movimiento base. Aliados: +1 Ataque.
+maxlightning: Potencia según el movimiento base. Crea un campo eléctrico.
+maxmindstorm: Potencia según el movimiento base. Crea un campo psíquico.
+maxooze: Potencia según el movimiento base. Aliados: +1 At. Esp.
+maxovergrowth: Potencia según el movimiento base. Crea un campo de hierba.
+maxphantasm: Potencia según el movimiento base. Rivales: -1 Defensa.
+maxquake: Potencia según el movimiento base. Aliados: +1 Def. Esp.
+maxrockfall: Potencia según el movimiento base. Crea una tormenta de arena.
+maxstarfall: Potencia según el movimiento base. Crea un campo de niebla.
+maxsteelspike: Potencia según el movimiento base. Aliados: +1 Defensa.
+maxstrike: Potencia según el movimiento base. Rivales: -1 Velocidad.
+maxwyrmwind: Potencia según el movimiento base. Rivales: -1 Ataque.
+menacingmoonrazemaelstrom: Ignora las habilidades de los demás Pokémon.
+neverendingnightmare: La potencia es la del movimiento base como movimiento Z.
+oceanicoperetta: Sin efecto adicional.
+pulverizingpancake: Sin efecto adicional.
+savagespinout: La potencia es la del movimiento base como movimiento Z.
+searingsunrazesmash: Ignora las habilidades de los demás Pokémon.
+shatteredpsyche: La potencia es la del movimiento base como movimiento Z.
+sinisterarrowraid: Sin efecto adicional.
+soulstealing7starstrike: Sin efecto adicional.
+splinteredstormshards: Elimina los efectos del campo.
+stokedsparksurfer: 100 % de paralizar al objetivo.
+subzeroslammer: La potencia es la del movimiento base como movimiento Z.
+supersonicskystrike: La potencia es la del movimiento base como movimiento Z.
+tectonicrage: La potencia es la del movimiento base como movimiento Z.
+twinkletackle: La potencia es la del movimiento base como movimiento Z.
+blazingtorque: 30 % de quemar al objetivo.
+burnup: El usuario pierde su tipo Fuego; tiene que ser de Fuego.
+combattorque: 30 % de paralizar al objetivo.
+corrosivegas: Quita el objeto a los Pokémon adyacentes.
+cut: Sin efecto adicional.
+happyhour: No sirve en competición.
+holdback: Siempre deja al objetivo con al menos 1 PS.
+holdhands: No sirve en competición.
+magicaltorque: 30 % de confundir al objetivo.
+noxioustorque: 30 % de envenenar al objetivo.
+powershift: Intercambia el Ataque y la Defensa del usuario.
+struggle: El usuario pierde 1/4 de sus PS máximos.
+vcreate: Baja 1 nivel la Defensa, la Def. Esp. y la Velocidad del usuario.
+wickedtorque: 10 % de dormir al objetivo.
+
+[nombres.itemDesc]
+leftovers: Recupera unos pocos PS al final de cada turno.
+lifeorb: Potencia los movimientos, pero quien lo lleva pierde PS cada vez que ataca.
+choiceband: Potencia los ataques físicos, pero solo deja usar un movimiento.
+choicespecs: Potencia los ataques especiales, pero solo deja usar un movimiento.
+choicescarf: Sube la Velocidad, pero solo deja usar un movimiento.
+assaultvest: Sube la Def. Esp., pero solo deja usar movimientos de ataque.
+focussash: Con los PS al máximo, aguanta un golpe que lo debilitaría.
+weaknesspolicy: Sube mucho el Ataque y el At. Esp. al recibir un golpe muy eficaz.
+heavydutyboots: Protege de las trampas al entrar, como Trampa Rocas.
+eviolite: Multiplica por 1,5 la Defensa y la Def. Esp. si quien lo lleva aún puede evolucionar.
+loadeddice: Los movimientos de varios golpes dan más golpes.
+boosterenergy: Sube una característica si quien lo lleva tiene Paleosíntesis o Carga Cuark.
+shellbell: Recupera PS según el daño causado.
+scopelens: Aumenta la probabilidad de golpe crítico.
+razorclaw: Aumenta la probabilidad de golpe crítico.
+focusband: A veces permite aguantar un golpe que lo debilitaría.
+kingsrock: Los ataques pueden amedrentar al objetivo.
+razorfang: Los ataques pueden amedrentar al objetivo.
+expertbelt: Potencia los movimientos muy eficaces.
+muscleband: Potencia los movimientos físicos.
+wiseglasses: Potencia los movimientos especiales.
+rockyhelmet: Daña a los atacantes que hagan contacto.
+airballoon: Evita los movimientos de tipo Tierra. Explota al recibir un golpe.
+blacksludge: Los tipo Veneno recuperan PS; los demás los pierden.
+lightclay: Alarga Pantalla de Luz y Reflejo.
+whiteherb: Restaura una vez las características que hayan bajado.
+mentalherb: Cura una vez el enamoramiento, Mofa y efectos parecidos.
+powerherb: Permite usar al momento un movimiento que necesita carga.
+mirrorherb: Copia las subidas de características del rival.
+redcard: Al recibir un golpe, obliga al atacante a retirarse.
+ejectbutton: Quien lo lleva se retira al recibir un golpe.
+ejectpack: Quien lo lleva se retira cuando le bajan las características.
+widelens: Sube la Precisión de los movimientos.
+zoomlens: Sube la Precisión si actúa después del objetivo.
+metronome: Potencia un movimiento usado varias veces seguidas.
+protectivepads: Protege de los efectos por contacto.
+safetygoggles: Protege del daño del tiempo y de los movimientos de polvo.
+utilityumbrella: Quien lo lleva no nota los efectos de la lluvia ni del sol intenso.
+clearamulet: Impide que el rival baje las características de quien lo lleva.
+covertcloak: Bloquea los efectos secundarios de los movimientos rivales.
+punchingglove: Potencia los movimientos de puño y evita que hagan contacto.
+abilityshield: Impide que cambien la habilidad de quien lo lleva.
+throatspray: Sube el At. Esp. tras usar un movimiento de sonido.
+quickclaw: A veces permite actuar primero.
+damprock: Alarga la lluvia.
+heatrock: Alarga el sol intenso.
+smoothrock: Alarga las tormentas de arena.
+icyrock: Alarga la nieve.
+terrainextender: Alarga los efectos de campo.
+bigroot: Aumenta los PS recuperados con movimientos que absorben.
+bindingband: Aumenta el daño de los movimientos que atrapan.
+gripclaw: Los movimientos que atrapan duran más.
+shedshell: Permite retirarse aunque algo lo impida.
+roomservice: Baja la Velocidad con Espacio Raro.
+adrenalineorb: Sube la Velocidad si intimidan a quien lo lleva.
+absorbbulb: Sube el At. Esp. al recibir un movimiento de tipo Agua.
+cellbattery: Sube el Ataque al recibir un movimiento de tipo Eléctrico.
+luminousmoss: Sube la Def. Esp. al recibir un movimiento de tipo Agua.
+snowball: Sube el Ataque al recibir un movimiento de tipo Hielo.
+blunderpolicy: Sube mucho la Velocidad si falla un movimiento.
+toxicorb: Envenena gravemente a quien lo lleva.
+flameorb: Quema a quien lo lleva.
+laggingtail: Quien lo lleva siempre actúa el último.
+ironball: Baja la Velocidad y hace vulnerable a los movimientos de tipo Tierra.
+stickybarb: Daña cada turno a quien lo lleva y puede pegarse a quien haga contacto.
+sitrusberry: Recupera muchos PS cuando queda la mitad o menos.
+oranberry: Recupera unos pocos PS cuando queda la mitad o menos.
+lumberry: Cura cualquier problema de estado.
+cheriberry: Cura la parálisis.
+chestoberry: Despierta a quien la lleva.
+pechaberry: Cura el veneno.
+rawstberry: Cura las quemaduras.
+aspearberry: Descongela a quien la lleva.
+persimberry: Cura la confusión.
+figyberry: Recupera PS cuando queda 1/4 o menos.
+wikiberry: Recupera PS cuando queda 1/4 o menos.
+magoberry: Recupera PS cuando queda 1/4 o menos.
+aguavberry: Recupera PS cuando queda 1/4 o menos.
+iapapaberry: Recupera PS cuando queda 1/4 o menos.
+liechiberry: Sube el Ataque con 1/4 de los PS o menos.
+ganlonberry: Sube la Defensa con 1/4 de los PS o menos.
+salacberry: Sube la Velocidad con 1/4 de los PS o menos.
+petayaberry: Sube el At. Esp. con 1/4 de los PS o menos.
+apicotberry: Sube la Def. Esp. con 1/4 de los PS o menos.
+lansatberry: Aumenta la probabilidad de golpe crítico con 1/4 de los PS o menos.
+starfberry: Sube mucho una característica al azar con 1/4 de los PS o menos.
+micleberry: Con 1/4 de los PS o menos, el próximo movimiento no falla.
+custapberry: Actúa primero con 1/4 de los PS o menos.
+jabocaberry: Daña al atacante al recibir un movimiento físico.
+rowapberry: Daña al atacante al recibir un movimiento especial.
+keeberry: Sube la Defensa al recibir un movimiento físico.
+marangaberry: Sube la Def. Esp. al recibir un movimiento especial.
+enigmaberry: Recupera PS al recibir un golpe muy eficaz.
+leppaberry: Recupera PP de un movimiento que se ha agotado.
+youth-candy: Baja 30 puntos el declive de un Pokémon evolucionado del todo (mínimo, 0 %). Una vez en la vida por Pokémon.
+
+[nombres.abilityDesc]
+adaptability: Potencia aún más los movimientos cuyo tipo coincida con el suyo.
+aerilate: Convierte los movimientos de tipo Normal en tipo Volador y aumenta ligeramente su potencia.
+aftermath: Daña al Pokémon que le ha dado el golpe de gracia con un movimiento de contacto.
+airlock: Neutraliza todos los efectos del tiempo atmosférico.
+analytic: Aumenta la potencia de su movimiento si es el último en atacar.
+angerpoint: Si recibe un golpe crítico, monta en cólera y su Ataque aumenta al máximo.
+angershell: Cuando un ataque reduce sus PS a la mitad, un arrebato de cólera reduce su Defensa y su Defensa Especial, pero aumenta su Ataque, su Ataque Especial y su Velocidad.
+anticipation: Prevé los movimientos peligrosos del rival.
+arenatrap: Evita que el rival huya o sea cambiado por otro.
+armortail: La extraña cola que le envuelve la cabeza impide al rival usar movimientos con prioridad contra él y sus aliados.
+aromaveil: Se protege a sí mismo y a sus aliados de efectos que impiden usar movimientos.
+asoneglastrier: El Pokémon tiene dos habilidades: Relincho Blanco de Glastrier y Nerviosismo de Calyrex.
+asonespectrier: El Pokémon tiene dos habilidades: Relincho Negro de Spectrier y Nerviosismo de Calyrex.
+aurabreak: Invierte los efectos de las habilidades de auras, por lo que reduce la potencia de ciertos movimientos en vez de aumentarla.
+baddreams: Inflige daño a cualquier rival que esté dormido.
+ballfetch: Si no lleva equipado ningún objeto, recupera la Poké Ball del primer intento de captura fallido.
+battery: Potencia los ataques especiales de los aliados.
+battlearmor: La robusta coraza que lo protege bloquea los golpes críticos.
+battlebond: Al derrotar a un Pokémon, los vínculos con su Entrenador se refuerzan y aumentan su Ataque, su Ataque Especial y su Velocidad.
+beadsofruin: Reduce la Defensa Especial de todos los demás Pokémon con el poder de sus abalorios malditos.
+beastboost: Al derrotar a un Pokémon, aumenta su característica más fuerte.
+berserk: Aumenta su Ataque Especial si sus PS se ven reducidos a la mitad debido a algún ataque.
+bigpecks: Impide que otros Pokémon le reduzcan la Defensa.
+blaze: Potencia sus movimientos de tipo Fuego cuando le quedan pocos PS.
+bulletproof: No le afectan las bombas ni algunos proyectiles.
+cheekpouch: Recupera PS al comer cualquier baya.
+chillingneigh: Al derrotar a un objetivo, emite un relincho gélido y aumenta su Ataque.
+chlorophyll: Aumenta su Velocidad cuando hace sol.
+clearbody: Evita que se reduzcan sus características a causa de movimientos o habilidades de otros Pokémon.
+cloudnine: Anula todos los efectos del tiempo atmosférico.
+colorchange: Adopta el tipo del último movimiento del que es blanco.
+comatose: No despierta jamás de su profundo letargo e incluso ataca dormido.
+commander: Si al entrar en combate coincide con un Dondozo aliado, se cuela en el interior de su boca para tomar el control.
+competitive: Aumenta mucho su Ataque Especial cuando el rival le reduce cualquiera de sus características.
+compoundeyes: Aumenta la precisión de sus movimientos.
+contrary: Invierte los cambios en las características: bajan cuando les toca subir y suben cuando les toca bajar.
+corrosion: Puede envenenar incluso a Pokémon de tipo Acero o Veneno.
+costar: Al entrar en combate, copia los cambios en las características de su aliado.
+cottondown: Al ser alcanzado por un ataque, suelta una pelusa de algodón que reduce la Velocidad de todos los demás Pokémon.
+cudchew: Cuando ingiere una baya, la regurgita al final del siguiente turno y se la come por segunda vez.
+curiousmedicine: Al entrar en combate, rezuma una substancia medicinal por la caracola que revierte los cambios en las características de los aliados.
+cursedbody: Puede anular el movimiento usado en su contra.
+cutecharm: Puede causar enamoramiento al Pokémon que lo ataque con un movimiento de contacto.
+damp: Aumenta la humedad del entorno y evita que se puedan utilizar movimientos explosivos, tales como Autodestrucción.
+dancer: Puede copiar inmediatamente cualquier movimiento de baile que haya usado otro Pokémon presente en el combate.
+darkaura: Aumenta la potencia de los movimientos de tipo Siniestro de todos los Pokémon.
+dauntlessshield: Aumenta su Defensa al entrar en combate por primera vez.
+dazzling: Desconcierta al rival y le impide usar movimientos con prioridad contra él y sus aliados.
+defeatist: Cuando sus PS se ven reducidos a la mitad, se cansa tanto que su Ataque y su Ataque Especial también se ven reducidos a la mitad.
+defiant: Aumenta mucho su Ataque cuando el rival le reduce cualquiera de sus características.
+deltastream: Altera el clima para anular las vulnerabilidades del tipo Volador.
+desolateland: Altera el clima para anular los ataques de tipo Agua.
+disguise: Puede eludir un ataque valiéndose de la tela que le cubre el cuerpo una vez por combate.
+download: Compara la Defensa y la Defensa Especial del rival para ver cuál es inferior y aumenta su propio Ataque o Ataque Especial según sea lo más eficaz.
+dragonsmaw: Potencia los movimientos de tipo Dragón.
+drizzle: Hace que llueva al entrar en combate.
+drought: El tiempo pasa a ser soleado al entrar en combate.
+dryskin: Pierde PS si hace sol y los recupera si llueve o recibe un movimiento de tipo Agua. Los movimientos de tipo Fuego, por su parte, le hacen más daño de lo normal.
+earlybird: Si se duerme, tardará la mitad de tiempo en despertarse.
+eartheater: Si lo alcanza un movimiento de tipo Tierra, recupera PS en vez de sufrir daño.
+effectspore: Puede dormir, envenenar o paralizar al Pokémon que lo ataque con un movimiento de contacto.
+electricsurge: Crea un campo eléctrico al entrar en combate.
+electromorphosis: Su cuerpo se carga de electricidad al recibir daño, lo que potencia su siguiente movimiento de tipo Eléctrico.
+emergencyexit: Abandona el terreno de combate cuando sus PS se ven reducidos a la mitad para evitar males mayores.
+fairyaura: Aumenta la potencia de los movimientos de tipo Hada de todos los Pokémon.
+filter: Mitiga el daño que le infligen los movimientos supereficaces.
+flamebody: Puede quemar al Pokémon que lo ataque con un movimiento de contacto.
+flareboost: Aumenta la potencia de sus ataques especiales cuando sufre quemaduras.
+flashfire: Si lo alcanza algún movimiento de tipo Fuego, potencia sus propios movimientos de dicho tipo.
+flowergift: Si hace sol, aumenta su Ataque y su Defensa Especial, así como los de sus aliados.
+flowerveil: Evita que los Pokémon de tipo Planta aliados sufran problemas de estado o que les reduzcan sus características.
+fluffy: Reduce a la mitad el daño recibido por los movimientos de contacto, pero duplica el que le infligen los de tipo Fuego.
+forecast: Cambia a tipo Agua, Fuego o Hielo en función del tiempo atmosférico.
+forewarn: Revela uno de los movimientos del rival al entrar en combate.
+friendguard: Reduce el daño que sufren los aliados.
+frisk: Puede ver el objeto que lleva el rival al entrar en combate.
+fullmetalbody: Evita que se reduzcan sus características a causa de movimientos o habilidades de otros Pokémon.
+furcoat: Reduce a la mitad el daño que recibe de ataques físicos.
+galewings: Da prioridad a los movimientos de tipo Volador si sus PS están al máximo.
+galvanize: Convierte los movimientos de tipo Normal en tipo Eléctrico y aumenta ligeramente su potencia.
+gluttony: Cuando sus PS se ven reducidos a la mitad, engulle la baya que normalmente solo se comería cuando le quedasen pocos PS.
+goodasgold: Su robusto cuerpo de oro inoxidable lo hace inmune frente a movimientos de estado de otros Pokémon.
+gooey: Reduce la Velocidad del Pokémon que lo ataque con un movimiento de contacto.
+gorillatactics: Aumenta su Ataque, pero solo puede usar el primer movimiento escogido.
+grasspelt: Aumenta su Defensa si hay un campo de hierba en el terreno de combate.
+grassysurge: Crea un campo de hierba al entrar en combate.
+grimneigh: Al derrotar a un objetivo, emite un relincho aterrador y aumenta su Ataque Especial.
+guarddog: Aumenta su Ataque si sufre los efectos de Intimidación. También anula movimientos y objetos que fuercen el cambio de Pokémon.
+gulpmissile: Tras usar Surf o Buceo, emerge con una presa en la boca. Al recibir daño, ataca escupiéndola.
+guts: Si sufre un problema de estado, se arma de valor y aumenta su Ataque.
+hadronengine: Crea un campo eléctrico al entrar en combate. Si hay un campo eléctrico, su Ataque Especial aumenta gracias a su motor futurista.
+harvest: Puede reutilizar varias veces una misma baya.
+healer: A veces cura los problemas de estado de un aliado.
+heatproof: Su cuerpo, resistente al calor, reduce a la mitad el daño recibido por movimientos de tipo Fuego.
+heavymetal: Duplica su peso.
+honeygather: Puede que encuentre Miel una vez concluido el combate.
+hospitality: Al entrar en combate, restaura algunos PS de su aliado como muestra de hospitalidad.
+hugepower: Duplica la potencia de sus ataques físicos.
+hungerswitch: Alterna entre su Forma Saciada y Forma Voraz al final de cada turno.
+hustle: Aumenta su Ataque, pero reduce su Precisión.
+hydration: Cura los problemas de estado si está lloviendo.
+hypercutter: Evita que otros Pokémon le reduzcan el Ataque.
+icebody: Recupera PS de forma gradual cuando nieva.
+iceface: Absorbe el daño de un ataque físico con el hielo de la cabeza, tras lo cual cambia de forma. El hielo se regenerará la próxima vez que nieve.
+icescales: Las gélidas escamas que protegen su cuerpo reducen a la mitad el daño que le infligen los ataques especiales.
+illuminate: Al iluminar el entorno, evita que su Precisión se reduzca.
+illusion: Adopta el aspecto del último Pokémon del equipo al entrar en combate para desconcertar al rival.
+immunity: Su sistema inmunitario evita el envenenamiento.
+imposter: Se transforma en el Pokémon que tiene enfrente.
+infiltrator: Ataca sorteando las barreras o el sustituto del objetivo.
+innardsout: Al caer debilitado, inflige al atacante un daño equivalente a los PS que le quedaran antes de recibir el golpe de gracia.
+innerfocus: Gracias a su profunda concentración, no se amedrenta ante los ataques de otros Pokémon ni sufre los efectos de Intimidación.
+insomnia: Su resistencia al sueño le impide quedarse dormido.
+intimidate: Al entrar en combate, amilana al rival de tal manera que reduce su Ataque.
+intrepidsword: Aumenta su Ataque al entrar en combate por primera vez.
+ironbarbs: Inflige daño con sus púas de acero al Pokémon que lo ataque con un movimiento de contacto.
+ironfist: Aumenta la potencia de los movimientos con los puños.
+justified: Si lo alcanza un movimiento de tipo Siniestro, aumenta el Ataque debido a su integridad.
+keeneye: Su aguda vista evita que su Precisión se reduzca.
+klutz: No puede usar objetos equipados.
+leafguard: Evita los problemas de estado si hace sol.
+levitate: Su capacidad de flotar sobre el suelo le proporciona inmunidad frente a los movimientos de tipo Tierra.
+libero: Al entrar en combate, cambia su tipo al del primer movimiento que va a usar.
+lightmetal: Reduce a la mitad su peso.
+lightningrod: Atrae y neutraliza los movimientos de tipo Eléctrico, que además le aumentan el Ataque Especial.
+limber: Evita ser paralizado gracias a la flexibilidad de su cuerpo.
+lingeringaroma: Contagia la habilidad Olor Persistente al Pokémon que lo ataque con un movimiento de contacto.
+liquidooze: Exuda una secreción viscosa y tóxica de intenso hedor que hiere a quienes intentan drenarle PS.
+liquidvoice: Hace que todos sus movimientos que usan sonido pasen a ser de tipo Agua.
+longreach: Puede usar cualquier movimiento sin entrar en contacto con su objetivo.
+magicbounce: Puede devolver los movimientos de estado sin verse afectado por ellos.
+magicguard: Solo recibe daño de ataques.
+magician: Roba el objeto del Pokémon al que alcance con un movimiento.
+magmaarmor: Gracias al magma candente que lo envuelve, no puede ser congelado.
+magnetpull: Su magnetismo atrae a los Pokémon de tipo Acero y les impide huir o ser cambiados por otros.
+marvelscale: Si sufre un problema de estado, sus escamas especiales reaccionan y aumenta su Defensa.
+megalauncher: Aumenta la potencia de algunos movimientos de pulsos y auras.
+merciless: Hace que sus movimientos asesten siempre un golpe crítico si el objetivo está envenenado.
+mimicry: Cambia su tipo según el campo que haya en el terreno de combate.
+mindseye: Alcanza a Pokémon de tipo Fantasma con movimientos de tipo Normal o Lucha. Su Precisión no se puede reducir e ignora los cambios en la Evasión del objetivo.
+minus: Aumenta su Ataque Especial si un Pokémon aliado tiene la habilidad Más o la habilidad Menos.
+mirrorarmor: Refleja los efectos que reducen las características.
+mistysurge: Crea un campo de niebla al entrar en combate.
+moldbreaker: Sus movimientos no se ven afectados por la habilidad del objetivo.
+moody: Aumenta mucho una característica en cada turno, pero reduce otra.
+motordrive: Si lo alcanza un movimiento de tipo Eléctrico, aumenta su Velocidad en vez de sufrir daño.
+moxie: Al debilitar a un objetivo, su confianza se refuerza de tal manera que aumenta su Ataque.
+multiscale: Reduce el daño que sufre si sus PS están al máximo.
+multitype: Cambia su tipo al de la tabla que lleve.
+mummy: Contagia la habilidad Momia al Pokémon que lo ataque con un movimiento de contacto.
+myceliummight: El Pokémon siempre actúa con lentitud cuando usa movimientos de estado, pero estos no se ven afectados por la habilidad del objetivo.
+naturalcure: Sus problemas de estado desaparecen cuando se retira del combate.
+neuroforce: Potencia los ataques supereficaces.
+neutralizinggas: Anula los efectos de las habilidades de los demás Pokémon presentes mientras esté en el terreno de combate.
+noguard: Al quedar ambos expuestos, tanto sus movimientos como los del Pokémon que lo ataque acertarán siempre.
+normalize: Hace que todos sus movimientos se vuelvan de tipo Normal y aumenta ligeramente su potencia.
+oblivious: Su indiferencia evita que sea provocado, caiga presa del enamoramiento o sufra los efectos de Intimidación.
+opportunist: Copia las mejoras en las características del rival, aprovechándose de la situación.
+orichalcumpulse: El tiempo pasa a ser soleado cuando entra en combate. Si hace mucho sol, su Ataque aumenta gracias a su pulso primigenio.
+overcoat: No recibe daño de las tormentas de arena ni sufre los efectos causados por polvos o esporas.
+overgrow: Potencia sus movimientos de tipo Planta cuando le quedan pocos PS.
+owntempo: Como le gusta hacer las cosas a su manera, no le afecta la confusión ni sufre los efectos de Intimidación.
+parentalbond: Une fuerzas con su cría y ataca dos veces.
+pastelveil: Se protege a sí mismo y a sus aliados del envenenamiento.
+perishbody: Si lo alcanza un movimiento de contacto, se debilitará al cabo de 3 turnos, así como el atacante, a menos que abandonen el terreno de combate.
+pickpocket: Roba el objeto del Pokémon que lo ataque con un movimiento de contacto.
+pickup: Puede recoger objetos que otros Pokémon hayan usado, o bien aquellos que encuentre en plena aventura.
+pixilate: Convierte los movimientos de tipo Normal en tipo Hada y aumenta ligeramente su potencia.
+plus: Aumenta su Ataque Especial si un Pokémon aliado tiene la habilidad Más o la habilidad Menos.
+poisonheal: Si resulta envenenado, recupera PS en vez de perderlos.
+poisonpoint: Puede envenenar al Pokémon que lo ataque con un movimiento de contacto.
+poisonpuppeteer: Los rivales que Pecharunt envenene con sus movimientos también sufrirán confusión.
+poisontouch: Puede envenenar al Pokémon al que ataque con un movimiento de contacto.
+powerconstruct: Cuando sus PS se ven reducidos a la mitad, las células se reagrupan y adopta su Forma Completa.
+powerofalchemy: Reacciona copiando la habilidad de un aliado debilitado.
+powerspot: Potencia los movimientos de los Pokémon adyacentes.
+prankster: Sus movimientos de estado tienen prioridad alta.
+pressure: Presiona al rival de tal manera que este consume más PP al usar sus movimientos.
+primordialsea: Altera el clima para anular los ataques de tipo Fuego.
+prismarmor: Mitiga el daño que le infligen los movimientos supereficaces.
+propellertail: Ignora los efectos de las habilidades o los movimientos que permiten a un Pokémon centrar la atención sobre sí.
+protean: Al entrar en combate, cambia su tipo al del primer movimiento que va a usar.
+protosynthesis: Si hace sol o lleva un tanque de Energía Potenciadora, aumenta su característica más alta.
+psychicsurge: Crea un campo psíquico al entrar en combate.
+punkrock: Potencia los movimientos que usan sonido y reduce a la mitad el daño que le infligen dichos movimientos.
+purepower: Duplica la potencia de sus ataques físicos gracias al yoga.
+purifyingsalt: Su sal pura lo protege de los problemas de estado y reduce a la mitad el daño que recibe de ataques de tipo Fantasma.
+quarkdrive: Si hay un campo eléctrico en el terreno de combate o lleva un tanque de Energía Potenciadora, aumenta su característica más alta.
+queenlymajesty: Intimida al rival y le impide usar movimientos con prioridad contra él y sus aliados.
+quickdraw: A veces, puede atacar el primero.
+quickfeet: Aumenta su Velocidad si sufre problemas de estado.
+raindish: Recupera PS de forma gradual cuando llueve.
+rattled: Si lo alcanza un ataque de tipo Siniestro, Bicho o Fantasma, o si sufre los efectos de Intimidación, el miedo hace que aumente su Velocidad.
+receiver: Adquiere la habilidad de un aliado debilitado.
+reckless: Potencia los movimientos que también dañan al usuario.
+refrigerate: Convierte los movimientos de tipo Normal en tipo Hielo y aumenta ligeramente su potencia.
+regenerator: Recupera unos pocos PS cuando se retira del combate.
+ripen: Hace madurar las bayas, por lo que duplica sus efectos.
+rivalry: Si el objetivo es del mismo sexo, su competitividad le lleva a infligir más daño. Si es del sexo contrario, en cambio, el daño será menor.
+rkssystem: Cambia su tipo según el disco que lleve instalado.
+rockhead: No pierde PS al usar movimientos que también hieren al usuario.
+rockypayload: Potencia los movimientos de tipo Roca.
+roughskin: Hiere con su piel áspera al Pokémon que lo ataque con un movimiento de contacto.
+runaway: Puede escapar de cualquier Pokémon salvaje.
+sandforce: Potencia los movimientos de tipo Tierra, Acero y Roca durante las tormentas de arena.
+sandrush: Aumenta su Velocidad durante las tormentas de arena.
+sandspit: Provoca una tormenta de arena al recibir un ataque.
+sandstream: Crea una tormenta de arena al entrar en combate.
+sandveil: Aumenta su Evasión durante las tormentas de arena.
+sapsipper: Si lo alcanza un movimiento de tipo Planta, aumenta su Ataque en vez de sufrir daño.
+schooling: Forma bancos con sus congéneres cuando tiene muchos PS, lo cual le otorga más fuerza. Cuando le quedan pocos PS, el banco se dispersa.
+scrappy: Alcanza a Pokémon de tipo Fantasma con movimientos de tipo Normal o Lucha. Además, no sufre los efectos de Intimidación.
+screencleaner: Anula los efectos de Pantalla de Luz, Reflejo y Velo Aurora tanto de rivales como de aliados al entrar en combate.
+seedsower: Crea un campo de hierba al recibir un ataque.
+serenegrace: Aumenta la probabilidad de que los movimientos causen efectos secundarios.
+shadowshield: Reduce el daño que sufre si sus PS están al máximo.
+shadowtag: Pisa la sombra del rival para impedir que huya o lo cambien por otro.
+sharpness: Aumenta la potencia de los movimientos cortantes.
+shedskin: Puede curar sus problemas de estado al mudar la piel.
+sheerforce: Aumenta la potencia de sus movimientos en detrimento de los efectos secundarios, que se ven anulados.
+shellarmor: La robusta coraza que lo protege bloquea los golpes críticos.
+shielddust: El polvo de escamas que lo envuelve lo protege de los efectos secundarios de los ataques recibidos.
+shieldsdown: Rompe su coraza cuando sus PS se ven reducidos a la mitad y adopta una forma ofensiva.
+simple: Duplica los cambios en las características.
+skilllink: Ejecuta siempre los movimientos de ataque múltiple con el número máximo de golpes.
+slowstart: Reduce a la mitad su Ataque y su Velocidad durante cinco turnos.
+slushrush: Aumenta su Velocidad cuando nieva.
+sniper: Potencia los golpes críticos que asesta aún más de lo normal.
+snowcloak: Aumenta su Evasión cuando nieva.
+snowwarning: Invoca una nevada al entrar en combate.
+solarpower: Si hace sol, aumenta su Ataque Especial, pero pierde PS en cada turno.
+solidrock: Mitiga el daño que le infligen los movimientos supereficaces.
+soulheart: Aumenta su Ataque Especial cada vez que un Pokémon cae debilitado.
+soundproof: Su aislamiento acústico lo protege de movimientos que usan sonido.
+speedboost: Aumenta su Velocidad en cada turno.
+stakeout: Si el objetivo de su ataque es sustituido por otro, duplica el daño que infligirá.
+stall: Ejecuta su movimiento tras todos los demás.
+stalwart: Ignora los efectos de las habilidades o los movimientos que permiten a un Pokémon centrar la atención sobre sí.
+stamina: Aumenta su Defensa al recibir un ataque.
+stancechange: Adopta la Forma Filo al lanzar un ataque, o bien la Forma Escudo si usa el movimiento Escudo Real.
+static: La electricidad estática que lo envuelve puede paralizar al Pokémon que lo ataque con un movimiento de contacto.
+steadfast: Cada vez que se amedrenta, aumenta su Velocidad debido a su voluntad inquebrantable.
+steamengine: Si lo alcanza un movimiento de tipo Fuego o Agua, aumenta muchísimo su Velocidad.
+steelworker: Potencia los movimientos de tipo Acero.
+steelyspirit: Potencia los movimientos de tipo Acero del Pokémon y sus aliados.
+stench: Puede amedrentar a un Pokémon al atacarlo debido al mal olor que emana.
+stickyhold: Los objetos se quedan pegados a su cuerpo, por lo que no pueden robárselos.
+stormdrain: Atrae y neutraliza los movimientos de tipo Agua, que además le aumentan el Ataque Especial.
+strongjaw: Su robusta mandíbula le confiere una mordedura mucho más potente.
+sturdy: El Pokémon no puede debilitarse de un solo golpe cuando tiene los PS al máximo. También evita los movimientos fulminantes.
+suctioncups: Sus ventosas se aferran al suelo, con lo cual anula movimientos y objetos que fuercen el cambio de Pokémon.
+superluck: Su buena suerte aumenta la probabilidad de asestar golpes críticos.
+supersweetsyrup: Al entrar en combate por primera vez, esparce un aroma dulzón a néctar que reduce la Evasión del rival.
+supremeoverlord: Al entrar en combate, su Ataque y su Ataque Especial aumentan un poco por cada miembro del equipo que haya sido derrotado hasta el momento.
+surgesurfer: Duplica su Velocidad si hay un campo eléctrico en el terreno de combate.
+swarm: Potencia sus movimientos de tipo Bicho cuando le quedan pocos PS.
+sweetveil: No cae dormido y evita también que sus aliados se duerman.
+swiftswim: Aumenta su Velocidad cuando llueve.
+swordofruin: Reduce la Defensa de todos los demás Pokémon con el poder de su espada maldita.
+symbiosis: Pasa su objeto a un aliado cuando este use el suyo.
+synchronize: Contagia el envenenamiento, las quemaduras o la parálisis al Pokémon que le cause ese estado.
+tabletsofruin: Reduce el Ataque de todos los demás Pokémon con el poder de sus tablillas malditas.
+tangledfeet: Aumenta su Evasión si está confuso.
+tanglinghair: Reduce la Velocidad del Pokémon que lo ataque con un movimiento de contacto.
+technician: Aumenta la potencia de sus movimientos débiles.
+telepathy: Elude los ataques de los aliados durante el combate.
+teraformzero: Cuando Terapagos adopta la Forma Astral, anula todos los efectos del tiempo atmosférico y de los campos que haya en el terreno gracias a su poder oculto.
+terashell: Su caparazón encierra energía de todos los tipos. Gracias a ello, si sus PS están al máximo, el movimiento que lo alcance no será muy eficaz.
+terashift: Al entrar en combate, adopta la Forma Teracristal tras absorber la energía de su alrededor.
+teravolt: Sus movimientos no se ven afectados por la habilidad del objetivo.
+thermalexchange: Evita las quemaduras y, si lo alcanza un movimiento de tipo Fuego, aumenta su Ataque.
+thickfat: Gracias a la gruesa capa de grasa que lo protege, reduce a la mitad el daño que recibe de ataques de tipo Fuego o Hielo.
+tintedlens: Potencia los movimientos que no son muy eficaces, que infligen ahora un daño normal.
+torrent: Potencia sus movimientos de tipo Agua cuando le quedan pocos PS.
+toughclaws: Aumenta la potencia de los movimientos de contacto.
+toxicboost: Aumenta la potencia de sus ataques físicos cuando está envenenado.
+toxicchain: Gracias al poder de su cadena impregnada de toxinas, puede envenenar gravemente al Pokémon al que ataque.
+toxicdebris: Al recibir daño de un ataque físico, lanza una trampa de púas tóxicas a los pies del rival.
+trace: Copia la habilidad del rival al entrar en combate.
+transistor: Potencia los movimientos de tipo Eléctrico.
+triage: Da prioridad a los movimientos que restauran PS.
+truant: Al ejecutar un movimiento, descansará en el turno siguiente.
+turboblaze: Sus movimientos no se ven afectados por la habilidad del objetivo.
+unaware: Pasa por alto los cambios en las características de un Pokémon al atacarlo o recibir daño.
+unburden: Aumenta su Velocidad si usa o pierde el objeto que lleva.
+unnerve: Pone nervioso al rival y le impide comer bayas.
+unseenfist: Si usa un movimiento de contacto, puede infligir daño al objetivo aunque este se proteja.
+vesselofruin: Reduce el Ataque Especial de todos los demás Pokémon con el poder de su caldero maldito.
+victorystar: Aumenta su Precisión y la de sus aliados.
+vitalspirit: Su determinación le impide quedarse dormido.
+voltabsorb: Si lo alcanza un movimiento de tipo Eléctrico, recupera PS en vez de sufrir daño.
+wanderingspirit: Si lo alcanza un movimiento de contacto, intercambia su habilidad con la del atacante.
+waterabsorb: Si lo alcanza un movimiento de tipo Agua, recupera PS en vez de sufrir daño.
+waterbubble: Reduce el daño que le provocan los movimientos de tipo Fuego y es inmune a las quemaduras.
+watercompaction: Aumenta mucho su Defensa si lo alcanza un movimiento de tipo Agua.
+waterveil: Evita las quemaduras gracias a la capa de agua que lo envuelve.
+weakarmor: Al recibir daño de un ataque físico, se reduce su Defensa, pero aumenta mucho su Velocidad.
+wellbakedbody: Si lo alcanza un movimiento de tipo Fuego, aumenta mucho su Defensa en vez de sufrir daño.
+whitesmoke: El humo blanco que lo protege evita que otros Pokémon le reduzcan las características.
+wimpout: Se asusta y abandona el terreno de combate cuando sus PS se ven reducidos a la mitad.
+windpower: Su cuerpo se carga de electricidad si lo alcanza un movimiento que usa viento, lo que potencia su siguiente movimiento de tipo Eléctrico.
+windrider: Si sopla un Viento Afín o lo alcanza un movimiento que usa viento, aumenta su Ataque. Tampoco recibe daño de este último.
+wonderguard: Gracias a un poder misterioso, solo le hacen daño los movimientos supereficaces.
+wonderskin: Presenta una mayor resistencia ante los movimientos de estado.
+zenmode: Cambia de forma si sus PS se ven reducidos a la mitad o menos.
+zerotohero: Adopta la Forma Heroica cuando se retira del combate.
+battlebond.rules015a: Si debilita a un rival, se estrecha el vínculo con su Entrenador y se transforma en Greninja Ash. Su Shuriken de Agua se vuelve más potente.
+dragonize: Sus movimientos de tipo Normal pasan a ser de tipo Dragón y pegan un 20 % más.
+eelevate: Flota sobre el suelo: es inmune a los movimientos de tipo Tierra, a las Púas, a las Púas Tóxicas y a la Red Viscosa. Si debilita a un rival con un ataque, sube 1 nivel su característica más alta.
+firemane: Sus movimientos de tipo Fuego pegan un 50 % más.
+megasol: Aunque no haya sol, usa sus movimientos como si brillara con intensidad.
+piercingdrill: Sus movimientos de contacto alcanzan también a quien se protege y le hacen 1/4 del daño. Se activan los demás efectos, salvo los de la protección.
+spicyspray: Si recibe daño de un movimiento, quema al atacante.

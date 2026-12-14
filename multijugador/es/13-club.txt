@@ -1,0 +1,549 @@
+# Club: detalles del Pokémon, inventario, contratos, cuentas, personal y ficha del club.
+[club]
+backToSquad: ← Volver a la plantilla
+navPrev: ◀ Anterior
+navNext: Siguiente ▶
+navPos: {index} / {total}
+back: ← Atrás
+detailNotFound: No se ha encontrado el Pokémon.
+watchAdded: Añadido a tu lista de seguimiento (está en Fichajes)
+watchRemoved: Quitado de tu lista de seguimiento
+watchTitle: Añadir o quitar del seguimiento
+watchAdd: Seguir
+watchRemove: Dejar de seguir
+watchAddedMon: Ahora sigues a {mon} (Fichajes › Seguimiento).
+watchNoteTitle: Nota de seguimiento: {name}
+watchNoteLabel: Nota
+watchNotePlaceholder: p. ej.: ficharlo al abrir el mercado, por menos de 300k
+watchNoteHint: Hasta {max} caracteres. Se ve en Fichajes › Seguimiento. Déjala vacía si no quieres nota.
+watchNoteSave: Guardar
+watchNoteSkip: Sin nota
+watchRemovedMon: Ya no sigues a {mon}.
+listedToast: Puesto en venta (las ofertas llegarán con el mercado abierto)
+listingCancelled: Ya no está en venta
+sellTitle: Poner en venta a {name}
+sellConfirm: Poner en venta
+sellAskingLabel: Precio (G)
+sellAskingAria: Precio
+sellHelp: Valor público: {value}. Cuanto más pidas, menos ofertas recibirás. Las ofertas se aceptan o rechazan en Fichajes.
+sellPriceGuide: Precio recomendado: {price}. Clubes que ahora pueden pagarlo y tienen interés: {count}. Que oferten depende de sus otros objetivos.
+sellNoBuyers: Ahora ningún club cumple las condiciones de compra, ni siquiera con el precio mínimo.
+captainMake: © Hacer capitán
+captainUnset: © Quitar de capitán
+captainMakeHelp: Hacer capitán (+10 puntos de daño de ataque mientras está en el campo en partidos del primer equipo)
+sellButton: Poner en venta
+notForSale: Intransferible
+notForSaleRemove: Quitar intransferible
+notForSaleSet: Marcado como intransferible
+notForSaleRemoved: Ya no es intransferible
+notForSaleHelp: Bloquea las ofertas nuevas y cierra el anuncio y las pujas que haya por este Pokémon.
+sellButtonHelp: Fija un precio y ponlo en la lista de ventas
+sellCancelButton: Quitar de la venta
+profileUnregistered: Sin inscribir
+profileUnregisteredTip: Es del club, pero no está inscrito ni en el primer equipo ni en el filial.
+repriceButton: Cambiar precio
+repriceTitle: Cambiar el precio de {name}
+repriceConfirm: Cambiar
+repriceHelp: El anuncio sigue siendo el mismo. Precio actual: {price}.
+repricePromiseHelp: Le prometiste dejarle salir: si bajas el precio, cumples la promesa. No puedes subirlo.
+repricedToast: Precio cambiado
+sellCancelHelp: En venta por {price}
+youthCandyUsedBadge: 🍬 {name}: usado
+youthCandyUsedTitle: Usado el {date} · Declive −{drop} puntos · Valor +{bonus|money}
+readOnlyTitle: No es uno de tus Pokémon: solo puedes consultarlo
+detailMatchLock: Está jugando un partido: hasta que acabe el último set no se puede cambiar el objeto, enseñar movimientos, usar mentas ni piedras, ni ponerlo en venta.
+panelStats: Valores individuales B′ · Características efectivas E
+detailGrowthTip: Incluir o no el crecimiento en las seis características, las de combate y el OVR.
+statsLegendBase: Sin crecimiento · Las dos columnas muestran los valores base (B′).
+statsLegendBattleBase: Última columna: características de combate a nivel {level} sin crecimiento, con la naturaleza incluida.
+statsLegend: El número junto a cada característica incluye el crecimiento. La mejora sale en verde. El número tras la barra es su valor base (B′).
+statGrowthChange: Sin crecimiento {base} → con crecimiento {shown} (+{gain})
+statsLegendBattle: Última columna: características de combate a nivel {level} (con la naturaleza, como en los partidos)
+ovrFormula: (suma B′ + INT×50 + DET)
+ovrFormulaGrown: (Σ B′ × multiplicador de crecimiento + INT×50 + DET)
+rowBPrimeSum: Suma B′
+ivTopShare: Mejor {n} % de su especie en características
+ovrTopShare: Mejor {n} % de su especie en OVR
+ovrRankTip: Según el OVR (IV, INT y DET juntos). La línea de IV solo cuenta los IV.
+ivRankTip: Porcentaje de recién nacidos de su especie con una suma de valores individuales mayor (el crecimiento va aparte). A los evolucionados se les clasifica por la forma en la que nacieron, así que el puesto no cambia al evolucionar.\nOVR = valores individuales (suma B′) + INT×50 + DET.
+statsTabNormal: Normal
+statsTabTemp: Evolución temporal
+tempEvoTabTip: Lleva un objeto que le permite transformarse en combate. Aquí se ven sus características transformado: B′ y E de esa forma (con el crecimiento actual), OVR, DET, INT, tipo y habilidad. Una forma de evolución especial tiene características propias, sorteadas cuando nació el Pokémon (hasta 1,5 veces las base de la forma); su OVR siempre supera al de la forma final, aunque alguna característica puede ser menor. Los PS no cambian, salvo que la forma los cambie en los juegos originales.
+tempEvoNote: Solo en combate y si lleva el objeto
+tempEvoNoteMove: Solo en combate y si conoce {move}
+tempEvoVhLimit: Muy difícil: solo puede megaevolucionar un Pokémon por convocatoria.
+tempEvoVhStripped: Muy difícil: en tu convocatoria guardada hay más de una megaevolución, así que este Pokémon no megaevolucionará en los partidos.
+tempEvoTrigger: Se activa con
+tempEvoFormMoves: Movimiento de la forma (en combate)
+gmaxEvoTabTip: Tiene el Factor Gigamax y su forma actual puede gigamaxizarse. Aquí se ve su aspecto Gigamax, sus características de combate a nivel {level} (PS máximos ×{mult}), cuánto dura y qué lo activa.
+gmaxEvoName: {species} Gigamax
+gmaxEvoColNow: Ahora
+gmaxEvoTrigger: Gigamax activado + Maximuñequera del club · automático al entrar · una vez por equipo y set
+gmaxEvoRowDuration: Duración
+gmaxEvoDuration: {count} turno · no puede ser cambiado · al acabar conserva la proporción de PS || {count} turnos · no puede ser cambiado · al acabar conserva la proporción de PS
+gmaxEvoRowMoves: Movimientos
+gmaxEvoMoves: Sus movimientos pasan a ser Movimientos Dinamax: los ataques de tipo {type} se convierten en el Movimiento Gigamax {move}, y los de estado, en {guard}
+gmaxEvoHp: PS máximos ×{mult} ({base} → {hp}); el resto de características, el tipo y la habilidad no cambian
+gmaxEvoNoTypeMove: No conoce ningún ataque de tipo {type}, así que no puede usar {move}.
+gmaxEvoHeldZ: Lleva un cristal Z y no puede gigamaxizarse.
+gmaxEvoStatusOn: Gigamax está activado.
+gmaxEvoStatusOff: Gigamax está desactivado: actívalo en Recurso especial de combate, en esta pantalla.
+gmaxEvoStatusOffWhy: Gigamax está desactivado: {reason}
+statsTabBattle: Formas de combate
+battleFormTabTip: Esta especie cambia de forma durante el partido por su habilidad o un movimiento. Aquí se ven, para este Pokémon, las características efectivas E y las de combate a nivel {level} de cada forma junto a las de la forma base, qué provoca el cambio y qué sigue igual.
+bfColBase: Forma base
+bfColLevel: Nv. {level}
+bfMainForm: Combate sobre todo con esta forma
+bfPermanent: Dura hasta el final del set
+bfTemporary: Temporal: al cambiarlo vuelve a la forma base
+bfStatsSame: Mismas características que la forma base: solo cambia el aspecto.
+bfStatsSameType: Mismas características que la forma base: solo cambian el aspecto y el tipo.
+bfRowHp: PS
+bfSame: no cambia
+bfDetIntNote: DET e INT mantienen los valores de la forma base
+bfScaleNote: E de la forma = E de la forma base × (característica base de la forma ÷ la de la forma base), el mismo cálculo que usa el partido. Valores con el físico al 100 %: en un partido, el físico modifica por igual en todas las formas las características que no son PS.
+bfScaleNote015: Como en una evolución especial, cada forma tiene características propias, sorteadas cuando nació el Pokémon (hasta 1,5 veces las base de la forma). Su OVR supera al de la forma base, aunque alguna característica puede ser menor; las formas con menos características base en total, como la Forma Meteorito de Minior, no tienen ese mínimo. Los PS son los de la forma base, salvo que la forma los cambie en los juegos originales (p. ej., Zygarde Completo). El partido usa estos mismos valores. Se muestran con el físico al 100 %: en un partido, el físico modifica por igual en todas las formas las características que no son PS.
+rowType: Tipo
+rowNature: Naturaleza
+rowAbility: Habilidad
+rowCondition: Físico
+rowSatisfaction: Satisfacción
+exemptNoComplaint: No puede jugar por las reglas: no se queja por los minutos
+exemptTrainingCenter: Motivo: esta temporada está en el centro de entrenamiento
+exemptLegendDivision: Motivo: los Pokémon legendarios solo se pueden inscribir en 1.ª División
+exemptTypeCup: Motivo: convocado para la Copa Next
+exemptInjured: Motivo: lesionado
+exemptResting: Descansando (como le prometiste)
+exemptRecovering: Recuperándose de una lesión (físico limitado): las semanas que juegue se valoran como siempre
+exemptNoComplaintRest: No se queja por los minutos
+rowSharpness: Ritmo de competición
+rowMorale: Moral
+rowValue: Valor público
+rowContract: Contrato
+contractLine: {until} · sueldo {wage}/temporada
+contractLineLoan: {until} · sueldo/temporada {wage}
+morale1: Pésima
+morale2: Mala
+morale3: Normal
+morale4: Buena
+morale5: Excelente
+panelGrowth: Crecimiento (0–10)
+growthXpTitle: Experiencia total / la que hace falta para el siguiente grado
+growthMax:  (máx.)
+growthHelp: Cada grado suma un 10 % a esa característica. La cifra junto a cada barra es la experiencia que falta para el siguiente grado.
+growthHelp015: Cada grado sube un {atk} % el Ataque y el At. Esp. (×{atkMax} en grado 10) y un {other} % los PS, la Defensa, la Def. Esp. y la Velocidad (×{otherMax}). La cifra junto a cada barra es la experiencia que falta para el siguiente grado.
+panelEvoRate: Evolución
+evoRateRule: Sube un {rate} % por cada turno en el campo en un partido (cuentan hasta {cap}, así que un partido ganado del primer equipo da como mucho un {max} %). Victoria ×{win}, derrota ×{loss}; los partidos del filial también cuentan, ×{academy}. Al {full} % evoluciona justo después de ese partido (si necesita una piedra evolutiva o lealtad al club, espera en el {full} %).
+evoDone: Evolucionado del todo: ya no sube más.
+evoRerollNote: Al evolucionar se sortean de nuevo los cuatro movimientos para la nueva especie (con al menos un ataque de su propio tipo).
+panelTwilight: Declive
+twilightPending: El declive sube un {rate} % por partido jugado ({matches} partidos hasta el 100 %). A partir del 100 %, los grados de crecimiento bajan poco a poco en cada partido. Los Pokémon evolucionados del todo también crecen más despacio.
+twilightYears: En declive: sus grados de crecimiento bajan con cada partido.
+panelEvoLine: Línea evolutiva
+evoForecast: Previsión de mejora al evolucionar
+evoForecastTitle: Contrata un ojeador para ver un grado de E a S y su precisión
+evoForecastValue: {grade} (precisión {rate})
+evoFinal: Evolución final
+evoNoScout: ? Sin ojeador
+evoBranch: Previsión de sus posibles evoluciones: {name} (precisión {acc})
+evoSpecial: Evolución especial: {info}
+evoSpecialUnknown: sin previsión (solo un ojeador de grado S puede prever cuánto mejora)
+evoSpecialGain: {name}, mejora {gain}
+evoSpecialForms: Evoluciones especiales posibles: {forms}
+panelMoves: Movimientos y objeto equipado
+movePower: Potencia
+moveAccuracy: Precisión
+moveSureHit: No falla
+heldItem: Objeto equipado
+panelTraitScout: Informe de rasgos del ojeador
+panelTrait: Informe de rasgos
+panelSeasonRecord: Historial (todos los clubes y temporadas)
+recMatches: Partidos
+recTurns: Turnos en el campo
+panelHiddenTraits: Rasgos ocultos (se revelan al retirarse)
+hiddenTraitsNote: De 1 a 20 (10 = normal). Valores que antes solo podías intuir por las frases del ojeador.
+panelPreForms: Formas ya sorteadas
+formCol: Forma
+formStageCol: Fase
+formBSum: Suma B′
+formPassed: Forma anterior
+formCurrent: Actual
+formFuture: Evolución futura
+formSpecial: Forma especial
+itemEquipped: Equipado: {item}
+itemUnequipped: Objeto quitado
+equipAria: Objeto que equipar
+equipPick: Elige un objeto…
+equipButton: Equipar
+unequipButton: Quitar
+candyFed: Le has dado un Caramelo Sabiduría. La INT sube 1 punto
+candyUseTitle: Usar Caramelo Sabiduría
+candyButton: Caramelo
+evoOn: Evolución activada
+evoOff: Evolución desactivada
+evoToggleTip: Desactivada: se queda en el 100 % sin evolucionar. Los Pokémon que esperan una piedra o más lealtad dejan de crecer con los partidos, pero pueden crecer en el centro de entrenamiento. Si usas una piedra evolutiva, evolucionan igualmente.
+legendCandyName: Caramelo Sabiduría Dorado
+legendCandyDesc: INT +1 para un Pokémon de clase L. Una vez en la vida por Pokémon y aparte del Caramelo Sabiduría, así que uno de clase L puede comer los dos (la INT máxima sigue siendo 3).
+legendCandyButton: Caramelo Dorado
+legendCandyAsk: {name}: INT {from} → {to}. Este Pokémon no podrá comer otro Caramelo Sabiduría Dorado.
+legendCandyFed: Le has dado un Caramelo Sabiduría Dorado. La INT sube 1 punto
+legendCandyNotL: Solo los Pokémon de clase L pueden comer el Caramelo Sabiduría Dorado.
+legendCandyUsed: Este Pokémon ya ha comido un Caramelo Sabiduría Dorado.
+candyFeed: Dar
+candyAsk: INT {from} → {to}. Este Pokémon no podrá comer otro, así que piénsalo bien.
+youthFed: Le has dado {name}. Declive {from} → {to}
+youthUseTitle: Usar {name}
+youthButton: Juventud
+youthAskRate: Declive {from} → {to}{note}
+youthLeavesNote: : sale del declive y sus grados de crecimiento dejan de bajar.
+youthAskValue: Aumento fijo de valor: +{bonus|money} · el sueldo actual no cambia.
+youthAskOnce: {name}: solo una vez en la vida por Pokémon. Piénsalo bien.
+panelConsumables: Consumibles
+candyOwnedTitle: INT +1 · una vez en la vida por Pokémon · no vale con INT 3
+candyOwned: Caramelo Sabiduría ×{n}
+youthOwnedTitle: Baja el declive · solo evolucionados del todo · una vez en la vida por Pokémon
+youthOwned: {name} ×{n}
+candyHint: Dales los caramelos más abajo, en «Objetos y caramelos por Pokémon».
+chaosCandy: Caramelo Caos
+pureCandy: Caramelo Puro
+chaosCandyDesc: Redistribuye todos los valores individuales (B′) del Pokémon que lo come. Su OVR sin crecimiento no cambia, solo el reparto (el OVR con crecimiento puede variar un poco). También se redistribuyen los B′ de sus evoluciones, megaevoluciones y formas de combate. No toca los grados de crecimiento, la INT ni la DET. Cada Pokémon puede comer solo uno y no se puede deshacer.
+pureCandyDesc: Vuelve a sortear los cuatro movimientos de un Pokémon evolucionado del todo, entre los de su especie. Siempre sale un ataque de su propio tipo. Cada Pokémon puede comer solo uno y no se puede deshacer.
+chaosCandyConfirm: Vas a dar un Caramelo Caos a {mon}. Su OVR sin crecimiento ({ovr}) no cambia, pero sí el reparto de sus valores individuales (B′), que verás después. No se puede deshacer. ¿Se lo das?
+pureCandyConfirm: Vas a dar un Caramelo Puro a {mon}. Se sortean de nuevo sus cuatro movimientos (siempre sale un ataque de su tipo). No se puede deshacer. ¿Se lo das?
+chaosCandyFed: {mon} ha comido un Caramelo Caos. Se han redistribuido sus valores individuales (B′).
+pureCandyFed: {mon} ha comido un Caramelo Puro. Movimientos nuevos: {moves}
+candyFeedButton: Dar
+candyKindOwned: {name} ×{n}
+candyPickTitle: {item}: elige a quién dárselo
+candyPickNone: Ahora ninguno de tus Pokémon puede comerlo.
+candyEatenBadge: Ya lo comió
+candyBefore: Antes
+candyAfter: Después
+candyTotal: Total
+candyFormsNote: También se han redistribuido sus formas posteriores y su megaevolución (cada una conserva su OVR).
+candyNoneOwned: No tienes ninguno: pueden llegar cada mes a la Tienda o salir en la subasta.
+drivesHeader: Discos de movimiento ({n})
+drivesEmpty: No tienes Discos de movimiento. Cómpralos en Tienda › Discos de movimiento.
+drivesColDrive: Disco
+drivesColOwned: Tienes
+drivesColClub: Tu club
+driveLearnable: {count} Pokémon puede aprenderlo || {count} Pokémon pueden aprenderlo
+driveNoneLearn: Ningún Pokémon puede aprenderlo
+driveOnlyUnevolved: Solo podrían aprenderlo Pokémon sin evolucionar ({count}): espera a su evolución final
+driveUse: Usar…
+drivesNote: Los Discos de movimiento se gastan al usarlos. También puedes usarlos desde los detalles del Pokémon (Enseñar movimiento). Solo valen con Pokémon evolucionados del todo (al evolucionar se sortean de nuevo todos los movimientos) que no estén jugando un partido.
+invLocked: No se pueden cambiar objetos durante un partido (tampoco entre sets).
+panelItems: Objetos que tienes (equipables)
+panelKeyItems: Equipamiento del club
+keyItemsEmpty: No tienes equipamiento del club. Cómpralo en Tienda › Equipamiento del club.
+keyItemSince: Lo tienes desde el {date}
+zNoRing: El club no tiene Pulsera Z: no se pueden usar Movimientos Z.
+zNoMove: No conoce {move}: este cristal Z no se puede usar.
+zWrongSpecies: Este cristal Z solo vale para {species}.
+zNoTypeMove: No tiene movimientos de tipo {type}: este cristal Z no se puede usar.
+teraTypeLabel: Teratipo
+teraTypeTip: El tipo que adopta al teracristalizarse. Se fija al nacer y no cambia nunca.
+teraStellar: Astral
+teraStellarTip: Teracristalización Astral: potencia una vez los ataques de cada tipo.
+gmaxBadge: Puede gigamaxizarse
+gmaxBadgeTip: Tiene el Factor Gigamax. Si el club tiene una Maximuñequera, se gigamaxiza al entrar.
+gmaxLostOnEvo: Perderá Gigamax cuando evolucione.
+teraBlockedMega: Lleva una megapiedra: no se teracristalizará.
+teraBlockedZ: Lleva un cristal Z: no se teracristalizará.
+teraBlockedForm: Este Pokémon no puede teracristalizarse.
+gimmickPolicyTip: Regla general para teracristalización, Movimientos Z y Gigamax. Primero activa el recurso en los detalles de cada Pokémon (Movimiento Z = equipar un cristal Z); si nadie lo tiene activado, no se usa nada. Al empezar cada set solo se usa uno de los recursos activados en la convocatoria (Gigamax > Teracristalización > Movimiento Z), una vez para todo el equipo; el momento lo decide la INT del Pokémon que está en el campo.
+policyAutoTip: El Pokémon que lo tiene activado lo usa cuando su INT cree que es mejor.
+policyLeadTip: Si el primero en salir tiene la teracristalización activada (o lleva un cristal Z), la usa en su primer turno; si no, como en Automático. Gigamax funciona igual que en Automático: al entrar.
+policyOffTip: En este partido no se usa teracristalización, Movimientos Z ni Gigamax, aunque estén activados. La megaevolución sigue igual.
+itemsEmpty: No tienes objetos. Cómpralos en la Tienda o en la Subasta.
+itemsColTier: Nivel
+itemsColEffect: Efecto
+itemsColOwned: Tienes
+itemsColEquipped: En uso
+itemsColFree: Libres
+itemsColHolders: Lo llevan
+itemsColSell: Revender
+itemSellButtonPaid: Vender {price|money} ({pct} % de lo que pagaste)
+itemSellButtonShop: Vender {price|money} (50 % del precio de tienda)
+itemSellButtonTitle: Primero se vende la unidad libre que te costó menos: {price|money} por la siguiente
+itemSellTitle: Vender: {item}
+itemSellConfirm: ¿Vender {n} ({item}) por {gold|money}?
+itemSellCount: Cantidad
+itemSellCountOf: {n} (de {max} libres)
+itemSellNote: Se revende por el 50 % de lo que pagaste, empezando por la unidad más barata. Si no consta la compra (anteriores a la 0.1.2c o premios), por el 50 % del precio de tienda. No se pueden vender los objetos que lleva un Pokémon.
+itemSellOk: Vender
+itemSoldToast: Vendido: {n} × {item} por {gold|money}.
+itemSellAllHeld: Todas las unidades las llevan Pokémon: no queda ninguna que vender.
+itemSellNoPrice: Este objeto no tiene precio en la tienda y no se puede vender.
+itemSellNone: No tienes este objeto.
+panelEggs: Huevos por eclosionar
+eggHatches: {egg}: eclosiona el {date}
+panelEquipByMon: Objetos y caramelos por Pokémon
+colCandies: Caramelos
+colHeldItem: Objeto equipado
+panelLimits: Límites de las listas
+limitsOwned: Tienes
+limitsFirst: Primer equipo
+limitsAcademy: Filial
+limitsChange: Cambios de lista
+limitsChangeNow: Disponible ahora
+limitsRange: {n} ({min}–{max} Pokémon)
+limitsMax: {n} (máx. {max} Pokémon)
+limitsNote: Con el mercado abierto puedes cambiar las listas sin límite; si no, una vez por semana. Para inscribir a un Pokémon a la vez en el primer equipo y en el filial, usa las pantallas de plantilla.
+typeCupPanel: Convocatorias de la {cup}
+typeCupButton: Rechazar convocatorias
+typeCupText: Cada 4 temporadas, la {cup} puede convocar a tus Pokémon. Puedes negarte, pero ese Pokémon perderá entre 50 y 90 puntos de lealtad al club (en una escala de −100 a +100), y más si es poco profesional.
+colRenewDemand: Pide para renovar
+renewButton: Renovar
+bulkRenewInboxTip: Renueva los contratos que tienen una petición pendiente en el buzón.
+bulkRenewContractsTip: Renueva los contratos de Pokémon y personal que acaban esta temporada.
+bulkRenewDone: Contratos renovados: {count}
+bulkRenewFailedCount: Renovaciones sin acuerdo: {count}
+renewHelp: Ofrecer un contrato nuevo
+renewDone: {name} renueva por {count} temporada (sueldo {wage}/temporada desde la próxima) || {name} renueva por {count} temporadas (sueldo {wage}/temporada desde la próxima)
+renewTitle: Renovación: {name}
+renewRefusedTitle: {name} no ha querido renovar
+renewBrokenTitle: Se ha roto la renovación de {name}
+renewRefusedHelp: No se ha firmado un contrato nuevo. Si no hay acuerdo antes de que acabe el actual (tras la temporada {n}), {name} se irá como agente libre. Puedes volver a intentarlo en Club › Contratos cuando {name} quiera hablar otra vez (tras una ruptura, 2 semanas; si está a disgusto en el club, ten antes una charla).
+renewRecorded: También queda anotado en tu buzón.
+renewSubmit: Hacer oferta
+renewCurrentWage: Sueldo actual (por temporada)
+renewBaseDemand: Sueldo base que pide (por temporada)
+renewCurrentContract: Contrato actual
+renewMood: Ánimo de {name}
+renewSeasonsLabel: Temporadas que se añaden
+renewNote: El sueldo nuevo se aplica desde la próxima temporada. Tras varias negativas, no querrá hablar de renovar en 2 semanas.
+panelFinance: Resumen de cuentas
+finBalance: Saldo
+finPokemonWages: Total de sueldos de Pokémon
+finStaffWages: Total de sueldos de personal
+finPerSeason: / temporada
+finWeekly: Sueldos por semana
+finWeeklySplit: (Pokémon {pokemon} + personal {staff})
+finRedWeeks: Semanas en números rojos
+finReward: Premio por el puesto actual
+finRewardBasis: Con el {n}.º puesto: {reward} (se cobra justo después del último partido de liga)
+finRewardPaid: {n}.º puesto final: {reward} (cobrado después del último partido de liga)
+finNote: Los sueldos se pagan cada semana: el de la temporada dividido entre 26 semanas. Los ingresos de la liga (premio, entradas y televisión) llegan de una vez justo después de tu último partido de liga, según el puesto final. Los de productos, en el cierre de temporada.
+finIncomeHint: Ingresos: liquidación de la liga tras el último partido (premios, televisión y entradas) · cierre de temporada (productos) · premios de copa · taquilla en casa de copas y derbis · ventas. Gastos: sueldos semanales · fichajes y objetos.
+panelSanctions: Sanciones y avisos
+ledgerTitle: Ingresos y gastos de la temporada {n}
+ledgerTitleNone: Ingresos y gastos
+ledgerEmpty: Aún no hay movimientos.
+ledgerIncome: Ingresos {amount}
+ledgerExpense: Gastos {amount}
+rewardTableTitle: {league}: ingresos de la temporada según el puesto (previsión)
+rewardColRank: Puesto
+rewardColPrize: Premio
+rewardColTicket: Entradas
+rewardColBroadcast: Televisión
+rewardColTotal: Total
+ticketPenalty: Sanción activa en la taquilla (×{x})
+rangeTitle: Ingresos por temporada según la división (del 1.º al 10.º)
+rangeColLeague: Liga
+rangeLeague: {div}: {league}
+panelStaffing: Puestos
+staffToMarket: Mercado de personal
+staffCount: Personal: {n} / {cap}
+staffCapNote: El límite de personal crece al subir de división (1 en la 6.ª División, hasta 7 en la 1.ª)
+staffWageTotal: Sueldos del personal: {season} / temporada ({weekly} por semana)
+staffOnePerRole: Solo una persona por puesto (especialista de tipo: uno por club, no uno por tipo). Para mejorar un puesto, despide antes a quien lo ocupa y después contrata (indemnización del {pct} %).
+staffOverCap: Te sobra {count} persona según el límite. Arréglalo antes de que empiece la próxima temporada; despedir cuesta el {pct} % de los sueldos que quedan. || Te sobran {count} personas según el límite. Arréglalo antes de que empiece la próxima temporada; despedir cuesta el {pct} % de los sueldos que quedan.
+staffColRole: Puesto
+staffColEffect: Efecto (todo el club)
+staffColAssigned: Lo ocupa
+staffVacant: Libre
+panelHiredStaff: Personal contratado
+staffNone: No tienes personal. Contrátalo en Fichajes › Mercado de personal.
+staffColName: Nombre
+staffColGrade: Grado
+staffColEffect2: Efecto
+staffColWage: Sueldo/temporada
+staffColContract: Contrato
+staffColRenew: Renovar
+staffRedundant:  (sin efecto)
+staffRedundantTitle: Hay alguien mejor en el mismo puesto, así que esta persona no tiene efecto
+staffRenewTitle: Renovar {count} temporada (mismo sueldo) || Renovar {count} temporadas (mismo sueldo)
+staffRenewDone: {name} renueva por {count} temporada || {name} renueva por {count} temporadas
+staffFire: Despedir
+staffFired: Has despedido a {name} (indemnización {fee})
+staffFireTitle: Despedir
+staffFireConfirm: Despedir (indemnización {fee})
+staffFireAsk: ¿Despedir a esta persona?
+staffFireEffects: Efectos
+staffFireWage: Sueldo: {wage|money} por temporada
+staffFireContract: Contrato hasta la temporada {n} ({left})
+staffFirePenalty: Indemnización: {fee|money} ({pct} % de los sueldos que quedan)
+staffFireBalanceAfter: Saldo después del despido: {money|money}
+staffFireIrreversible: El despido no se puede deshacer. El juego se guarda solo.
+staffFireBtn: Despedir: {fee|money} de indemnización
+staffFireScoutReports: Informes: grado de mejora al evolucionar (de E a S) y rasgos ocultos; se le puede enviar a misiones
+staffFireScoutRange: Grados de mejora de la línea y OVR previsto de la forma final
+staffFireScoutSpecial: Previsión de evoluciones especiales y búsqueda de legendarios y singulares
+staffFireWarnMission: Este ojeador está en una misión: si le despides, se cancela y no se devuelve lo pagado ({fee|money}).
+staffFireWarnCoachPress: Las ruedas de prensa las lleva tu entrenador: si le despides, tendrás que responder tú.
+staffFireBody: Despedir a {name} ({role} {grade}) cuesta el {pct} % del sueldo que queda: {fee|money}. No se puede deshacer.
+profileNotFound: No se ha encontrado el club.
+profileYours: Tu club
+profileAppsTitle: Veces convocado en los últimos 5 partidos
+panelLeague: Liga
+rowLeague: Liga
+rowPosition: Puesto
+positionOf: de {n}
+notStarted: Sin empezar
+rowPoints: Puntos
+rowRecord: Balance
+recordValue: {w} V, {l} D ({count} jugados)
+rowSets: Sets
+setsValue: {sf} a favor · {sa} en contra ({diff})
+panelRecent5: Últimos 5 partidos
+noMatchesYet: Aún no ha jugado.
+winShort: V
+lossShort: D
+vsHome: contra {opp} (casa)
+vsAway: contra {opp} (fuera)
+panelManagerStaff: Mánager y personal
+rowManager: Mánager
+rowTacticsStaff: Analista táctico
+gradeN: Grado {grade}
+rowStaff: Personal
+rowOwnedMons: Plantilla
+ownedSummary: {total} Pokémon · Primer equipo {first} · Filial {academy}
+panelNextReveal: Convocados que se conocen del próximo partido ({n} / {total}): por orden de inscripción, no de salida
+nextRevealNone: No se conoce a ninguno. Contrata un analista táctico para ver a los primeros Pokémon que inscribió el rival.
+nextRevealRest: El resto de la convocatoria no se sabe hasta justo antes del partido.
+panelRoster: Plantilla
+noRegistered: No hay Pokémon inscritos.
+rosterNote: Haz clic en un nombre para ver los detalles (movimientos, habilidad y características). Los inscritos en los dos equipos salen en ambas listas. No se conocen los rasgos ocultos ni las evoluciones futuras.
+panelRecentEntries: Convocatorias recientes (último partido, primero el que salió antes) || Convocatorias recientes (últimos {count} partidos, primero el que salió antes)
+noRecords: Sin datos.
+prevMatch: Último partido
+matchesAgo: hace {count} partido || hace {count} partidos
+recentNote: Arriba solo se ve la parte de la próxima convocatoria que ha descubierto tu analista táctico.
+clubLinkTitle: Haz clic para ver la ficha del club (plantilla)
+monDialogTitle: Detalles del Pokémon
+btnSign: Fichar
+btnResumeTalks: Seguir negociando
+btnMakeOffer: Hacer oferta
+scoutReport: Informe del ojeador
+monLinkTitle: Haz clic para ver los detalles
+stoneWaitNotice: Espera para evolucionar: necesita {stone}. Mientras tanto no crece
+stoneInShopHint: Ya está en la tienda: {stone} (Tienda/Subasta › Tienda).
+stoneWaitShopHint: Llegará en la próxima reposición de la tienda (día de subasta): {stone}.
+stoneUseBtn: Usar {stone}
+stoneUseConfirm: ¿Usar {stone} para que este Pokémon evolucione ahora? Seguirá la línea evolutiva que se muestra.
+stoneUsedToast: {stone}: ¡usada, y ha evolucionado!
+nextStoneNote: Su próxima evolución necesita {stone}: al 100 % espera (sin crecer) hasta que la uses. La piedra llega con la próxima reposición de la tienda.
+evoLineStone: Evoluciona con {stone}
+squadStoneWait: Espera {stone}
+friendWaitNotice: Espera para evolucionar: poca lealtad al club (tiene {loyalty} / necesita {need})
+friendWaitGrowth: No crecerá hasta que evolucione. Evoluciona solo la primera mañana en que su lealtad al club llegue a {need}.
+friendWaitTip: Este Pokémon tiene que confiar en el club para evolucionar: necesita una lealtad de al menos {need}.
+friendWaitGauge: 100 % · lealtad
+nextFriendNote: Su próxima evolución necesita confianza: al 100 % espera (sin crecer) hasta que su lealtad al club sea de al menos {need} (ahora {loyalty}).
+evoLineFriend: Evoluciona cuando su lealtad al club es de al menos {need}
+evoLineFriendShort: Lealtad {need}+
+evoLineMega: (Mega)
+invStonesTitle: Piedras evolutivas
+invStoneTargets: Listos para evolucionar: {names}
+invStoneNoTarget: Ningún Pokémon espera esta piedra.
+invStoneUse: Evolucionar {name} → {to}
+mSortBy: Orden: {key}
+mSortTitle: Ordenar y filtrar
+mSortDesc: mayor → menor
+mSortAsc: menor → mayor
+mSortHint: Toca otra vez lo elegido para invertir el orden. Si ordenas por un dato que no sale en las fichas, aparecerá en ellas.
+mApply: Listo
+mSelect: Seleccionar
+mSelectDone: Terminar
+mPickAll: Seleccionar todo
+mPickNone: Quitar todo
+mRegOpen: Listas y capitán: {name}
+mRegFirst: 1.º
+mRegAcademy: Filial
+mRegNone: Sin ins.
+mCond: Fís.
+mSat: Satis.
+mWage: Sueldo
+mEmpty: No hay Pokémon aquí.
+mViewDetail: Ver detalles
+teachMove: Enseñar movimiento
+teachMoveTitle: Usa un Disco de movimiento para sustituir uno de sus movimientos
+teachHintCount: {count} disco que puede usar || {count} discos que puede usar
+teachHintNone: No tienes discos que pueda usar
+teachHintNotFinal: Aún no ha evolucionado del todo
+teachHintLocked: En un partido
+learnableMoves: Movimientos que puede aprender
+learnableMovesTitle: Movimientos que puede aprender {name}
+learnableMovesHelp: La lista es la de su forma actual. Los sorteos de movimientos son al azar (al nacer, al evolucionar a esta forma o con un Caramelo Puro). Los discos indican que es compatible, haya o no en la tienda. En Disco de cinco salen las opciones actuales de este Pokémon. No se incluyen los movimientos temporales de los recursos de combate.
+learnableMovesNotFinal: Los discos solo valen con Pokémon evolucionados del todo. Vuelve a mirar la lista cuando evolucione.
+learnableMovesLocked: No se pueden cambiar movimientos durante un partido.
+learnableMovesSearch: Buscar movimiento
+learnableMovesEmpty: Ningún movimiento coincide.
+learnableMovesMove: Movimiento
+learnableMovesHow: Cómo lo aprende
+learnableMovesKnown: Ya lo conoce
+learnableMovesDraw: Sorteo
+learnableMovesSkill: Disco de movimiento
+learnableMovesSignature: Disco de movimiento exclusivo
+learnableMovesFive: Opción del Disco de cinco
+injuryWeeksLeft: Queda {count} semana, más o menos || Quedan unas {count} semanas
+renameTitle: Cambiar nombre
+renameDialogTitle: Cambiar el nombre de {name}
+renameLabel: Nombre nuevo (hasta {max} caracteres)
+renameCount: {n} / {max}
+renameHelp: Déjalo vacío para volver al nombre de la especie. El nuevo se verá en todas partes desde ahora; las cartas que ya tienes conservan el antiguo.
+renameUseSpecies: Usar el de la especie
+renameDone: Ahora se llama {name}.
+renameReset: Vuelve a llamarse {name}.
+focusTitle: Entrenamiento preferente
+focusNone: Ninguno
+focusHelp: Elige una característica: la experiencia que gana en los partidos sube un {up} % y la de las otras cinco baja un {down} % (en conjunto crece igual de rápido). A cambio, recupera un {rec} % menos de físico al día. Tras un cambio, el efecto empieza a los {days} días.
+focusActive: Activo: la preferida +{up} % · las demás −{down} % · recuperación −{rec} %
+focusPending: Empieza el {date} (ya recupera menos físico)
+focusSet: Entrenamiento preferente en {stat}: empieza en {days} días.
+focusCleared: Entrenamiento preferente quitado.
+focusNextGrade: {stat} hasta el siguiente grado
+focusNextLeft: faltan {left} de experiencia
+focusMarkTip: Entrenamiento preferente: {stat}
+focusMarkPendingTip: Entrenamiento preferente: {stat} (empieza el {date})
+panelRivals: Rivales
+rivalsNone: Sin rivales
+retirementAdviceButton: Aconsejar la retirada
+retirementAdviceTitle: ¿Aconsejar a {name} que se retire?
+retirementAdviceHelp: Si {name} acepta, se retirará en nuestro club al final de esta temporada. Si no, su contrato sigue como siempre.
+retirementAdviceAccepted: {name} ha aceptado retirarse al final de esta temporada.
+retirementAdviceDeclined: {name} no quiere retirarse.
+retirementAdviceScheduled: Se retira al acabar la temporada
+retirementAdviceDeclinedStatus: No quiso retirarse
+releaseButton: Rescindir
+releaseTitle: Rescindir a {name}
+releaseIntro: Elige cómo se va {name}.
+releaseEndOption: Al final de la temporada (sin coste)
+releaseEndHelp: Juega hasta que acabe la temporada y, al terminar su contrato en el cierre, se va como agente libre.
+releaseEndScheduled: Se irá al final de la temporada
+releaseNowOption: Rescindir ahora (coste: {fee})
+releaseNowHelp: Deja la plantilla hoy y pasa a ser agente libre: otros clubes podrán ficharlo. Libera una plaza y dejas de pagar su sueldo.
+releaseNowConfirm: ¿Rescindir ahora a {name}?
+releaseEndConfirm: ¿Dejar ir a {name} al final de la temporada?
+releaseRemaining: Contrato restante
+releaseRemainingValue: {weeks} semanas de esta temporada + {seasons} temporadas más (hasta T{n})
+releaseFeeThis: Sueldos que quedan de esta temporada
+releaseFeeThisCalc: {weekly}/semana × {weeks} semanas
+releaseFeeFuture: {pct} % de los sueldos de las siguientes
+releaseFeeFutureCalc: {wage}/temporada × {seasons} × {pct} %
+releaseFeeTotal: Indemnización
+releaseAvailable: Dinero disponible
+releaseOwnedAfter: Pokémon después de rescindir
+releaseNowWarn: No se puede deshacer. Conserva la lealtad que tenía a este club y la retomará si vuelves a ficharlo.
+releaseNowDone: Has rescindido a {name}: {fee} de indemnización
+btnCompare: Comparar
+compareHelp: Comparar con uno de tus Pokémon (octógono de características y movimientos)
+compareTitle: Comparar Pokémon
+comparePick: Tu Pokémon
+compareEntryTag: Convocado
+compareFirstTag: 1.er equipo
+compareNone: No tienes otro Pokémon con el que comparar.
+compareStats: Características: dibujadas según el máximo de cada eje; los números son los valores reales
+compareMoves: Movimientos
+compareRadarAria: Octógono de características: {a} y {b}

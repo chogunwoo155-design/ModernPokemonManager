@@ -1,0 +1,661 @@
+# Mercado de fichajes, negociaciones, pujas y ojeador.
+[market]
+cardsPageLabel: Página de resultados
+closedGuide: Ayuda del mercado
+tabSearch: Buscar Pokémon
+tabFree: Agentes libres
+tabWatch: Seguimiento
+tabScout: Informes
+tabOffers: Ofertas y negociaciones
+tabStaff: Mercado de personal
+pageSub: A los Pokémon de otros clubes solo se les puede fichar con el mercado abierto
+windowOpenBadge: Mercado abierto: puedes hacer ofertas
+windowClosedBadge: Mercado cerrado: solo agentes libres
+closedNoteA: El mercado está cerrado y ya se han retirado casi todos los anuncios. Marca [Mostrar Pokémon que no están en venta] para ver los de todos los clubes; solo se puede ofertar en pretemporada (semanas 1 a 3) y a mitad de temporada (semanas 13 y 14). De momento solo puedes fichar
+closedNoteBtn: agentes libres
+closedNoteB: .
+resultCount: Resultados: {count}
+resultCountCapped: Resultados: {count} (se muestran los {limit} primeros)
+hintFree: Sueldo pedido = sueldo justo (por temporada) · Sin traspaso · prima de fichaje = {pct} % del valor
+hintBrowse: Todos los clubes: ofertas solo con el mercado abierto · Precio si no está en venta = valor × recargo del vendedor × resistencia a vender (mayor con los titulares) · — = no se vende · haz clic en una fila para ver el informe
+hintAll: Todos los clubes: precio si no está en venta = valor × recargo del vendedor × resistencia a vender (mayor con los titulares) · — = no se vende · haz clic en una fila para ver el informe y ofertar
+hintListedClosed: Solo los que están en venta: casi todos se retiran al cerrar el mercado · marca [Mostrar Pokémon que no están en venta] para ver los de todos los clubes · ofertas solo con el mercado abierto
+hideSeen: Ocultar los ya vistos
+showUnlisted: Mostrar Pokémon que no están en venta
+showUnlistedTip: Muestra también a los Pokémon de otros clubes que no están en el mercado (marcados como No en venta), aunque el mercado esté cerrado. Con el mercado abierto puedes hacer una oferta a su club.
+pageRange: {from}–{to} de {total}
+unlistedBadge: No en venta
+unlistedBadgeTip: No está en venta: te diriges directamente a su club. Piden más que por uno anunciado (valor × recargo del vendedor × resistencia a vender).
+hintListed: Precio pedido = valor público × recargo del vendedor (según rareza) · haz clic en una fila para ver el informe
+colValue: Valor
+notForSaleTip: No se vende: {reason}
+btnSign: Fichar
+btnCantOffer: No disponible
+btnNegotiate: Negociar
+btnResumeTalks: Seguir negociando
+selectedTitle: Elegido: {name}
+dtClub: Club
+dtPublicValue: Valor público
+dtScoutValue: Estimación del ojeador
+dtWageEstimate: Sueldo que pedirá
+dtWageEstimateNow: ahora cobra {wage}
+wageEstimateRange: entre {min|money} y {max|money}/temporada
+wageEstimateNote: Estimación previa al acuerdo de traspaso: la cifra exacta aparece cuando se acuerda (con la duración que prefiere; con otra pide algo más).
+dtWage: Sueldo actual (por temporada)
+dtContract: Contrato
+dtStatus: Estado
+dtMoves: Movimientos
+dtItem: Objeto equipado
+contractTo: ~T{n}
+sulkNote: A disgusto en el club: valorado un 20 % menos
+btnStartNeg: Abrir negociación
+btnSignFree: Fichar agente libre
+scoutPanelTitle: Informes del ojeador
+scoutBest: Mejor ojeador: grado {grade}. Si varios ven al mismo Pokémon, cuenta el de mayor grado.
+scoutEmpty: Elige un Pokémon en Buscar o en Agentes libres y aquí aparecerá su informe.
+filterTitle: Filtros de búsqueda
+filterReset: Restablecer
+filterName: Nombre (o parte)
+filterNamePh: p. ej., Chari
+filterRange: {label} · máx. ~ mín.
+rangeMax: Máx.
+rangeMin: Mín.
+optAll: Todos
+filterEvo: Evolución
+filterGender: Sexo
+filterAbility: Habilidad
+challengeOnly: Solo válidos para desafíos
+genderM: Macho ♂
+genderF: Hembra ♀
+genderN: Sin sexo
+evoUnevolved: Sin evolucionar
+evoFinal: Evolucionado del todo
+evoSpecial: Con evolución especial
+filterEvoStage: Fase evolutiva
+evoStageBase: Forma básica (le quedan 2 evoluciones)
+evoStageMid: Forma intermedia (le queda 1 evolución)
+evoStageFinal: Forma final
+filterMega: Puede megaevolucionar
+filterMegaTip: Pokémon con megaevolución en alguna fase de su línea (incluidas las preevoluciones)
+filterGmax: Puede gigamaxizarse
+filterGmaxTip: Pokémon con el Factor Gigamax (incluidas las preevoluciones)
+filterTwilight: Declive (%)
+filterValueG: Valor (G)
+filterContract: Fin del contrato
+filterSulk: A disgusto en el club
+sulkExclude: Excluir a disgusto
+sulkOnly: Solo a disgusto
+filterTypes: Tipo (cualquiera)
+filterRarity: Rareza
+presets: Filtros guardados
+columns: Columnas
+columnsTip: Elige qué columnas se ven en la tabla (se guarda en este dispositivo)
+colStats: Características (6)
+colPrice: Precio / sueldo
+presetEmpty: Vacío
+presetLoad: Cargar
+presetSaveTip: Guardar los filtros actuales
+presetDelete: Borrar
+presetN: Filtro {n}
+presetSaveTitle: Guardar filtro {n}
+presetName: Nombre del filtro
+presetSaveHelp: Guarda aquí los filtros actuales (características, tipos, valor, contrato y descontento).
+presetSaved: Guardado en el filtro {n}
+presetSavedVolatile: No se puede guardar en este navegador: solo durará esta sesión
+colName: Nombre
+colType: Tipo
+colRank: Rango
+colClub: Club
+colDivision: Liga
+colEvo: Evo. / Declive
+colTraits: Rasgos
+colNegotiable: Negociable
+sortNegotiableFirst: primero los negociables
+sortBlockedFirst: primero los no disponibles
+colNegotiableTip: Orden: ▲ primero los negociables / ▼ primero los no disponibles (dentro de cada grupo se mantiene el orden anterior)
+colIvRank: Rango de IV
+ivTopCell: Mejor {n} %
+watchedTip: En tu lista de seguimiento
+specialBadge: Especial
+newBadge: NUEVO
+newBadgeTip: Anuncio nuevo: puesto en venta en los últimos {days} días ({date}).
+sortListed: Más recientes
+specialBadgeTip: Los Pokémon legendarios y singulares nunca salen al mercado normal: solo puedes negociar cuando su club los anuncia como venta especial. Legendarios: los SS pueden negociarlos clubes de {ss}.ª División o superior; los SSS, solo clubes de {sss}.ª División, y solo se pueden inscribir en {reg}.ª División. Singulares: clubes de cualquier división pueden negociarlos, inscribirlos y alinearlos.
+specialBadgeTip015: Los Pokémon legendarios y singulares (grado L) nunca salen al mercado normal. Llegan por ventas especiales, ofertas de agentes, como agentes libres y similares. Se pueden fichar, inscribir y alinear en todas las divisiones, hasta {entry} por convocatoria y {own} por club.
+valueTipScout: Estimación del ojeador: {value|money}
+valueTipPublic: Estimación pública (sin informe de ojeador)
+sulkTip: A disgusto en el club: {reason}
+traitsTip: Los rasgos ocultos aparecen en el informe del ojeador
+noMatches: Ningún Pokémon cumple los filtros.
+moodLabel: Ambiente de la negociación
+moodSeller: Ánimo del vendedor
+moodOf: Ánimo de {name|poss}
+termsLength: Duración del contrato
+termsPreferredTag:  (preferida)
+termsSigningFee: Prima de fichaje (pago único)
+termsSigningFeeExtra: Prima de fichaje adicional (pago único)
+termsSigningFeeAria: Prima de fichaje
+termsWage: Sueldo ofrecido (por temporada)
+termsWageAria: Sueldo
+termsPreferred: Duración preferida
+termsQuote: Sueldo que pide con estas condiciones (por temporada)
+termsMatchDemand: Igualar lo que pide
+termsNote: Si la duración no es la que prefiere, pide más; con una prima de fichaje, pide menos sueldo. Si hay demasiadas negativas, la negociación se rompe.
+negTitle: Negociación del traspaso
+negListingClosed: Este anuncio ya está cerrado.
+negStarted: {club} acepta negociar. Pide {price|money}.
+negFeeAgreed: ¡Traspaso acordado por {fee|money}!
+negCounterSuffix: {message} Acepta tal cual o haz otra oferta.
+negBroken: La negociación se ha roto: {message}
+negSellerEnded: El club vendedor ha dado por terminada la negociación.
+negSigned: ¡{name}, fichado! Traspaso {fee|money}, sueldo {wage|money}/temporada{total}. Llega sin inscribir (inscríbelo en Club › Todos)
+negSignedTotal:  (pagado hoy: {amount|money}, con comisión de agente y prima de fichaje)
+negDialogTitle: {name}: negociación del traspaso
+negApproach: No está en venta
+negApproachTip: Haces una oferta por un Pokémon que no está en venta
+dtAsking: Precio pedido
+negPremium: {pct} % de su valor
+negPremiumApproach: {pct} % de su valor · no estaba en venta, por eso piden mucho
+dtBalance: Nuestro saldo
+dtLastOffer: Última oferta
+dtEconDiscount: Descuento por personal de economía
+negDiscountFee: Traspaso −{pct} %
+negIntro: El club vendedor solo aguanta unas pocas rondas (menos si es un Pokémon clave y más si se le acaba el contrato). Una oferta muy baja se toma como un insulto y agota mucha paciencia.
+negIntroApproach: No está en venta, así que piden bastante más de lo que vale.
+negStep1: Paso 1 · Oferta de traspaso
+negFeeAria: Traspaso
+negInstallments: Pagar a plazos ({pct} % ahora y el resto la próxima temporada)
+negSellOn: Porcentaje de futura venta
+btnOfferFee: Ofrecer
+feePay: Pagas {total|money}
+feePayInstallments: (ahora {now|money}; el resto, {rest|money}, la primera semana de la próxima temporada)
+feeMult: para el vendedor, estas condiciones valen cerca del {pct} % del traspaso
+feeSellOnNote: si más adelante vendes a este Pokémon, el {pct} % de lo que cobres será para {club}
+negCounter: Contraoferta del vendedor
+counterSame: mismas condiciones
+counterInstallments: a plazos
+counterSellOn: {pct} % de futura venta
+btnAcceptCounter: Aceptar contraoferta
+negStep2: Paso 2 · Condiciones personales: traspaso acordado {fee|money} ({details})
+agreedPay: paga {pay|money}
+btnOfferTerms: Ofrecer condiciones
+btnEndTalks: Dejar de negociar
+showScout: Ver informe del ojeador
+signTitle: {name}: fichaje de agente libre
+dtBaseDemand: Sueldo base que pide (por temporada)
+dtFaSigningFee: Prima de fichaje
+faSigningFeeValue: {fee|money} ({pct} % del valor)
+faSigningFeeTip: El Pokémon la pide una sola vez, al cerrarse el fichaje: {pct} % de su valor de mercado. Hasta que llegue, cuenta como dinero comprometido.
+dtFaSigningFeeWanted: Prima de fichaje que pide
+faSigningFeeNegTip: El Pokémon la querría una sola vez ({pct} % de su valor), pero es negociable: la prima que ofrezcas cuenta en el acuerdo. Si ofreces menos, pedirá más sueldo; si ofreces más, aceptará menos.
+signNoteNeg: Los agentes libres no cuestan traspaso y se pueden fichar en cualquier momento. La prima de fichaje se negocia junto con el sueldo. Si te quedas corto, hará una contraoferta; si recibe demasiadas negativas, no hablará contigo en 2 semanas.
+faDemandWageTerm: {wage|money} · {term}
+faCheapSigningWarn: Con una prima inferior a {fee|money} (la mitad de su valor) no podrás ponerlo en venta en todo el contrato, aunque sí pueden llegar ofertas.
+faSignCost: Prima de fichaje {fee|money} + sueldo {wage|money}/temporada
+signDone: {name}, fichado (sueldo {wage|money}/temporada, {term}). Llega sin inscribir
+signNote: Los agentes libres no cuestan traspaso (prima de fichaje = {pct} % del valor) y se pueden fichar en cualquier momento. Si te quedas corto, hará una contraoferta; si recibe demasiadas negativas, no hablará contigo en 2 semanas.
+legendSignTitle: {name}: oferta para unirse
+dtLegendPitch: Lo que pide
+legendPitchValue: {wage|money}/temporada · {term} · prima {fee|money}
+legendTermsSame: Lo mismo que en su carta: pide exactamente {wage|money}/temporada.
+legendTermsDiffer: Distinto de su carta ({term}, prima {fee|money}): el sueldo que pide cambia según la duración que prefiere, y una prima menor se compensa con sueldo.
+legendSignNote: Sin traspaso. Con una prima mayor pide menos sueldo. Las ofertas muy por debajo de lo que pide agotan su paciencia y, si la negociación se rompe, se va para siempre.
+offerNoMessage: No se ha encontrado el mensaje.
+offerSent: {name} se va a {club} (traspaso {fee|money})
+offerRefusedToast: Oferta de {club|poss} rechazada
+saleCancelled: {name} ya no está en venta
+offersTitle: Ofertas recibidas ({count})
+offersEmptyOpen: Aún no hay ofertas. Los clubes de la IA las envían con el mercado abierto.
+offersEmptyClosed: El mercado está cerrado. Los demás clubes podrán hacer ofertas cuando abra.
+colPokemon: Pokémon
+colFromClub: Club que oferta
+colFee: Traspaso
+colOfferedWage: Sueldo ofrecido/temporada
+colCurrentWage: Sueldo actual/temporada
+colPublicValue: Valor público
+colAsking: Precio pedido
+transferRequest: Pide irse
+btnAccept: Aceptar
+btnRefuse: Rechazar
+offersNote: Pon en venta a un Pokémon desde sus detalles con [Poner en venta] y fija un precio: los clubes de la IA enviarán ofertas con el mercado abierto. Si un Pokémon pide irse y te niegas, bajan mucho su satisfacción y su lealtad al club, y puede quedar a disgusto.
+myListingsTitle: Tengo en venta ({count})
+myListingsEmpty: No has puesto en venta a ningún Pokémon.
+colPendingOffers: Ofertas pendientes
+btnCancelListing: Quitar de la venta
+confirmAcceptTitle: Aceptar oferta de traspaso
+confirmRefuseTitle: Rechazar oferta de traspaso
+confirmAcceptBtn: Aceptar y traspasar
+confirmAcceptBody: {name} se irá a {club} por {fee|money}. No se puede deshacer.
+keySaleRepeatNote: Es la segunda venta de un jugador clave esta temporada: el enfado de la afición se duplica.
+confirmRefuseDemand: Vas a rechazar la petición de salida de {name|poss}. Su satisfacción y su lealtad al club bajarán mucho; si la lealtad llega a ser negativa, quedará a disgusto y puede portarse mal en los partidos.
+confirmRefuseOffer: Vas a rechazar la oferta de {club|poss}. No tiene ninguna penalización.
+staffTitle: Mercado de personal
+staffHired: Contratados {hired} / {cap}
+staffNote: Se puede contratar personal en cualquier momento, esté o no abierto el mercado. La lista se renueva cada mes.
+staffEmpty: No hay personal disponible.
+staffRoleNone: Este mes no hay nadie para este puesto: {role}. La lista se renueva el {date}.
+colRole: Puesto
+colGrade: Grado
+colEffect: Efecto
+colStaffWage: Sueldo (por temporada)
+colContract: Contrato
+btnHire: Contratar
+staffHiredToast: Has contratado a {name}
+staffOnePerRoleNote: Solo puede haber una persona por puesto (especialista de tipo: uno por club, no uno por tipo). Para mejorar un puesto, despide antes a quien lo ocupa con [Despedir], arriba o en Club › Personal, y después contrata. Hasta entonces, los botones de los puestos ocupados siguen desactivados.
+staffRoleFilled: {role}: {name} ({grade})
+staffCurrentLine: Ahora mismo: {name} ({grade}) · {effect}
+staffHireBlockedRole: {name} ocupa ahora este puesto: usa [Despedir], arriba, para dejarlo libre
+staffRoleVacant: {role}: libre
+staffCapNote: Has llegado al límite de personal ({cap}). Despide a alguien con [Despedir], arriba o en Club › Personal (indemnización del {pct} %), y después contrata.
+scoutNone: No tienes ojeador. Contrata uno para ver el grado de mejora al evolucionar (de E a S), su precisión y los rasgos ocultos.
+scoutToStaff: Ir al mercado de personal
+scoutGradeBadge: Ojeador de grado {grade}
+scoutAccuracy: Precisión {pct}
+scoutAccuracyTip: Precisión = {base} % + {per} × p, donde p es el efecto (%) del ojeador en la lista de personal. Por ejemplo, uno del 20 % acierta el {example} %. Un grado erróneo se desvía ±1, y una línea de rasgos puede caer en otro tramo.
+scoutGainLine: Mejora prevista al evolucionar: grado {gain}
+scoutGainNext: Mejora prevista al evolucionar: grado {gain} → {next}
+scoutGainNote: Cuánto OVR gana al evolucionar (E, lo mínimo; S, lo máximo). Acierta según la precisión del ojeador; si falla, se desvía ±1 grado.
+scoutFinalForm: Evolucionado del todo: ya no evolucionará más.
+scoutBranch: Previsión de sus posibles evoluciones:
+scoutBranchAcc: (precisión {pct})
+scoutSpecialUnknown: Mejora de la evolución especial: sin previsión
+scoutSpecialUnknownNote: (solo la pueden prever los ojeadores de grado S)
+scoutSpecialLine: Evolución especial {name}: mejora prevista de grado {gain}
+scoutChainGrades: Grados de mejora de su línea
+scoutFinalRange: OVR previsto de la forma final: {lo}–{hi}
+scoutFinalRangeTip: Cuanto mayor es el grado del ojeador, más estrecho es el margen. El valor real solo se ve cuando evoluciona.
+traitReport: Informe de rasgos
+traitNone: No destaca en ningún rasgo.
+traitNote: Los rasgos nunca aparecen como números, solo como frases del informe. La probabilidad de que una frase sea errónea es 1 − precisión.
+watchTitle: Seguimiento ({count})
+watchEmpty: No sigues a ningún Pokémon. Usa [☆ Seguir] en sus detalles para añadirlo y verás aquí de un vistazo su club, su valor y su contrato.
+colPriceDemand: Precio / sueldo que pide (por temporada)
+btnMakeOffer: Hacer oferta
+btnUnwatch: ★ Quitar
+colWatchNote: Nota
+btnWatchNote: Nota
+btnWatchNoteEdit: Editar nota
+watchRemoveConfirmTitle: ¿Dejar de seguirlo?
+watchRemoveConfirmBody: ¿Quitar a {name} de tu lista de seguimiento?
+tabNews: Noticias de fichajes
+arrivalPlanDelayed: Si llegáis a un acuerdo hoy, el Pokémon llega el {date} (en {days} días). Hasta entonces, otros clubes pueden mejorar la oferta.
+arrivalPlanJoins: Si llegáis a un acuerdo hoy, el Pokémon llega el {date} (en {days} días).
+arrivalPlanScoutLock: Solo tu club puede negociar durante {days} días más.
+arrivalPlanDeadline: Última semana del mercado: llega al momento
+arrivalPlanShort: Los fichajes llegan {days} días después del acuerdo
+arrivalPlanImmediate: Llega en cuanto hay acuerdo
+arrivalStatusRival: Oferta rival
+arrivalStatusWaiting: Llega en {days} día(s)
+arrivingTitle: Por llegar ({count})
+arrivingEmpty: No hay fichajes pendientes.
+arrivingNote: Los fichajes acordados llegan una semana después (al momento, en la última semana del mercado). El traspaso y la prima se pagan a su llegada; hasta entonces ese dinero queda reservado y no se puede gastar. Los que están por llegar cuentan para el límite de 30 Pokémon.
+arrivalFrom: de {club} · traspaso {fee}
+arrivalFree: agente libre
+arrivalOn: Llega el {date}
+arrivalTerms: Sueldo {wage}/temporada · {seasons} temporada(s) · a pagar a su llegada: {due}
+arrivalDate: Fecha de llegada
+rivalImprove: Mejorar condiciones
+rivalWithdraw: Retirarse
+rivalWithdrawConfirm: ¿Retirarte del fichaje de {name}?
+rivalWithdrawNote: {name} se irá a {club}. El dinero reservado para este fichaje vuelve a estar disponible.
+rivalWithdrawn: {name} se va a {club}
+rivalOurs: Nuestra oferta: {wage}/temporada, {seasons} temporada(s)
+rivalTheirs: {club}: {wage}/temporada, {seasons} temporada(s)
+rivalNeed: Para superarla hacen falta al menos {wage}/temporada con {seasons} temporada(s) (o una prima de fichaje).
+rivalDialogTitle: Oferta rival: mejorar las condiciones de {name}
+rivalGone: Esta oferta rival ya está resuelta.
+rivalKept: {name} se queda con nosotros: llega el {date}
+rivalSubmit: Ofrecer condiciones mejores
+rivalOurTerms: Nuestras condiciones actuales
+rivalTheirTerms: Oferta rival
+rivalTermsLine: {wage}/temporada · {seasons} temporada(s) · prima de fichaje {fee}
+rivalFeeToSeller: traspaso de {fee} al club vendedor
+rivalAvailable: Dinero disponible
+rivalHowTo: El Pokémon compara lo que ofrece cada club con lo que pediría a ese club (los ambiciosos valoran el dinero y los clubes grandes). Al club vendedor le valen los dos acuerdos, así que solo cuentan las condiciones personales. La fecha de llegada no cambia.
+negAgreedArrival: Acuerdo con {name}: llega el {date}
+newsTitle: Noticias de fichajes
+newsEmpty: Aún no hay operaciones.
+newsDate: Fecha
+newsMon: Pokémon
+newsMove: Movimiento
+newsFee: Traspaso
+newsFreeAgent: Agente libre
+newsPending: Por llegar
+newsFree: Gratis
+newsNote: Operaciones cerradas por todos los clubes, de la más reciente a la más antigua. En negrita, los fichajes más sonados. Los anuncios desaparecen cuando un club ficha de verdad al Pokémon y aparecen cuando un club lo pone en venta.
+mSortTitle: Ordenar
+mShowResults: Ver {count} resultado || Ver {count} resultados
+mHintFree: Sueldo pedido = sueldo justo (por temporada) · Sin traspaso · prima de fichaje = {pct} % del valor · toca una ficha para ver los detalles
+mHintBrowse: Todos los clubes: ofertas solo con el mercado abierto · — = no se vende · toca una ficha para ver el informe
+mHintAll: Todos los clubes · No en venta = te diriges a su club (piden más) · — = no se vende · toca una ficha para ofertar
+mHintListedClosed: Solo los que están en venta: casi todos se retiran al cerrar el mercado · ofertas solo con el mercado abierto
+mHintListed: Precio pedido = valor público × recargo del vendedor · toca una ficha para ver el informe
+rivalPremium: rival +{pct} %
+rivalJoinNotice: Viene directamente de un club rival: empieza con lealtad −{n} hacia nosotros, así que al principio estará a disgusto.
+rivalJoinNoticeMain: Viene directamente de nuestro principal rival: empieza con lealtad −{n} hacia nosotros, así que al principio estará a disgusto.
+returnedJoinNotice: Ya jugó con nosotros: retoma su lealtad al club en {value}, así que al principio estará a disgusto.
+tabScoutMission: Ojeador
+scoutMissionBtn: Buscar un Pokémon
+scoutMissionTitle: Misión del ojeador: ¿qué Pokémon?
+scoutMissionGradeNote: Ojeador: {name} · grado {grade}. Una misión dura {days} días; mientras está fuera siguen llegando informes.
+scoutMissionGradeNote015: Ojeador: {name} · grado {grade}. Duración en semanas: especie {species} · tipo {type} · búsqueda amplia {wide} · legendarios {legend}. Mientras está fuera siguen llegando informes.
+scoutAwayStatus: En una misión · vuelve el {date}
+scoutMissionActiveInfo: Vuelve el {date} · pagado {fee|money} (no se devuelve) · el resultado llega al buzón
+scoutTopPct: El Pokémon que encuentre estará entre el {pct} % mejor de su especie.
+scoutMissionFee: Coste de la misión: {fee|num} G
+scoutMissionSend: Enviar
+scoutMissionInProgress: {name} busca en {region}: {target}. Quedan {days} días
+scoutMissionCancel: Cancelar misión
+scoutMissionCancelConfirm: Si la cancelas, no se devuelve el coste. ¿Cancelar la misión?
+scoutMissionLobby: Ojeador fuera: {species}, quedan {days} días
+scoutMissionLedger: Misión del ojeador ({species})
+scoutFoundBadge: Hallazgo
+scoutFoundTip: Lo ha encontrado tu ojeador. Solo tu club puede negociar durante {days} días.
+scoutStaffTip: Envía a tu ojeador a buscar Pokémon. Cuanto mayor es su grado, mejores los trae.
+scoutEmptyState: Elige un tipo de misión y envía a tu ojeador. El resultado llega al buzón.
+scoutViewStaff: Ver personal
+scoutModeSpecies: Por especie
+scoutModeType: Por tipo
+scoutModeLegend: Legendarios
+scoutModeWide: Búsqueda amplia
+scoutModeWideDesc: Recorre muchos sitios sin fijarse en el tipo y trae varios Pokémon. A veces encuentra también un legendario o singular, pero mucho menos que en una misión dedicada a ellos.
+scoutWideLegendChance: Probabilidad de legendario o singular: {pct} %
+scoutModeSpeciesDesc: Viaja a la región donde se descubrió la especie e intenta traer uno. Cuanto más rara es, más fácil es que vuelva con las manos vacías.
+scoutModeTypeDesc: Recorre los lugares donde vive ese tipo. No puedes elegir la especie, pero puede traer varios. Nunca encuentra legendarios ni singulares.
+scoutModeLegendDesc: Sigue rumores y avistamientos. Casi siempre vuelve sin nada, pero si encuentra uno no hay que pagar traspaso.
+scoutLegendDivisionLocked: Los legendarios {rarity} solo se pueden buscar desde: {division}.
+scoutLegendDivisionLockedTop: Los legendarios {rarity} solo se pueden buscar en: {division}.
+scoutChance: Probabilidad de éxito: {pct} %
+scoutChanceClue: Probabilidad de éxito: {pct} % (por pistas, +{bonus} puntos)
+scoutMaxCount: Hasta {n} Pokémon
+scoutFeeNote: El coste del viaje no se devuelve si la misión fracasa.
+scoutTargetType: Pokémon de tipo {type}
+scoutTargetLegendAny: un Pokémon legendario
+scoutTargetLegendType: un Pokémon legendario de tipo {type}
+scoutTargetMythicalAny: un Pokémon singular
+scoutTargetMythicalType: un Pokémon singular de tipo {type}
+scoutFilterType: Por tipo
+scoutFilterAnyMythical: Cualquier singular
+scoutClassLegend: Legendario
+scoutClassMythical: Singular
+scoutModeMythicalDesc: Sigue rumores de Pokémon singulares. Se dejan ver un poco más que los legendarios.
+scoutPersuadeChance: {pct} % de convencer a cada uno
+scoutConfirmTitle: ¿Enviar al ojeador?
+scoutConfirmSpecies: {name} buscará en {region}: {species}. Probabilidad de éxito: {pct} %.
+scoutConfirmType: {name} buscará Pokémon de tipo {type}. Hasta {n}, con un {pct} % de convencer a cada uno. Sin legendarios ni singulares.
+scoutConfirmWide: {name} hará una búsqueda amplia. Hasta {n}, con un {pct} % de convencer a cada uno. Probabilidad de legendario o singular: {legendPct} %.
+scoutConfirmHunt: {name} buscará {target}. Probabilidad de encontrar uno: {pct} %. Casi siempre se vuelve con las manos vacías.
+scoutConfirmCommon: Coste {fee|num} G · {days} días · siguen llegando informes mientras está fuera · si fracasa, no se devuelve el coste. ¿Continuar?
+scoutConfirmProceed: Continuar
+scoutTierLabel: Calidad del Pokémon
+scoutTierOption: Mejor {pct} %
+scoutTierDefault: Normal (mejor {pct} %)
+scoutTierNote: Apuntar más alto cuesta más y sale bien menos veces.
+scoutNewsLine: El ojeador de {club} ha traído a {mon}
+scoutNewsLineLegend: El ojeador de {club} ha dado con {mon}
+scoutTargetWide: Pokémon de cualquier tipo
+scoutWhereUnattached: un rincón lejano del mundo, sin club
+scoutFilterAny: Cualquier legendario
+scoutFilterSpecies: Por especie
+scoutFilterAnyDescLegend: Seguir cualquier rumor: va tras el primer Pokémon legendario que aparezca ({count} posibles).
+scoutFilterAnyDescMythical: Seguir cualquier rumor: va tras el primer Pokémon singular que aparezca ({count} posibles).
+scoutSearchPlaceholder: Buscar por nombre
+scoutAllTypes: Todos los tipos
+scoutAllRarities: Todas las rarezas
+scoutSendLegend: Enviar a buscar legendarios
+scoutSpeciesCount: {count} especies
+scoutRegion1: Kanto
+scoutRegion2: Johto
+scoutRegion3: Hoenn
+scoutRegion4: Sinnoh
+scoutRegion5: Teselia
+scoutRegion6: Kalos
+scoutRegion7: Alola
+scoutRegion8: Galar
+scoutRegion9: Paldea
+faOutbidWithdraw: Retirar la puja
+faOutbidRaise: Mejorar la oferta
+faOutbidDecisionRequired: Mejora la oferta o retira la puja.
+bidOutbidFaBody: {club} ha ofrecido mejores condiciones a {name}. Mejora las tuyas antes del {date} (Mercado › Pujas activas).
+offerPick: Elegir esta oferta
+offerBest: La más alta
+bidTermsOpen: Condiciones personales
+bidTermsGiveUp: Renunciar
+bidTermsGaveUp: Has renunciado a negociar las condiciones: le toca al siguiente que pujó.
+bidNoDealBody: La puja por {name} se ha cerrado sin acuerdo. No has gastado tu dinero.
+bidNoDealGoneBody: La puja por {name} ha terminado sin acuerdo: {name} ha dejado el club vendedor por otra vía. No has gastado tu dinero.
+bidNoDealTermsBody: No ha habido acuerdo de condiciones con {name} (se rompió la negociación, renunciaste o cerró el mercado), así que no hay fichaje. No has gastado tu dinero.
+bidPanelTitle: Pujas activas
+bidPanelEmpty: No hay pujas activas.
+bidColMon: Pokémon
+bidColMine: Tu puja
+bidColTop: La más alta
+bidColCloses: Cierra
+bidLeading: Vas ganando
+bidBehind: Te han superado
+bidTermsTurn: Acordar condiciones
+bidRaiseBtn: Subir
+bidFaRaiseBtn: Mejorar condiciones
+bidFaWageRaise: Para ir ganando: +{amount} por temporada
+bidFaRaiseHelp: Calculado con la mejor puja actual y la duración que ofreciste. Las cifras pueden cambiar si otro club mejora su oferta.
+bidFaRaiseWageOnly: Misma prima de fichaje · sueldo +{extra}, hasta {total} por temporada
+bidFaRaiseFeeOnly: Mismo sueldo · prima de fichaje +{extra}, hasta {total}
+bidFaApplyWage: Poner este sueldo
+bidFaApplyFee: Poner esta prima
+bidFaSubmitted: Condiciones enviadas a {name}. Las pujas se cierran el {date}.
+bidWithdrawBtn: Retirar
+bidFaTerms: Tus condiciones: {wage}/temporada
+bidFaPlaced: Acuerdo con {name}. Otros clubes aún pueden ofertar hasta el {date}; después, {name} elige.
+
+[agent]
+ledgerAgentFee: Comisiones de agentes
+tierHostile: Hostil
+tierBad: Mala
+tierNeutral: Neutral
+tierGood: Buena
+tierTrust: De confianza
+evInsult: Oferta insultante
+evBreakdown: Negociación rota
+evQuickDeal: Acuerdo rápido
+evDeal: Acuerdo firmado
+evRecommendedDeal: Fichaje recomendado por el agente
+evRenewal: Renovación de un cliente
+evRenewalFailed: Un cliente se fue como agente libre
+evReleased: Rescisión a un cliente
+evFlipped: Cliente revendido en menos de una temporada
+evSeasonDecay: Cierre de temporada (vuelve hacia neutral)
+evLoan: Cesión
+evSwitchOut: Un cliente se cambió de agencia
+evSwitchIn: Un cliente llegó de otra agencia
+defGreeting: En {agency} representamos a {mon}. Hablemos.
+defDemand: {mon} quiere {wage|money} durante {years} temporadas.
+defCounter: Podemos aceptar {wage|money} durante {years} temporadas.
+defInsult: Esa oferta es un insulto para {mon}.
+defAccept: Trato hecho. Cuidad bien de {mon}.
+defBreakdown: Hasta aquí hemos llegado, {club}.
+defRecommend: {mon} encajaría en {club}. ¿Os interesa?
+defLeak: Se ha corrido la voz: {club} quiere a {mon}. {rival} ya lo sabe.
+defTierUp: Da gusto trabajar con {club}.
+defTierDown: Esperaba más de {club}.
+recTitle: [Recomendación] {agency}: {mon}
+recDebutTitle: [Debutante en primicia] {agency}: {mon}
+leanDeclinedTitle: {agency} ha rechazado a {club}
+leanDeclinedBody: {club} hizo una oferta por {mon}, pero {agent} ({agency}) la ha rechazado: la agencia confía más en {ours}. El acuerdo sigue como estaba.
+debutNewsTitle: Debuta en la liga {count} novato || Debutan en la liga {count} novatos
+debutNewsBody: {list}\n\nLos novatos están entre los agentes libres (Fichajes › Agentes libres, marca «Debutante»).
+debutNewsLine: {agency} anuncia el debut en la liga de {mon}.
+debutWindowLine: · {agency}: novato {mon}{when}
+debutWindowLineWhen:  (en primicia hasta el {date})
+debutWindowNote: \nA los novatos «en primicia» solo pueden ficharlos, hasta la fecha indicada, los clubes que se llevan bien con su agencia; después, cualquiera.
+errSwitchNoBetter: Nuestra relación con {to} no es mejor que con {from}.
+pageSub: Hay una agencia por tipo, que representa a todos los Pokémon de ese tipo. Con buena relación, los acuerdos salen más baratos y fáciles.
+colAgency: Agencia
+colType: Tipo
+colClients: Clientes
+colGauge: Relación
+colRecent: Último cambio
+colTop: Clubes más cercanos
+clientsN: {count} Pokémon || {count} Pokémon
+gaugeValue: {value} · {tier}
+recentNone: —
+recentLine: {delta} {reason}
+repLine: {agency} · {agent}
+typeSpecialist: especialista en tipo {type}
+agencyRep: Representante de la {agency}
+detailBack: ‹ Todas las agencias
+membersTitle: Clientes ({count})
+logTitle: Historial de la relación (últimos 5 cambios)
+logEmpty: Aún no hay cambios.
+topTitle: Clubes más cercanos
+effectsTitle: Efecto con nosotros ahora
+effectDemand: Sueldo que piden: {pct}
+effectPatience: Paciencia: {n}
+effectFee: Comisión de agente: ×{mult}
+effectRecs: Recomendaciones: {n}/temporada
+effectLeak: Filtra ofertas a rivales: {pct}
+whereFree: Agente libre
+whereOurs: Nuestro club
+membersHint: Los mismos filtros que en el mercado. Haz clic en una fila para ver los detalles.
+tabGuide: Relación: hostil 0–19 · mala 20–39 · neutral 40–59 · buena 60–79 · de confianza 80–100. Sube con acuerdos rápidos y justos; baja con ofertas ridículas, negociaciones rotas y rescisiones.
+cardTitleNeg: Condiciones personales: {mon} (con su agente)
+agentDemand: Lo que pide el agente
+agentFee: Comisión del agente
+agentFeeNote: (una vez, al firmar)
+agentMood: Ambiente de la negociación
+agentMoodTip: Cuántas ofertas más escuchará antes de levantarse de la mesa (bueno · regular · tenso). Cada oferta rechazada agota paciencia, y una insultante, más. La relación del agente con nosotros es la barra de la ficha.
+demandFact: Sueldo que pide: {wage|money} por temporada
+overpayTitle: ¿Ofrecer mucho más de lo que pide?
+overpayBody: Ofreces {ratio} veces lo que pide {mon}. Este sueldo se paga todas las temporadas del contrato.
+overpayDemand: Sueldo que pide
+overpayOffer: Tu oferta
+overpayFee: Comisión del agente (una vez)
+overpaySigning: Prima de fichaje
+overpayPerSeason: {wage|money} por temporada
+overpayConfirm: Ofrecer igualmente
+overpayBack: Cambiar la oferta
+relationNow: Relación
+recommendedTag: Recomendado
+recommendedTip: Viene de una recomendación del agente: paciencia +1, pide un 5 % menos y la relación sube 6 al firmar.
+feeLine: {fee} {note}
+debutBadge: Debutante
+filterDebutOnly: Solo debutantes
+debutTip: Novato de {agency} que debuta en la liga (temporada {season}). Pide un 15 % menos y prefiere 2 temporadas.
+debutPreviewShort: en primicia
+debutBadgeTip: Novato que trae {agency}. Nunca ha jugado en un club; no hay traspaso y las condiciones se negocian con el agente.
+debutPreviewTipText: Esta agencia se lleva bien con tu club, así que ves a este novato 7 días antes que los demás. Después podrá ficharlo cualquier club.
+debutDaysLeft: En exclusiva {n} día más || En exclusiva {n} días más
+debutPreview: En primicia hasta el {date}
+letterStartTalks: Negociar
+letterExpired: Esta recomendación ha caducado o el Pokémon ya no está disponible.
+switchButton: Proponer cambio de agente
+switchTitle: Proponer cambio de agente: {mon}
+switchIntro: {mon} tiene dos tipos. Proponle que le represente {to} (relación {toValue}) en lugar de {from} ({fromValue}).
+switchOdds: Probabilidad de que acepte: alrededor del {pct} % · si se niega: lealtad al club −{n} · una vez por Pokémon y temporada.
+switchConfirm: Proponer
+switchHelp: Solo Pokémon con dos tipos: pídele que se pase a la agencia de su otro tipo si nos llevamos mejor con ella.
+
+[sister]
+otherPartners: Ver otros clubes con los que asociarse
+ordSt: {n}.º
+ordNd: {n}.º
+ordRd: {n}.º
+ordTh: {n}.º
+offerClosedTail: (Cerrada: firmaste con otro club)
+applyYesTitle: {partner} acepta tu propuesta
+applyYesBody: Aceptamos con mucho gusto la propuesta de {club|poss}. Seremos clubes hermanos durante una temporada. ¡Por una buena colaboración!
+applyNoTitle: {partner} rechaza tu propuesta
+applyNoBody: Gracias por la propuesta, pero ahora no podemos firmar con {club}. Nos gustaría volver a hablar cuando se reduzca la diferencia de reputación.
+friendlyWonBody: Amistoso ganado contra {partner} por {score}. Quienes jugaron han mejorado su ritmo de competición.
+friendlyLostBody: Amistoso perdido contra {partner} por {score}. No cuenta para nada y quienes jugaron han mejorado su ritmo de competición.
+newsLoanee: {mon}, que tenemos cedido allí como {role}, ha jugado {games} partidos.
+returnedTail: {mon} ha vuelto a {partner}. ¡Gracias, {mon}!
+buyFailedTail: El club no pudo pagar el traspaso en el cierre, así que {mon} ha vuelto a {partner}.
+agentLine: Las cesiones nos vienen bien a todos. Me acordaré de esto.
+errNotOverseas: Solo los clubes de ligas extranjeras pueden ser clubes hermanos.
+lockedNote: Llega a la {div}.ª División para asociarte con un club de Paldea.
+pausedNote: Estás por debajo de la {div}.ª División: el acuerdo sigue, pero los anuncios anticipados y las cesiones nuevas quedan en pausa hasta que vuelvas a la {div}.ª División. Las cesiones en marcha continúan.
+returnWarning: Cuando vuelvan los cedidos al acabar la temporada, la plantilla tendrá {count} (límite {max}).
+noSave: Esta partida no tiene clubes hermanos ni cesiones (solo partidas nuevas desde la 0.1.2).
+current: Club hermano actual
+none: Aún no tienes club hermano. Los clubes proponen acuerdos en el cierre de temporada y el primer día del mercado de pretemporada; también puedes solicitarlo tú aquí abajo.
+term: Temporadas {from}–{until}
+upcoming: Próximo acuerdo: {partner}, desde la temporada {from}
+rankNow: {league}: {rank}
+benefits: Ventajas
+benefitEarly: Ves sus anuncios {days} días antes (solo tú puedes negociar)
+benefitFee: −{pct} % en los traspasos que les pagas
+benefitFriendly: Un amistoso de pretemporada (ingresos por entradas y ritmo de competición)
+friendlyOn: Amistoso: {date}
+friendlyDone: Amistoso jugado: {score}
+benefitLoans: Cesiones: enviar {out} / recibir {in} por temporada
+benefitNews: Cartas con noticias (clasificación y cedidos)
+clubsTitle: Clubes con los que asociarse: reputación
+leagueFilter: Filtrar clubes por liga
+allLeagues: Todas las ligas
+errPartnerRule: Puedes asociarte con clubes de tu división o inferiores, salvo los de tu propia liga (de tu división, solo clubes de ligas extranjeras).
+clubsHelp: Reputación = nivel de la liga + puesto de la temporada pasada. Un club acepta tu solicitud si su reputación supera la tuya en {gap} como mucho (la tuya: {ours}). Una solicitud por club y temporada.
+colClub: Club
+colRep: Reputación
+colGap: Diferencia
+colRank: Puesto
+apply: Solicitar
+applyLikely: Aceptaría
+applyUnlikely: Demasiada diferencia
+rowCurrent: Club hermano actual
+rowNext: Próximo club hermano
+applyProposedTip: Este club te lo ha propuesto: acepta sea cual sea la diferencia de reputación.
+applied: Solicitado
+offered: Propuesta en el buzón
+applyConfirm: ¿Proponer a {club} un acuerdo de club hermano por una temporada?
+appliedYes: {club} ha aceptado: clubes hermanos desde la temporada {from}.
+appliedNo: {club} lo ha rechazado (diferencia de reputación).
+pastTitle: Acuerdos anteriores
+loansTitle: Cesiones: temporada {season}
+loansHelp: Las cesiones duran hasta el final de la temporada. El club que recibe paga el {pct} % del sueldo. Los que cedes dejan de contar entre tus 30, crecen según su papel y no se pueden recuperar antes. Los que recibes cuentan entre los 30 y se pueden inscribir, pero no vender ni enviar al centro de entrenamiento.
+outTitle: Cedidos a otro club ({n}/{max})
+inTitle: Recibidos en cesión ({n}/{max})
+offersTitle: Cesiones que ofrece {partner}
+noOffers: Ahora no hay ofertas de cesión (llegan al abrir cada mercado).
+colRole: Papel
+colGames: Partidos
+colWage: Sueldo (nuestra parte)
+colBuyFee: Precio de compra
+colDecision: Decisión
+decisionPending: Carta de decisión el {date}
+decisionBuy: Se compra
+decisionReturn: Vuelve a su club
+decisionAsk: Responde a la carta
+takeLoan: Aceptar cesión
+sendTitle: Ceder un Pokémon
+sendPick: Elige un Pokémon…
+sendPreview: Papel en {partner}: {role} · unos {games} partidos · del sueldo de {wage}, ellos pagan {host} y tú {ours}.
+send: Ceder
+sendConfirm: ¿Ceder a {mon} a {partner} hasta el final de la temporada {season}? No podrá volver antes.
+sentToast: {mon} se va cedido a {partner}.
+takenToast: {mon} llega cedido (aún sin inscribir).
+windowClosed: Las cesiones solo se pueden acordar con el mercado abierto.
+noPartnerLoans: Necesitas un club hermano para acordar cesiones.
+pastLoans: Cesiones terminadas
+pastLoanLine: T{season} · {dir} · {mon} · {club} · {role}{games}
+dirOut: cedido
+dirIn: recibido
+gamesSuffix:  · {n} partidos
+badgeLoanOut: Cedido
+badgeLoanIn: En cesión
+badgeLoanInTip: Cedido por {club} esta temporada: no se puede vender, rescindir ni cambiar de nombre.
+loanContractShort: Cesión hasta T{n}
+loanWageText: {wage} (pagamos {ours})
+loanInfoIn: Cedido por {club} hasta el final de la temporada {season} · compra por {fee} (precio fijado a su llegada: su valor de entonces ×{mult}) · {decision}
+loanInfoLetter: carta de decisión el {date}; responde antes del {deadline}
+loanInfoAnswer: responde a la carta de decisión antes del {deadline}
+loanInfoDecidedBuy: has decidido comprarlo (se paga en el cierre)
+loanInfoDecidedReturn: has decidido devolverlo
+loanInfoOut: Cedido a {club} hasta el final de la temporada {season} · {role} · {games} partidos hasta ahora (se anotan al final de la temporada) · vuelve el {back}
+loanLockIn: En cesión: su contrato es con {club}
+loanLockOut: Cedido a {club}: vuelve al final de la temporada
+loanTabLink: Pestaña Club hermano
+badgeSister: Hermano
+badgeEarly: Anticipado · {days} d
+badgeEarlyTip: Anuncio del club hermano: solo tú puedes negociar hasta el {date}. Pagas un {pct} % menos de traspaso.
+sisterDiscount: hermano −{pct} %
+finFriendly: Amistoso contra {club}

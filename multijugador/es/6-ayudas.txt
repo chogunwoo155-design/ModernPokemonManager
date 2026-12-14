@@ -1,0 +1,227 @@
+[ux]
+infoIconAria: Ayuda
+moveTipPower: Potencia
+moveTipAccuracy: Precisión
+moveTipPP: PP
+moveTipPriority: Prioridad
+moveTipSureHit: Nunca falla
+moveTipVaries: Variable
+moveEffectHiddenPower: Cada Pokémon tiene su propio tipo fijo para este movimiento (nunca Normal ni Hada).
+moveEffectClubLoyalty: Cuanto mayor es la lealtad a su club actual, más potencia tiene (máximo {max}).
+moveEffectClubLoyaltySure: Cuanto mayor es la lealtad a su club actual, más potencia tiene (máximo {max}). Nunca falla.
+moveEffectClubDisloyalty: Cuanto menor es la lealtad a su club actual, más potencia tiene (máximo {max}).
+moveTipTypeVaries: Tipo: depende del Pokémon
+hiddenPowerTyped: {move} {type}
+moveTagContact: Contacto
+moveTagSound: Sonido
+moveTagPunch: Puñetazo
+moveTagBite: Mordisco
+moveTagSlicing: Corte
+inboxTabInbox: Buzón ({count})
+inboxTabArchive: Archivo ({count})
+inboxPageFirst: Primera página
+inboxPagePrev: Página anterior
+inboxPageNext: Página siguiente
+inboxPageLast: Última página
+inboxPageRange: {from}–{to} de {total}
+inboxArchivePruneHint: Las cartas antiguas se borran a las {n} temporadas, leídas o no (menos las que esperan una decisión y las de récords).
+inboxArchiveEmpty: Todavía no hay cartas archivadas. Las que hayas leído pasan aquí cuando continúas.
+inboxMarkAll: Marcar todo como leído
+inboxMarkAllTip: Marca como leídas todas las cartas (pasarán al Archivo la próxima vez que continúes). Las que necesitan una decisión se quedan hasta que respondas.
+inboxListHint: Haz clic en una carta para leerla. Las leídas pasan al Archivo la próxima vez que continúes; las que necesitan una decisión se quedan hasta que respondas.
+inboxUnreadDot: Sin leer
+inboxDecisionTag: Decisión
+inboxWrapUpTag: Resumen
+inboxWrapUpTip: Las cartas de resumen de temporada se quedan arriba en el buzón durante {n} días.
+inboxReadTag: Leída
+letterDecisionStays: Esta carta necesita una decisión: se queda en el buzón hasta que respondas.
+letterMonsLabel: Pokémon de esta carta
+letterNotFound: Esa carta ya no existe.
+inboxKindListingAlert: Aviso de venta
+badgeLobbyTip: {count} cartas sin leer en el buzón
+badgeClubTip: {count} novedades: lesiones, Pokémon a disgusto, problemas de inscripción
+badgeShopTip: {count} novedades: objetos repuestos, objeto S del mes, subasta
+badgeTransferTip: {count} novedades: ventas, avisos, ofertas rivales, ofertas por tus Pokémon
+finVs: contra {club}
+finToClub: a {club}
+finFromClub: de {club}
+finDrive: Disco de movimiento: {move}
+finSeasonSettle: Cierre de la liga
+finItemsToggle: {count} apunte || {count} apuntes
+finItemsHide: Ocultar
+finItemsNone: Sin desglose (son ingresos anteriores a que se guardara).
+finTimelineTitle: Movimientos de la temporada {n}
+finTimelineHint: Todos los ingresos y gastos de esta temporada (menos los sueldos semanales), del más reciente al más antiguo.
+tabAlerts: Avisos
+alertsTitle: Avisos de venta
+alertsHelp: Elige una especie (y un OVR mínimo, si quieres). Cuando una salga a la venta o quede libre recibirás una carta y una marca en Fichajes. Las que ya estén en venta al crear el aviso aparecen abajo.
+alertSpecies: Especie
+alertSpeciesPh: Nombre de la especie
+alertMinOvr: OVR mín.
+alertMinOvrPh: Cualquiera
+alertAdd: Añadir aviso
+alertAdded: Aviso añadido: {species}
+alertRemoved: Aviso quitado: {species}
+alertRemove: Quitar
+alertListTitle: Mis avisos ({count}/{max})
+alertListEmpty: Todavía no hay avisos.
+alertMinLine: OVR {min} o más
+alertAnyOvr: Cualquier OVR
+alertMatchesTitle: Disponibles ahora ({count})
+alertMatchesEmpty: Ahora mismo ninguna de tus especies está en venta o libre.
+alertSourceListed: En venta por {club}
+alertSourceFree: Agente libre
+alertBellTip: Recibe un aviso cuando esta especie salga a la venta o quede libre
+alertBell: Avisarme
+alertDuplicate: Ya tienes ese aviso.
+alertTooMany: Puedes tener hasta {max} avisos.
+alertUnknownSpecies: Elige una especie de las sugerencias.
+alertNotFound: Ese aviso ya no existe.
+alertLetterTitle: Aviso de venta: {species} ×{count}
+alertLetterBodyListed: {names} (OVR {ovrs}) acaba de salir a la venta. Mira Fichajes › Avisos.
+alertLetterBodyFree: {names} (OVR {ovrs}) es ahora agente libre y se puede fichar en cualquier momento. Mira Fichajes › Avisos.
+alertLetterBodyBoth: {names} (OVR {ovrs}) está ahora en venta o como agente libre. Mira Fichajes › Avisos.
+newsColTypes: Tipo
+newsColFromTo: De → A
+newsSortHint: Haz clic en una columna para ordenar · haz clic en un Pokémon para ver los detalles
+bulkSelectAll: Seleccionar todo
+bulkSelectRow: Seleccionar
+bulkSelected: Seleccionados: {count}
+bulkFirst: Inscribir: primer equipo
+bulkAcademy: Inscribir: filial
+bulkUnregister: Quitar inscripción
+bulkUnregisterTipFirst: Saca a los seleccionados de la lista del primer equipo
+bulkUnregisterTipAcademy: Saca a los seleccionados de la lista del filial
+bulkUnregisterTipAll: Saca a los seleccionados de las dos listas
+bulkWeeklyTip: Con el mercado cerrado, un cambio en grupo pasa a los cambios pendientes: al guardar cuenta como el único cambio de esta semana.
+bulkNoneSelected: Marca antes al menos un Pokémon.
+bulkNoChange: Los Pokémon seleccionados ya están inscritos así.
+bulkFirstMax: El primer equipo puede tener como máximo {max} (con este cambio habría {n}).
+bulkAcademyMax: La lista del filial puede tener como máximo {max} (con este cambio habría {n}).
+bulkFirstMin: El primer equipo necesita al menos {min} (con este cambio quedarían {n}).
+bulkDone: Inscripción cambiada de {count} Pokémon || Inscripción cambiada de {count} Pokémon
+bulkStaged: {count} añadidos a los cambios pendientes: pulsa Guardar para aplicarlos como el cambio de esta semana
+faFeeLabel: Prima de fichaje
+faFeeTip: Los agentes libres no cuestan traspaso, pero piden una prima de fichaje ({pct} % del valor).
+faFeeCellTip: Los agentes libres no cuestan traspaso, pero piden una prima de fichaje ({pct} % del valor). Valor: {value|money}
+shopItemsNote: Las bayas (B) están siempre; los objetos de combate (A) van cambiando.
+filterMore: Más filtros ({count}) ▾
+filterLess: Menos filtros ▴
+setReorderTitle: Orden para el próximo set
+
+[tutorial]
+showFullLobby: Abrir el inicio completo · calendario, cuentas y noticias del club
+firstFixture: Próximo partido · {date} · contra {opponent}
+defaultSquad: Tu equipo por defecto está listo. Elige cartas solo si quieres cambiar quién juega.
+reviewOwn: Ver a {name} · quien más daño ha hecho de tu equipo ({damage})
+reviewOpponent: Ver a {name} · quien más daño ha hecho del rival ({damage})
+recommendedPlay: Jugadas recomendadas
+howTo: Cómo se juega
+firstDecision: Una carta necesita tu decisión. Ábrela y responde para continuar.
+openDecision: Abrir la carta pendiente
+firstToday: Hoy hay partido. Abre la alineación para ver quién juega.
+firstManager: Tu plantilla inicial ya está inscrita. Avanza por el calendario; podrás revisar el orden antes del partido.
+firstWatch: Tu convocatoria está lista. Elige Ver para seguir el combate de tus Pokémon.
+helpMenu: Ayuda y primeros pasos
+startHintTitle: Tu primer partido, paso a paso
+startHintDismiss: Ocultar este consejo; la guía sigue en Ayuda
+label: Tutorial
+replay: ? Tutorial
+replayHelp: Volver a ver el tutorial de esta pantalla
+never: No volver a mostrar
+neverHelp: Desactiva los tutoriales (puedes volver a activarlos en Ajustes)
+skip: Saltar
+next: Siguiente
+previous: Anterior
+guide: Guía para empezar
+guideHelp: Ayuda paso a paso para mánagers nuevos, con un glosario con buscador
+guideIntro: Empieza por el capítulo 1 o elige el tema que necesites. Leer la guía no hace avanzar la fecha ni cambia tu partida.
+guideSearch: Buscar una explicación
+guideReading: Contenido de la guía
+guideClearSearch: Borrar la búsqueda
+guideSearchResults: {chapters} temas · {terms} términos del glosario
+guideSearchExample: p. ej. OVR, agente libre, inscripción
+guideTopics: Temas de la guía
+guideGoal: Pruébalo
+guideMistakes: Errores habituales
+guideGlossary: Glosario ({count})
+guideEmpty: No hay ninguna explicación. Prueba con una palabra más corta o borra la búsqueda para ver todos los temas.
+done: Aceptar
+close: Cerrar el tutorial (Esc)
+
+[records]
+title: Récords de la liga
+tabAllTime: Históricos
+tabSeason: Esta temporada
+divisionPicker: División
+champions: Campeones anteriores
+mvp: MVP anteriores
+rookie: Novatos del año anteriores
+cups: Campeones de copa
+colSeason: Temporada
+colClub: Club
+colMon: Pokémon
+kos: KO
+damage: Daño causado
+apps: Partidos
+winContrib: Victorias en el campo
+winContribTip: Partidos del primer equipo ganados estando en el campo
+top20: Los 20 mejores
+ours: Nuestros Pokémon
+emptySeason: Todavía no hay récords. Aparecerán tras el primer partido.
+emptyAllTime: Los récords históricos empiezan al acabar tu primera temporada.
+retiredMark: (retirado)
+colRank: N.º
+seasonN: Temporada {n}
+dash: —
+leadersHelp: Los líderes de KO y de daño se guardan desde la versión 0.1.3; las temporadas anteriores muestran —. El daño solo se cuenta en las ligas que se simulan enteras (la tuya, siempre).
+damageHidden: Esta temporada no se cuenta el daño en esta liga (de sus partidos solo se simula el resultado).
+oursOutside: Nuestro mejor: {rank}.º {mon} ({value})
+inboxKind: Votación de la afición
+letterTitle: Votación de la afición: Pokémon de la temporada, {mon}
+letterBody: {lines}
+lineIntro: La afición de {club} ha terminado su votación de final de temporada.
+lineWinner: Su Pokémon de la temporada es {mon} ({pct} % de los votos).
+lineStats: {mon}: {games} partidos, {kos} KO, {dmg|num} de daño causado.
+lineRunnersUp: Segundo: {second} ({pct2} %). Tercero: {third} ({pct3} %).
+lineRunnerUp: Segundo: {second} ({pct2} %).
+lineOutro: La afición también esperará a {mon} la próxima temporada.
+historyNote: Elegido por la afición en la temporada {n}
+
+[awards]
+letterTitle: Premios de la temporada {season}
+letterBody: {lines}
+letterFrom: De: Oficina de la liga
+inboxKind: Premios
+letterHead: Estos son los premiados de la temporada {season}. Los de nuestro club llevan una ★.
+sectionLeague: {div}
+who: {mon} ({club})
+whoMine: ★{mon} ({club})
+noClub: sin club
+lineMvp: MVP: {who} · {ko} KO · {games} partidos
+lineMvpMine: ★ MVP: {who} · {ko} KO · {games} partidos
+lineRookie: Novato del año: {who} · {ko} KO en su primera temporada con el primer equipo
+lineRookieMine: ★ Novato del año: {who} · {ko} KO en su primera temporada con el primer equipo
+lineRookieNone: Novato del año: ninguno
+lineBest6: Seis ideal: {list}
+lineBest6Mine: Seis ideal: {list}
+lineCup: MVP de la final de la {cup}: {who}
+lineCupMine: ★ MVP de la final de la {cup}: {who}
+lineTypeCup: MVP de la {cup}: {who}
+lineTypeCupMine: ★ MVP de la {cup}: {who}
+rewardGrowth: Premio: un grado de experiencia de crecimiento.
+rewardRookieEvo: Premio: evolución +{pct} %
+rewardRookieGrowth: Premio: un grado de experiencia de crecimiento.
+tailMine: Pokémon nuestros premiados esta temporada: {n}. Queda anotado en el historial de cada uno.
+tailNone: Esta temporada no hay premiados de nuestro club. A ver si la próxima salimos en la lista.
+noteMvp: MVP de {div}
+noteRookie: Novato del año de {div}
+noteBest6: Seis ideal de {div}
+noteFinalMvp: MVP de la final de la {cup}
+noteTypeCupMvp: MVP de la {cup}
+careerLine: Temporada {season} · {award} {mon}
+creditsHeading: Nuestros premiados
+panelTitle: Nuestros premiados
+panelEmpty: Todavía no hay premios: se anuncian en el cierre de cada temporada.
+panelHelp: Cada liga elige un MVP (el que más KO hace con el primer equipo), un Novato del año y un Seis ideal; cada final de copa y la Copa Next eligen un MVP. Los premiados ganan +3 de lealtad al club y pueden pedir un poco más al renovar.
+monTip: {mon} fue el MVP de {div} en la temporada {season} y puede pedir un poco más al renovar.

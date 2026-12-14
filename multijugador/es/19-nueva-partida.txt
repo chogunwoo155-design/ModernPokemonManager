@@ -1,0 +1,159 @@
+# Pantalla de título, nueva partida, retos y ranuras de guardado.
+[title]
+backToMenu: Volver al menú
+continue: Continuar
+newGame: Nueva partida
+loadGame: Cargar partida
+settings: Ajustes
+quit: Salir
+noSaves: No hay partidas guardadas
+checkingSaves: Buscando partidas…
+continueTooltip: {line} (guardada {at})
+menuLabel: Menú principal
+byeTitle: Gracias por jugar
+quitAskTitle: ¿Salir del juego?
+quitAskBody: Se abrirá la pantalla de despedida. Tócala para volver al título.
+byeSub: Cierra la pestaña del navegador para salir. (Haz clic para volver al título)
+legal: Juego de fans sin ánimo de lucro · Pokémon © Nintendo / Creatures / GAME FREAK
+savedGames: Partidas guardadas
+noSavedGames: No hay partidas guardadas.
+managerOf: Mánager {name}
+savedAtLine: Guardada {at}
+retired: Retirado
+retiredHelp: Una carrera que ya ha llegado a su final. Al cargarla se ve la plantilla final
+autoSave: Autoguardado
+autoSaveHelp: Autoguardado de esta carrera. Cada carrera tiene el suyo, así que jugar otra partida nunca lo sobrescribe.
+autoSavePerCareerNote: Cada carrera conserva su propio autoguardado. Si cargas una ranura y sigues jugando, el progreso va al autoguardado de esa carrera; la ranura solo cambia cuando pulsas [Guardar].
+slotN: Ranura {n}
+load: Cargar
+saveOutdated: Versión antigua
+saveNewer: Versión más nueva
+saveNewerHelp: Esta partida se guardó con una versión más nueva del juego. Actualiza el juego para cargarla.
+saveOutdatedHelp: Esta partida es de una versión antigua y no se puede cargar. Empieza una partida nueva.
+deleteSave: Borrar
+splash1: ¡El título de esta temporada es nuestro!
+splash2: ¡De la 6.ª División a la 1.ª!
+splash3: ¡INT 3 nunca te falla!
+splash4: Continuar ▶ solo uno más…
+splash5: ¡Aprobado por los ojeadores!
+splash6: ¡Todo traspaso se negocia!
+splash7: ¿Una joven promesa de un huevo…?
+splash8: ¡El primero decide el partido!
+splash9: ¡Cuidar el físico también es un arte!
+splash10: ¡Otro lleno en las gradas!
+splash11: ¡Lección 1: la tabla de tipos!
+splash12: ¡Encuentra la joya oculta del filial!
+splash13: ¡Negocia los sueldos con cabeza!
+splash14: ¡Evolución nada más acabar el partido!
+splash15: ¡Míster, hay que decidir!
+splash16: ¡Seis contra seis, a sets completos!
+splash17: ¡Reyes de la remontada!
+splash18: ¡El filial también cuenta!
+splash19: ¡Sueños grandes, presupuesto pequeño!
+splash20: ¡La afición espera!
+splash21: ¡Minutos para todos los Pokémon!
+splash22: ¿Descontento? ¡Habladlo!
+splash23: ¡A la final de copa!
+splash24: ¡Directos al Salón de la Fama!
+exitTitle: ¿Salir del juego?
+exitLastSave: Último guardado: {at} · {slot}
+exitAutoSaved: Autoguardado
+exitNoSave: Todavía no hay partidas guardadas
+exitUnsaved: Tienes progreso sin guardar
+exitSaveQuit: Guardar y salir
+exitQuitNoSave: Salir sin guardar
+exitSaving: Guardando…
+ngStep1: 1. Nombre y aspecto del mánager
+ngNamePlaceholder: Escribe el nombre del mánager
+ngNext: Siguiente: elegir club
+ngStep2: 2. Elige un club de la {league} (6.ª División)
+ngPickClub: Mánager {name}, elige el club que vas a dirigir. Todos los clubes empiezan en la 6.ª División.
+ngBack: Atrás
+ngDifficultyNormalDesc: Dificultad estándar
+ngDifficultyHardDesc: Los clubes rivales son más fuertes
+ngDifficultyVeryHardDesc: Rivales ricos y una sola megaevolución
+ngDifficultyVeryHardKeyItems: solo un equipamiento de club a la vez
+ngDifficultyVeryHardTip: La misma IA rival que en Difícil y, además: los clubes rivales ganan un {income}% más de dinero · la relación con los agentes empieza en {agentStart} y sus comisiones suben un {fee}% · pujas rivales más duras, 1,5 veces más ofertas por tus Pokémon clave y −10 de relación si se filtra información · las contraofertas a legendarios pagan 1,5 veces el sueldo · los anuncios de Paldea suben un nivel · pierdes un {fanLoss}% más de afición al perder · como mucho un Pokémon que megaevolucione en tu alineación de 6
+ngDifficultyImpossibleDesc: Una dificultad mucho más cruel: los Pokémon que compartieron tu gloria vuelven como tu rival principal.
+ngDifficultyImpossibleLocked: Bloqueada: supera Muy difícil en el modo {mode} (en una carrera de la versión 0.1.5 o posterior).
+ngDifficultyImpossibleTip: Todas las reglas de Muy difícil y, además: los Pokémon rivales son un {quality}% más fuertes · los clubes rivales ganan un {income}% más de dinero y empiezan con {budget} veces el presupuesto · empiezas con {money} de oro · comisiones de agentes +{fee}% · pujas rivales y ofertas por tus Pokémon clave ×{bids} · todos los clubes de Paldea suben un nivel · pierdes un {fanLoss}% más de afición al perder · perder contra tu rival principal baja la moral {rivalLoss} veces más · los patrocinadores piden el {sponsor}% de los partidos
+ngDifficultyImpossibleNoTeam: En este dispositivo aún no hay ningún equipo que haya superado Muy difícil, así que tu rival principal conserva su plantilla normal.
+ngDifficultyLocked: La dificultad no se puede cambiar una vez empezada la carrera.
+ngMode: Modo
+ngModeOriginalDesc: Cada Pokémon con sus propios tipos y habilidades
+ngModeSpecialDesc: Cada Pokémon recibe una habilidad al azar, que se vuelve a sortear al evolucionar y en las evoluciones especiales (los legendarios y singulares conservan la suya, igual que las habilidades propias que cambian de forma)
+ngModeChaosDesc: Habilidades y tipos al azar, que se vuelven a sortear al evolucionar y en las evoluciones especiales (legendarios y singulares: solo los tipos; se conservan las habilidades propias que cambian de forma)
+ngModeLocked: El modo no se puede cambiar una vez empezada la carrera.
+ngStart: Tomar el mando
+ngNextRename: Siguiente: nombre del club
+ngStep3: 3. Nombre del club (opcional)
+ngRenameHint: Déjalo en blanco para conservar {club}. Solo cambia el nombre: la ciudad, los rivales, el escudo y los récords siguen siendo los del club.
+ngClubNameLabel: Nombre del club (hasta {max} caracteres)
+ngClubNameTooLong: Hasta {max} caracteres (ahora {n}).
+ngNextSquad: Siguiente: plantilla inicial
+ngStep4: 4. Plantilla inicial
+ngSquadHint: Hay {total} Pokémon esperando en el club. Toca los {remove} que no quieres: empiezas con los otros {keep}. Los que dejes se van para siempre (no quedan como agentes libres). De entrada están marcados los {remove} con menor OVR.
+ngSquadCount: Descartados: {count}/{remove}
+ngSquadNeedExact: Elige exactamente {remove} para descartar.
+ngSquadLeave: Se va
+ngSquadJoin: Se queda
+ngSquadMoves: Movimientos
+ngSquadMovesHide: Ocultar movimientos
+ngSquadMovesLabel: Movimientos
+ngSquadReset: Volver a los de menor OVR
+ngSquadReroll: Otro sorteo
+ngSquadRerollTip: Sortea {total} candidatos nuevos para el mismo club. Tu selección vuelve a los de menor OVR.
+[athlete]
+careerManager: Carrera de mánager
+careerManagerDesc: Dirige un club: plantilla, fichajes y tácticas.
+careerAthlete: Carrera de jugador
+careerAthleteDesc: Juega como un solo Pokémon: entrena, gánate la confianza del entrenador y elige tus movimientos en combate.
+pickType: Elige tu tipo
+pickTypeHelp: Empiezas como un Pokémon al azar de ese tipo (puede tener un segundo tipo).
+pickLegend: Empezar como un Pokémon legendario, singular o paradoja desbloqueado
+pickLegendNone: Derrota con tu Pokémon a un legendario, singular o paradoja con todos sus PS para desbloquearlo en futuras carreras.
+pickRandom: Pokémon al azar del tipo
+ngStep1: 1. Carrera y nombre de tu Pokémon
+namePlaceholder: Ponle nombre a tu Pokémon
+nextPickType: Siguiente: elegir tipo
+starterTitle: Tu Pokémon inicial
+starterMoves: Movimientos iniciales
+starterReroll: Otro sorteo
+start: Empezar la carrera
+[challengeUi]
+ngTitle: Reto
+ngGenSwitch: Reto de generación
+ngTypeSwitch: Reto de tipo
+ngHint: Opcional. Solo puede estar activo uno de los dos y no se puede cambiar después de empezar.
+ngGenPick: ¿Qué generación?
+ngTypePick: ¿Qué tipo?
+ngGenOption: Gen. {gen}
+ngNeedGen: Elige una generación para seguir.
+ngNeedType: Elige un tipo para seguir.
+rulesGen: {challenge}: tu club solo puede usar Pokémon de la {gen}.ª generación; vale toda la línea evolutiva si alguno de sus Pokémon es de la {gen}.ª generación. No se venden huevos, y los que se ganan como premio se pagan en dinero ({mult} veces el precio del huevo). El draft juvenil, el mercado, los agentes libres, las cesiones, el Intercambio Prodigioso, el mercado mundial y las ofertas de legendarios solo traen Pokémon que cumplen el reto. No hay tamaño mínimo de plantilla en el primer equipo ni en el filial, y la misma especie puede repetirse en una alineación. Los demás clubes no tienen restricciones.
+rulesType: {challenge}: tu club solo puede usar Pokémon de tipo {type} (valen los de dos tipos). Un Pokémon que al evolucionar pierda el tipo {type} no se puede inscribir en el primer equipo ni en el filial: solo se puede vender o liberar. Un Pokémon cuya megaevolución o teracristalización le quite el tipo {type} no puede ser titular (quítale el objeto o desactiva la teracristalización). No se venden huevos, y los que se ganan como premio se pagan en dinero ({mult} veces el precio del huevo). El draft juvenil, el mercado, los agentes libres, las cesiones, el Intercambio Prodigioso, el mercado mundial y las ofertas de legendarios solo traen Pokémon que cumplen el reto. No hay tamaño mínimo de plantilla en el primer equipo ni en el filial, y la misma especie puede repetirse en una alineación. Los demás clubes no tienen restricciones.
+rulesChaosType: Modo Caos: en esta combinación, un Pokémon conserva sus tipos al evolucionar.
+label: Reto
+outTag: Fuera del reto
+squadClearFirstTip: Quita a todos los Pokémon de la lista del primer equipo. No se guarda nada hasta que pulses Guardar.
+squadClearedFirst: Primer equipo vacío ({n} quitados): pulsa Guardar para aplicarlo
+entryShortNote: Solo pueden jugar los Pokémon que cumplen el {challenge}. Puedes empezar así y jugar con menos.
+entryNoneNote: Ningún Pokémon que cumpla el {challenge} puede jugar. Si empiezas así, pierdes el partido por incomparecencia.
+[editor]
+enable: Activar el editor de la carrera
+rankingWarning: Una carrera que ha usado el editor queda excluida para siempre de las clasificaciones en línea y del mercado mundial.
+[shell]
+chooseSlotTitle: Elige una ranura
+chooseSlotFull: Todas las ranuras están ocupadas. Elige una para sobrescribirla o cancela.
+chooseSlotReplaced: La ranura {n} tiene ahora otra partida, así que no se ha sobrescrito. Elige dónde guardar esta.
+slotThisGame: Esta partida
+slotThisGameHelp: Un guardado anterior de la partida que estás jugando
+slotOverwrite: Sobrescribir
+overwriteTitle: ¿Sobrescribir la ranura {n}?
+overwriteBody: La partida guardada en esta ranura ({line} · {manager}) se sustituirá por la actual. No se puede deshacer.
+[selectHelp]
+options: Guía de opciones
+search: Buscar opciones
+noMatches: No hay opciones que coincidan.
+legend: Empieza esta carrera como {name} ({types}).
+randomStart: Empieza con un Pokémon al azar del tipo elegido.

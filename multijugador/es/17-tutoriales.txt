@@ -1,0 +1,296 @@
+# Tutoriales emergentes. Clave: pantalla.número.parte (parte = title o body).
+# Donde el juego tiene dos versiones del texto, se traduce la de las partidas actuales (rules015).
+[nombres.tutorial]
+lobby.0.title: Hola, mánager
+lobby.0.body: Tu plantilla ya está lista para el primer partido. Pulsa Continuar en la pantalla de inicio para avanzar la fecha. Cuando aparezca Abrir la carta pendiente, elige una respuesta y sigue.\nCon el menú ? de arriba puedes volver a abrir la guía para empezar.
+lobby.1.title: Una temporada dura seis meses
+lobby.1.rules015.body: La temporada dura 26 semanas. Solo la primera empieza en la última semana del mercado de pretemporada (semana 3), así que el mercado sigue abierto una semana antes de que arranque la liga (semana 4). El mercado de pretemporada va de la semana 1 a la 3 y el de mitad de temporada, de la 13 a la 14. Fuera de esas fechas no puedes fichar Pokémon de otros clubes, solo agentes libres. El dinero de la liga llega justo después del último partido (semana 21). Las cinco semanas siguientes son el descanso, con un acto cada una: semana 22, reunión con patrocinadores · semana 23, Liga Juvenil · semana 24, draft · semana 25, Concurso de Daño Máximo · semana 26, rueda de prensa de la temporada. Las finales de copa (semanas 22 y 23) y la Copa Masters (semanas 24 a 26) se juegan en esas mismas fechas, y los ascensos, los descensos y las cuentas de la temporada se resuelven entre las semanas 24 y 26.
+club.squad.0.title: Un mundo sin niveles
+club.squad.0.body: En este mundo los Pokémon no tienen nivel: crecen combatiendo. Cuanto más juegan, más evolucionan y más fuertes se hacen; pero después de su última evolución, cada partido los acerca a la retirada. Decidir a quién haces crecer y a quién das descanso es cosa tuya.
+club.squad.1.title: Primer equipo y filial
+club.squad.1.body: Un club puede tener hasta 30 Pokémon. En la liga y las copas solo juegan los de la lista del primer equipo (10 a 15 Pokémon), y en la liga de filiales, solo los de la lista del filial (hasta 15). Un Pokémon puede estar en las dos listas. La del filial necesita al menos 6. Haz crecer en el filial a los Pokémon sin evolucionar que no tengan sitio en el primer equipo: esos partidos dan el 70 % de la evolución y la experiencia de crecimiento que da el primer equipo. Los recién fichados llegan sin inscribir en ninguna lista, así que tienes que inscribirlos tú. Desde la temporada 2, el primer día de la última semana del mercado de pretemporada llega una carta para revisar la plantilla: se conservan las listas de la temporada anterior, cambia solo lo que quieras y pulsa [Inscribir tal cual] para seguir.
+club.squad.2.title: Estadísticas base propias: no hay dos iguales
+club.squad.2.rules015.body: En lugar de los IV y EV de los juegos originales, aquí hay ajustes individuales. Cuando nace un Pokémon, cada una de sus seis estadísticas base (PS, Ataque, Defensa, At. Esp., Def. Esp. y Velocidad) recibe su propio multiplicador al azar.\n• Por abajo, una estadística puede caer a 1/1,5 de la base de su especie (unas 0,67×). Por arriba depende de la especie: {modRefMax}× en una tan fuerte como Garchomp, menos en las más fuertes y más cuanto más débil sea.\n• Las seis estadísticas de un Pokémon suelen ser buenas o malas a la vez, y en las ligas altas hay más ejemplares buenos. Las cercanas al máximo son raras.\n• Así, Charizard, con un Ataque base original de 84, puede ir de {zardMin} a unos {zardMax} según el ejemplar. El valor B′ de la ficha es esta estadística base ajustada.\n• Al evolucionar se vuelven a sortear los ajustes de la nueva forma, pero su OVR siempre es mayor que antes. El resultado de la evolución se decide al nacer, así que un ojeador puede decirte de antemano quién va a mejorar más.
+club.squad.3.title: OVR: el potencial de nacimiento
+club.squad.3.body: El OVR resume en un número el potencial innato de un Pokémon.\nOVR = suma de las seis estadísticas base ajustadas + INT × 50 + DET\n• Ejemplo: un Charmander (309 en total de base) con ajustes medios, INT 2 y DET 100 tiene 309 + 100 + 100 = 509.\n• Un punto de INT vale 50 de OVR; un punto de DET vale 1.\n• Esta fórmula (OVR sin crecimiento) no cuenta el crecimiento. El crecimiento es lo que tú has trabajado; el OVR sin crecimiento es con lo que nació.\n• El OVR que ves en pantalla incluye el crecimiento (estadísticas base × multiplicador). Sale en verde si el Pokémon tiene algún grado de crecimiento, y al pasar el ratón se ve el OVR sin crecimiento. El mercado busca y ordena con ese valor.\n• El OVR sin crecimiento sirve para los grados de los huevos y las valoraciones, aunque el valor de mercado depende de más cosas (tipos, movimientos, edad, etc.).
+club.squad.4.title: INT: la cabeza en combate (0-3)
+club.squad.4.body: El mánager no da órdenes durante el combate. Los Pokémon eligen sus propios movimientos, y la INT dice lo listos que son al hacerlo.\n• INT 0: usa cualquiera de sus movimientos al azar.\n• INT 1: usa el más potente. Si no puede afectar al rival, la mitad de las veces pierde el turno igualmente y la otra mitad recurre a un movimiento de estado o al siguiente Pokémon del orden.\n• INT 2: también tiene en cuenta los tipos y usa el que más daño hace.\n• INT 3: lee las estadísticas del rival, elige el movimiento que más rinde (también los de estado) y se cambia por alguien con mejor emparejamiento si está en desventaja. Puede saltarse el orden de salida por su cuenta y, cuando se debilita, entra el Pokémon con mejor emparejamiento contra el rival, no el siguiente. La táctica [Fijar el orden] evita las dos cosas. (Los Pokémon a disgusto en el club pueden cambiarse sin motivo, aunque el orden esté fijado).\nLa INT se decide al nacer. En cada evolución hay un 20 % de opciones de +1 y un 5 % de −1, y un Caramelo Sabiduría puede dar +1 una sola vez en la vida. Un Pokémon con el rasgo oculto [Grandes partidos] bajo se bloquea en las finales y pierde 1 de INT.
+club.squad.5.title: DET: el peso de cada golpe (0-150)
+club.squad.5.body: La DET (determinación) es un multiplicador que se aplica siempre al daño que hace un Pokémon. 100 equivale a los juegos originales.\n• DET 50 → daño ×0,67 / 90 → ×0,92 / 100 → ×1,00 / 120 → ×1,18 (un 18 % más) / 150 → ×1,50\n• Cada +50 multiplica el daño por 1,5 y cada −50 lo divide entre 1,5. Entre DET 0 y DET 150 hay más del triple de daño.\n• Al evolucionar se vuelve a sortear, como los demás ajustes. Los Pokémon nacidos de huevo suelen tener menos DET.\nEn los partidos, la DET efectiva cambia según las circunstancias:\n• Moral: de −3 (pésima) a +3 (excelente); jugar en casa suma un nivel de moral\n• Ritmo de competición: por debajo del 50 % tras un descanso largo, hasta −10\n• Rasgo oculto [Grandes partidos]: de −9 a +10, más o menos, en semifinales, finales y otros partidos importantes\nLa bonificación del capitán (+10 %) y la del especialista en tipos se suman aparte.
+club.squad.6.title: Tipos y movimientos
+club.squad.6.body: Los tipos y el grupo de cuatro movimientos funcionan igual que en los juegos originales. Los movimientos de un Pokémon se eligen al azar al nacer entre los que puede aprender su especie.
+club.detail.0.title: Grados de crecimiento: se mejora haciendo
+club.detail.0.rules015.body: La naturaleza (±10 %, como en los juegos originales) y la habilidad quedan fijas al nacer. Aquí el crecimiento depende de los grados.\nAtaque, At. Esp., Defensa, Def. Esp., PS y Velocidad tienen cada uno un grado de crecimiento (0-10). Cada grado sube Ataque y At. Esp. un {growAtk} % (×{growAtkMax} con grado 10) y Defensa, Def. Esp., PS y Velocidad un {growOther} % (×{growOtherMax} con grado 10). Los grados suben según lo que hace el Pokémon.\n• Acertar ataques físicos sube el Ataque; acertar ataques especiales sube el At. Esp. (el triple si deja KO)\n• Recibir golpes físicos sube la Defensa; recibir golpes especiales sube la Def. Esp.\n• Sobrevivir a los golpes sube los PS\n• Actuar antes que el rival sube la Velocidad (también si el rival no puede actuar y en el turno en que sale)\nSi la figura de un equipo que ha ganado su división cada temporada hasta llegar a 1.ª tiene más o menos Ataque 10 y Velocidad 8, ha crecido muy bien.
+club.detail.1.title: El porcentaje de evolución
+club.detail.1.body: Los Pokémon sin evolucionar suman evolución cada vez que juegan y evolucionan al llegar al 100 %. Sube según los turnos que pasan en el campo (hasta 15 por partido), y una victoria cuenta el doble que una derrota. Ejemplo: jugando 10 turnos en cada partido, Charmander pasa a Charmeleon tras 4 victorias (u 8 derrotas). La etapa siguiente va a la mitad de velocidad. Los que evolucionan con piedra (Eevee → Vaporeon, etc.) se paran en el 100 % y evolucionan cuando usas la piedra; mientras tanto no crecen, así que compra la piedra cuando la tienda renueve sus existencias (el día de la subasta) y úsala.\nCada evolución da un OVR nuevo, siempre mayor que el de antes. El resultado ya está decidido al nacer, y por eso un ojeador puede predecirlo. Al evolucionar hay un 20 % de opciones de ganar 1 de INT y un 5 % de perder 1; los grados de crecimiento se conservan.
+club.detail.2.title: Declive: el reloj de una carrera
+club.detail.2.body: Cuando un Pokémon llega a su última evolución empieza a contar el declive. Sube un {rate} % por partido jugado ({matches} partidos hasta el 100 %). Pasado el 100 %, los grados de crecimiento bajan poco a poco en cada partido. Los Pokémon en su última evolución también crecen más despacio. Dosificar sus partidos alarga su mejor época y, cuanto más declive tiene, menos vale en el mercado. Es importante saber cuándo vender.
+club.detail.3.title: Caramelo Sabiduría y evolución especial
+club.detail.3.body: El Caramelo Sabiduría sube 1 la INT. Cada Pokémon solo puede tomarlo una vez en la vida (evolucionar no lo reinicia), y los que ya tienen INT 3 no pueden. Un Pokémon que lleva un objeto de evolución especial, como una megapiedra, hace la evolución especial en cuanto sale al combate. El OVR de esa forma también se decide al nacer.
+club.detail.4.title: Seis rasgos ocultos
+club.detail.4.body: Cada Pokémon tiene seis rasgos ocultos que nunca se ven en números. Con la misma especie y el mismo OVR, esos rasgos pueden dar jugadores totalmente distintos.\n• Profesionalidad: ¿deja su malestar fuera del campo? (con qué lealtad empieza a portarse mal, cuánto le molesta ser titular demasiado a menudo, cuánta lealtad pierde si le niegas la Copa Next)\n• Lealtad: si es fiel por naturaleza; lo rápido que crece su lealtad al club y lo despacio que se pierde (éxito de las charlas, moderación al pedir)\n• Ambición: ¿quiere más dinero y un escenario mayor? (exige subidas de sueldo y traspasos, pide más al negociar)\n• Grandes partidos: ¿se crece en las finales o se bloquea?\n• Propensión a lesiones: ¿es de cristal?\n• Desgaste físico: ¿cuánto se cansa en un partido?\nSolo puedes deducirlos por las palabras de los informes del ojeador. Cuanto mejor sea su grado, más precisas serán; sin ojeador, los informes salen en blanco.
+evo.friendship.0.title: Para evolucionar hace falta confianza
+evo.friendship.0.body: Los Pokémon que en los juegos originales evolucionan por amistad (Golbat → Crobat, Chansey → Blissey, Riolu → Lucario, Eevee → Espeon, Umbreon o Sylveon, etc.) no evolucionan solo con llegar al 100 %. Su lealtad al club actual debe ser de 30 como mínimo (la franja «Leal» en la barra de lealtad al club de su ficha).\nSi es menor, esperan en el 100 %, igual que los de piedra, y mientras tanto los partidos no les hacen crecer. Evolucionan solos la primera mañana en que su lealtad llega a 30; no hay que pulsar nada más. Un ♥ rosa en la tabla de la plantilla señala a quien está esperando así.
+evo.friendship.1.title: Cómo subir la lealtad al club
+evo.friendship.1.body: • Subida de sueldo: renovar con más sueldo o aceptar que te pida una subida la aumenta mucho.\n• Charlas: si respondes a la causa real de su malestar, sube; y si cumples lo que prometiste (titularidades, descanso, permiso para irse), vuelve a subir. Romper una promesa cuesta mucho, y no volverá a subir hasta que la cumplas.\n• Ascensos y títulos: ascender o ganar la liga o una copa la sube al cerrar la temporada.\n• Crecimiento: sube un poco cuando mejoran sus grados y su OVR.\n• Satisfacción: cada semana a gusto con sus minutos y su sueldo suma un poco; las semanas a disgusto restan. Negarle lo que pide cuesta mucho.\nLo rápido que sube y baja depende de su rasgo Lealtad. Los recién fichados empiezan en 0.
+training.center.0.title: El Centro de entrenamiento
+training.center.0.body: A partir de la 3.ª División, tu club puede usar el Centro de entrenamiento. Cada temporada, hasta el cierre de la inscripción de plantillas (la última semana del mercado de pretemporada), puedes mandar toda la temporada a entre 1 y 4 Pokémon sin evolucionar (alumnos) y a un mentor en su última evolución. Elígelos en Club › Centro de entrenamiento; si alguno no se puede elegir, se indica el motivo.\n• Esa temporada no juegan liga, copa ni filial, no se pueden inscribir ni ir convocados a la Copa Next, y no se pueden vender ni rescindir hasta que acabe.\n• Los que terminan contrato esta temporada no pueden ir: renueva antes.\n• Cada Pokémon puede ser alumno o mentor una sola vez en la vida.
+training.center.1.title: Cuando acaba la temporada
+training.center.1.body: Al cerrar la temporada, todos los alumnos llegan al 100 % de evolución y evolucionan como siempre (las de piedra y amistad esperan lo suyo). Además ganan puntos de crecimiento iguales a la suma de grados del mentor ÷ 2, repartidos al azar entre sus estadísticas; los de una estadística que ya está en grado 10 pasan a otra.\nEl filial es donde crecen las formas finales; el Centro de entrenamiento, donde crecen los jóvenes en las divisiones altas. Los veteranos cerca del declive tienen un último trabajo como mentores, y es un motivo para mantener una plantilla amplia.
+club.tactics.0.title: ¿Qué decide el mánager?
+club.tactics.0.rules015.body: Los combates son de 6 contra 6, al mejor de tres sets (al mejor de {cupLateSets} desde las semifinales de copa). El mánager no elige los movimientos: los Pokémon combaten con su propia INT. Lo que decides tú son los seis convocados, el orden de salida y si fijas ese orden. Entre sets también puedes dar instrucciones, que solo entienden los Pokémon con INT 3.
+club.tactics.1.title: Ajustes entre sets
+club.tactics.1.body: Cuando empieza el partido ya no se pueden cambiar los seis convocados ni los objetos que llevan. Después de cada set puedes ajustar el orden de salida, fijarlo o no y dar instrucciones. Solo las entiende la INT 3, y además hacen falta movimientos, papeles y situaciones adecuados.\n• Cuando un Pokémon se debilita, entra el siguiente del orden.\n• Pero un Pokémon con INT 3 puede retirarse por su cuenta si las cosas van mal, sin mirar el orden; y cuando se debilita, entra quien tenga mejor emparejamiento contra el rival.\n• Fijar el orden: si está activado, tanto el cambio de un INT 3 como el relevo al debilitarse siguen el orden.\n• Eso sí, fijar el orden no evita los cambios sin sentido de un Pokémon a disgusto en el club.
+club.tactics.2.title: Pokémon a disgusto en el club
+club.tactics.2.body: Un Pokémon cuya lealtad al club es negativa lleva un icono [!] rojo y la etiqueta «A disgusto en el club». Cuanto mayor es su malestar, peor se porta en los partidos: cada turno puede cambiarse sin motivo (sin hacer caso del orden, aunque esté fijado) o usar un movimiento inútil, que no afecta o que apenas hace daño. Cuanto menor es su lealtad, más veces pasa. Los bocadillos y el registro lo marcan con «[A disgusto]».\nLos que tienen poca [Profesionalidad] empiezan en cuanto su lealtad es negativa; los muy profesionales lo dejan fuera del campo hasta que baja más.\nUn Pokémon a disgusto no quiere hablar de renovar y su valor de mercado baja un 20 %. Al convocarlo verás un aviso.
+club.tactics.3.title: Por qué baja la lealtad y cómo recuperarla
+club.tactics.3.body: Cada Pokémon tiene una lealtad distinta por cada club. Empieza en 0 al llegar, y la que tenía a los clubes que dejó se queda como estaba. Solo cuenta la del club actual para su forma de comportarse en los partidos.\nLa bajan:\n• Una satisfacción baja (cambia cada semana con los minutos, el sueldo y los resultados): cuanto más tiempo y más baja, más se pierde cada semana\n• Poner de titular demasiadas veces seguidas a un Pokémon con poca [Profesionalidad]: dale descanso de vez en cuando\n• Negar una subida de sueldo o un traspaso a un Pokémon con mucha [Ambición]\n• Negarle la convocatoria de la Copa Next: entre 50 y 90 puntos menos (escala de −100 a +100), más cuanto menor sea su [Profesionalidad]\nLa suben: las semanas a gusto, una subida de sueldo, un crecimiento claro (evolución o grados), los ascensos y los títulos.\nCharlas: una por semana con un Pokémon descontento (a disgusto en el club o poco satisfecho). Se ven las causas reales (minutos, sueldo, un traspaso negado, demasiadas titularidades, etc.) y eliges una respuesta: prometer titularidades, prometer descanso, subir el sueldo (ahora o la próxima temporada), dejarle marchar o pedirle paciencia. Una respuesta adecuada y creíble le calma; una equivocada baja su satisfacción. Cumple lo que prometes: si no, llega una carta, baja la lealtad y su malestar no se arregla hasta que lo cumplas de verdad (por ejemplo, con tantas titularidades como prometiste). Pedir paciencia funciona mejor cuanto mayor es su [Lealtad].\nEl rasgo oculto [Lealtad] marca lo rápido que cambia: con mucha, se encariña pronto con el club y se enfría despacio.
+club.staff.0.title: Siete puestos en el personal
+club.staff.0.body: El personal funciona por grado (D-S) y valor de efecto. D: 5-9 % … S: 25-30 %.\n• Físico: reduce el desgaste tras los partidos\n• Prevención de lesiones: reduce el riesgo de lesión (todas son de la familia de la enfermera Joy)\n• Especialista en tipos: aumenta el daño de los movimientos de su tipo\n• Economía: descuentos en traspasos, subastas y tienda\n• Táctica: muestra de antemano los primeros Pokémon que inscribió el rival (B: 1, A: 2, S: 3; no tiene que ver con el orden de salida)\n• Ojeador: predice cuánto mejorará un Pokémon al evolucionar y sus rasgos ocultos (solo el grado S predice la evolución especial)\n• Entrenador (desde 3.ª División): los Pokémon ganan un 15/30/50 % más de experiencia de crecimiento (B, A, S) y puede dar las ruedas de prensa por ti\nSolo puedes tener una persona por puesto. El especialista en tipos es uno por club, no uno por tipo, así que elige bien el tipo. Para mejorar un puesto, primero despide a quien lo ocupa (indemnización del 50 %) y luego contrata a otra persona.
+club.staff.1.title: Más personal cuanto más subes
+club.staff.1.rules015.body: El personal que puedes contratar depende de tu división: 1 en 6.ª, 2 en 5.ª, 3 en 4.ª, 5 en 3.ª, 6 en 2.ª y 7 en 1.ª. Desde 3.ª hay una plaza más, así que puedes cubrir los siete puestos, incluido el entrenador (desde 3.ª División). Los sueldos del personal son por temporada, así que quizá tengas que despedir a alguien si desciendes. Los clubes de la IA contratan en el mismo mercado: desde el día {staffDay} de cada mes del juego fichan a una persona de mayor grado al mes.
+club.finance.0.title: El dinero sale de la clasificación
+club.finance.0.body: Justo después de tu último partido de liga llegan los premios, las entradas y la televisión, según tu puesto final. El campeón de 6.ª División gana unos {champ6} G en una temporada; el de 1.ª, unos {champ1} G. Los gastos son los sueldos de los Pokémon y del personal (el de cada temporada se paga en 26 semanas), los traspasos y los objetos. Si tu saldo está en negativo más de {banWeeks} semanas, no podrás fichar, y a las {saleWeeks} semanas tendrás que vender jugadores. Si la deuda pasa de {dedStart} semanas, te quitan {dedPoints} puntos de la liga, y otra vez cada {dedEvery} semanas mientras siga.
+club.income.0.title: Ingresos del club
+club.income.0.rules015.body: El dinero del club llega así: ① liquidación de la liga, justo tras tu último partido: premios, televisión (desde 4.ª División) y entradas ② cierre de temporada: productos ③ premios de copa (justo al caer eliminado o ganar, en casa o fuera) ④ taquilla de los partidos de copa y derbis en casa (justo después del partido) ⑤ patrocinadores (desde 6.ª División): firma en la reunión de final de temporada y cobra el {spUpfront} % al momento; el resto, en la siguiente reunión si cumpliste el objetivo (si no, pagas el {spPenalty} % como penalización) ⑥ premios de la Liga Juvenil y del Concurso de Daño Máximo ⑦ venta de Pokémon y objetos. Los partidos normales de liga no dan dinero ese día, y los sueldos se pagan cada semana. Más detalles en Club › Cuentas.
+transfer.0.title: Solo hay traspasos con el mercado abierto
+transfer.0.body: Solo puedes fichar Pokémon de otros clubes en el mercado de pretemporada (semanas 1 a 3) y en el de mitad de temporada (semanas 13 y 14). Tu primera temporada empieza en la última semana del de pretemporada (semana 3), así que puedes comprar y vender una semana antes de que arranque la liga. El siguiente se abre en la semana 13. A los agentes libres y al personal puedes ficharlos en cualquier momento.
+transfer.1.title: Puja → condiciones → llegada
+transfer.1.body: La primera oferta suele abrir un plazo de pujas de {bidDays} días. Pueden pujar otros clubes, así que mira el plazo y las condiciones en [Pujas activas]. El último día del mercado puede cerrarse antes.\nSi te superan, abre la carta pendiente del buzón y elige si mejoras o te retiras. Los agentes libres no comparan traspasos, sino condiciones como el sueldo y la prima de fichaje: mira los requisitos que se muestran.\nUna vez acordado el traspaso, pacta con el Pokémon el sueldo, la duración y la prima. Si dice que no, puede tocarle el turno a otro club.\nCuando todo está acordado, el trato se cierra y toca esperar hasta la fecha de llegada. En esa espera no pueden entrar nuevos rivales (un trato que ya estuviera en marcha en una partida antigua puede acabar con el sistema anterior). El dinero comprometido y el hueco en la plantilla quedan reservados. Cuando llegue, revisa la inscripción en el primer equipo o el filial y la convocatoria.
+transfer.2.title: El valor no es solo el OVR
+transfer.2.rules015.body: El valor de mercado se calcula con la fuerza real en combate. Cuenta el ataque, el aguante y la velocidad con los grados de crecimiento, si sus movimientos encajan con su mejor lado (físico o especial), su habilidad, lo bueno que es su tipo (Acero y Hada, arriba) y las defensas de los tipos dobles, la INT, la DET y el declive. Por eso algunos Pokémon con más OVR son mucho más baratos. Encontrarlos es lo divertido de ojear.
+transfer.3.title: Búsqueda con filtros
+transfer.3.body: Cada uno de los 8 valores (PS, Ataque, Defensa, At. Esp., Def. Esp., Velocidad, INT y DET), además del OVR, el valor y el declive, se puede filtrar por «como máximo» (casilla izquierda) y «como mínimo» (casilla derecha); rellena las dos para un intervalo. Si escribes parte de un nombre, se completa solo («Char» → Charmander, Charizard), y también puedes filtrar por etapa evolutiva, tipo, rareza, fin de contrato y «a disgusto en el club». Marca [Mostrar Pokémon que no están en venta] para ver también los de otros clubes que no están en el mercado (señalados como No en venta, con la liga de su club, incluso con el mercado cerrado); con el mercado abierto puedes hacer una oferta directa al club (pedirá más).
+transfer.4.title: Jugadores con sentimientos
+transfer.4.body: Los Pokémon son jugadores con contrato. Su satisfacción cambia con el sueldo, los minutos y los resultados. Los que tienen mucha [Ambición] pueden exigir una subida a mitad de temporada, o un traspaso si llega una oferta mejor, y piden más al negociar. Si te niegas, su lealtad al club baja mucho; cuando es negativa, están a disgusto en el club y pueden portarse mal en los partidos. Los rasgos ocultos no se ven en números, solo en las palabras de los informes del ojeador. Lee el informe antes de fichar.
+transfer.5.title: Noticias de fichajes
+transfer.5.body: Con el mercado abierto, los demás clubes compran y venden de verdad cada día, y también fichan agentes libres. Un Pokémon en venta desaparece cuando alguien lo ficha, y aparecen otros cuando un club pone en venta a uno que le sobra, que se hace mayor o que está a disgusto. La pestaña [Noticias de fichajes] dice quién se ha ido adónde y por cuánto, empezando por lo más reciente (en negrita, los grandes fichajes).
+transfer.alerts.0.title: Avisos de venta
+transfer.alerts.0.body: No hace falta buscar cada día al Pokémon que quieres. Escribe el nombre de la especie y, si quieres, un OVR mínimo, y pulsa [Añadir aviso]. Cuando otro club ponga en venta esa especie o quede como agente libre, te llegará una carta al buzón y saldrá un número rojo en el menú [Fichajes].\nLos que ya se pueden fichar están en la tabla «Disponible ahora», a la derecha: pulsa un nombre para abrir su ficha y hacer una oferta o ficharlo directamente. También puedes elegir un Pokémon en los resultados y pulsar [Avisarme]. Puedes tener hasta 20 avisos.
+shop.0.title: Tienda
+shop.0.rules015.body: Los objetos, las bayas y las megapiedras funcionan igual que en los juegos originales. Hay un precio por grado: bayas (B), 5000 G; objetos de combate (A), 10 000 G; objetos de evolución especial (S), 20 000 G (megapiedras, 30 000 G). La tienda renueva existencias cada día de subasta (el día 1 de cada mes del juego), con 5 objetos S cada vez. Si uno de tus Pokémon en su última evolución puede aprender un movimiento exclusivo que no tiene (solo lo aprende su línea evolutiva), cada vez se añade aparte su disco de movimiento ({sigPrice} G).\nLo que ya no necesites se puede vender a mitad de precio en Club › Inventario (menos lo que lleve puesto un Pokémon).
+shop.1.title: Equipamiento del club: recursos especiales
+shop.1.body: El Orbe Teracristal, la Pulsera Z y la Maximuñequera de la fila de arriba son equipamiento del club. Uno de cada por club: se compra una vez y vale para todos los partidos.\nComprarlos no activa nada: tienes que activar el recurso en cada Pokémon, en [Recurso especial de combate] de su ficha (empieza desactivado; en los movimientos Z, lo que lo activa es equipar un cristal Z). Se usa uno por set para todo el equipo: al empezar cada set solo cuenta uno de los activados entre los convocados, por este orden: Gigamax > Teracristalización > movimiento Z. En una convocatoria solo un Pokémon puede tener activado cada recurso.
+shop.2.title: Huevos: la cantera del club
+shop.2.body: En este mundo no hay ciudad deportiva para jóvenes: hay huevos. De ellos nacen Pokémon en su primera etapa (Charmander, Pichu, etc.).\n• Huevo básico, 500 G: sin límite de calidad\n• Huevo estándar, 2000 G: entre el 25 % mejor de su especie\n• Huevo prémium, 7000 G: entre el 5 % mejor, así que siempre sale un ejemplar excelente\nDe cualquier huevo puede salir cualquier especie de primera etapa, aunque las líneas de tres etapas (Charmander, etc.) salen menos.\nLos Pokémon nacidos de huevo suelen tener mucha INT, pero a menudo poca DET.
+shop.3.title: Caramelo Sabiduría
+shop.3.body: 50 000 G. Sube 1 la INT. Una sola vez en la vida de cada Pokémon. El valor de mercado sube solo 25 000 G.
+auction.0.title: Subastas mensuales
+auction.0.body: El día 1 de cada mes salen a subasta 6 bayas, 4 objetos de combate, 2 objetos de evolución especial y 2 discos de movimiento (a veces, un caramelo). Esto vale para las subastas que se abran a partir de ahora; una ya abierta mantiene sus cantidades, que se ven en el título de la pantalla. Está abierta 7 días y puedes pujar cualquiera de ellos; la fecha de cierre sale en la pantalla. La puja empieza al 20 % del precio de catálogo (los discos, al 50 %) y ningún lote pasa del 120 %. En cada ronda eliges [Subir la puja] o [Mirar], y el lote se vende cuando nadie sube durante dos rondas seguidas.
+auction.1.title: Los rivales dudan
+auction.1.body: Los demás clubes dudan más cuanto más se acercan a su límite secreto. Si aguantas hasta el final, te llevarás los lotes por un 70 % del precio de catálogo de media. De vez en cuando aparece un coleccionista que dispara el precio.
+auction.2.title: Los objetos especiales buscan dueño
+auction.2.body: Si tienes Pokémon que pueden hacer una evolución especial, sus objetos aparecen más a menudo en la tienda y en la subasta. Con tres de esos Pokémon, seguro que sale al menos uno en un año (2 temporadas).
+schedule.0.title: Calendario e información previa
+schedule.0.body: Los partidos de liga son en fin de semana; los de copa, entre semana; y los de la liga de filiales, al día siguiente de los de liga. En la pantalla previa puedes ver parte de los convocados del rival que ha descubierto tu personal de táctica: solo los que inscribió primero, sin relación con el orden de salida. Mientras lo ves, puedes cambiar la velocidad (1×, 2×, 4× y 8×) y saltar turnos, sets o el partido entero; saltar no cambia el resultado.
+schedule.1.title: Físico: jugar cansa
+schedule.1.body: El físico (0-100 %) baja cada vez que un Pokémon juega y se recupera 12 puntos al día. Cuanto más tiempo está en el campo, más baja.\n• Con poco físico bajan todas las estadísticas menos los PS: hasta un 30 % si está a 0.\n• Jugar dos partidos en 48 horas hace empezar el segundo con 10 puntos menos. También les pasa a los inscritos en el primer equipo y el filial a la vez.\n• Por debajo del 80 %, el riesgo de lesión sube mucho.\n• Los que tienen alto el rasgo oculto [Desgaste físico] se cansan mucho más en el mismo partido (hasta 1,5 veces lo normal; con él bajo, casi la mitad).\n• El personal de físico reduce el desgaste.\nSi juegan siempre los mismos, acabarán cayendo. Hay que rotar.
+schedule.2.title: Las lesiones se comprueban en cada set
+schedule.2.body: Al acabar cada set se comprueba si se ha lesionado cada Pokémon que ha salido.\n• Si se ha debilitado en ese set, la probabilidad es 1,5×\n• Por debajo del 80 % de físico, cuanto más bajo, más probable (unas 2,6× si está a 0)\n• Los de cristal, con mucha [Propensión a lesiones], llegan a 1,6× lo normal; los resistentes, la mitad o menos\n• El personal de prevención de lesiones la reduce\nGrados de lesión:\n• Leve (70 %): 3-7 días de baja, físico limitado al 90 % durante 7 días al volver\n• Grave (25 %): 14-30 días de baja, limitado al 80 % durante 14 días\n• Larga (5 %): 60-120 días de baja, limitado al 70 % durante 30 días\nSi un Pokémon se lesiona mucho, mira su informe del ojeador.
+match.0.title: Ver el partido
+match.0.body: Los combates siguen las reglas originales por turnos. Puedes cambiar la velocidad (1×, 2×, 4× y 8×) y saltar un turno, un set o el partido entero. Con el modo de mejores momentos solo ves lo importante: debilitados, golpes críticos, evoluciones especiales, decisiones de INT, desplantes, etc. Saltar da exactamente el mismo resultado.
+match.1.title: Lee los bocadillos
+match.1.body: El bocadillo sobre la cabeza de un Pokémon es su decisión de INT. Si uno con INT 3 «ha leído el Terremoto del rival y se ha cambiado», eso es lo que vale ese Pokémon. Si uno con INT 1 no deja de lanzar ataques Normales a un Fantasma... quizá toque pensar en un caramelo. Los bocadillos duran poco; la explicación completa se queda en los comentarios de la derecha.
+league.0.title: De 6.ª a 1.ª División
+league.0.body: La liga va de 6.ª a 1.ª División, con 10 equipos en cada una y 18 partidos por equipo. Cada temporada suben los dos primeros y bajan el 9.º y el 10.º. En cada nivel hay además una liga de filiales.
+league.1.title: Pokémon legendarios y singulares
+league.1.rules015.body: Los Pokémon legendarios y singulares comparten grado: L. Los L se pueden inscribir y jugar en cualquier división, y cualquier club puede comprarlos. Un club puede tener hasta {lOwn} L, y en una convocatoria caben hasta {lEntry} (entre legendarios y singulares). Solo hay uno de cada especie en el mundo, así que casi nunca salen al mercado y allí cuestan una fortuna. En una partida nueva, cada club de la IA de 1.ª y cada club de Paldea empieza con un legendario y un singular; los demás van llegando de uno en uno mediante agentes a lo largo de {lSeasons} temporadas, a clubes ricos de arriba o como agentes libres. Un L con movimiento exclusivo lo sabe desde que nace, y puedes sustituirlo al enseñarle otro compatible con un disco de movimiento. La primera vez que asciendes a 1.ª División, {lShare} L sin club se ofrecen a la vez (eliges uno): sin traspaso, solo el sueldo y una prima modesta. Esta oferta llega una sola vez por carrera.
+league.2.title: Las copas
+league.2.rules015.body: Copa Rojo: eliminatoria a partido único para los 60 equipos. Copa Oak: eliminatoria a partido único para los 40 equipos de 1.ª a 4.ª División. Copa Ketchum: una sola final, justo después de cerrar el mercado y antes de que arranque la liga (miércoles de la semana 4), entre el campeón de 1.ª y el ganador de la Copa Rojo. Desde las semifinales (incluida la final de la Copa Ketchum), los partidos de copa son al mejor de {cupLateSets} sets. Si un equipo de abajo recibe en casa a uno fuerte, puede ganar mucho con las entradas.
+league.3.title: La Copa Next, cada 4 temporadas
+league.3.body: Nueve selecciones, una por cada generación de la 1.ª a la 9.ª, juegan una fase de grupos y una eliminatoria. Van convocados los 15 mejores Pokémon de cada generación, sean del club que sean. Los convocados también suman declive y pueden lesionarse. Puedes negarte, pero un Pokémon al que le quitas ese escenario pierde entre 50 y 90 puntos de lealtad al club (escala de −100 a +100), más si tiene poca [Profesionalidad].
+career.0.title: Carrera
+career.0.body: Aquí se guardan tu carrera, tus títulos y la historia del club. Los tutoriales se activan o desactivan en [Ajustes], y con la opción de reiniciar los ya vistos puedes volver a leerlos.
+gimmick.teraOrb.0.title: Has comprado un Orbe Teracristal
+gimmick.teraOrb.0.body: Cuando un Pokémon se teracristaliza, su tipo pasa a ser su teratipo y sus ataques de ese tipo son más fuertes. El teratipo se decide al nacer y sale en su ficha.\nLa teracristalización no se activa sola. Abre la ficha del Pokémon que quieras y actívala en [Recurso especial de combate]. Su INT decide cuándo usarla.
+gimmick.teraOrb.1.title: Un recurso por set
+gimmick.teraOrb.1.body: Se usa un recurso especial por set para todo el equipo. Al empezar cada set solo cuenta uno de los activados entre los convocados: Gigamax > Teracristalización > movimiento Z. Si hay un convocado con Gigamax activado, nadie se teracristaliza en ese set.\nEn una convocatoria solo un Pokémon puede tener activado cada recurso (con dos, no se puede registrar). Cada Pokémon, un recurso: con Gigamax o Teracristalización activados no puede llevar un cristal Z ni una megapiedra, y si lleva su megapiedra o un cristal Z no puede activar ninguno de los dos.
+gimmick.zRing.0.title: Has comprado una Pulsera Z
+gimmick.zRing.0.body: Con una Pulsera Z, un Pokémon que lleva un cristal Z puede usar un movimiento Z. Un movimiento del tipo del cristal (o, si el cristal es exclusivo, uno concreto de una especie concreta) se convierte en un potente movimiento Z. Se usa uno por set para todo el equipo.\nLo que lo activa es equipar el cristal Z: ponlo en el hueco de objeto de la ficha del Pokémon. Los cristales Z salen en la tienda, entre los objetos de combate (cambian cada mes), y en la subasta mensual.
+gimmick.zRing.1.title: Un recurso por set
+gimmick.zRing.1.body: Se usa un recurso especial por set para todo el equipo. Al empezar cada set solo cuenta uno de los activados entre los convocados: Gigamax > Teracristalización > movimiento Z. Si hay un convocado con Gigamax o Teracristalización activados, en ese set no se usa ningún movimiento Z.\nEn una convocatoria solo un Pokémon puede tener activado cada recurso (con dos, no se puede registrar). Cada Pokémon, un recurso: con Gigamax o Teracristalización activados no puede llevar un cristal Z ni una megapiedra, y si lleva su megapiedra o un cristal Z no puede activar ninguno de los dos.
+gimmick.dynamaxBand.0.title: Has comprado una Maximuñequera
+gimmick.dynamaxBand.0.rules015.body: Con una Maximuñequera, un Pokémon con el Factor Gigamax se gigamaxiza en cuanto sale. Durante {dmaxTurns} turnos suben sus PS (×{gmaxMin}-{gmaxMax}, fijado al nacer; mira la pestaña [Evolución temporal] de su ficha) y sus movimientos pasan a ser movimientos Gigamax. El factor se decide al nacer y no cambia nunca: busca la etiqueta [Factor Gigamax] en su ficha y la marca G en las listas. Los que no lo tienen no se gigamaxizan.\nEl Gigamax no se activa solo. Abre la ficha del Pokémon que quieras y actívalo en [Recurso especial de combate].
+gimmick.dynamaxBand.1.title: Un recurso por set
+gimmick.dynamaxBand.1.body: Se usa un recurso especial por set para todo el equipo. Al empezar cada set solo cuenta uno de los activados entre los convocados: Gigamax > Teracristalización > movimiento Z. Si hay un convocado con Gigamax activado, ese es el único recurso del set; si no llega a salir, en ese set no se usa ninguno.\nEn una convocatoria solo un Pokémon puede tener activado cada recurso (con dos, no se puede registrar). Cada Pokémon, un recurso: con Gigamax o Teracristalización activados no puede llevar un cristal Z ni una megapiedra, y si lleva su megapiedra o un cristal Z no puede activar ninguno de los dos.
+item.memoryCandy.0.title: Has comprado un Caramelo Recuerdo
+item.memoryCandy.0.body: El Caramelo Recuerdo solo se vende en la tienda de las partidas en dificultad Imposible. Solo se le puede dar a un Pokémon renegado (la etiqueta morada [Renegado] junto a su nombre).\nAl comerlo, su lealtad al club salta al máximo ({loyaltyMax}), deja de ser renegado y su etiqueta pasa a ser [Recuperado], en dorado. Desde entonces sigue las mismas reglas que los demás.\nPara dárselo, abre la ficha de un renegado de tu club y pulsa [Caramelo Recuerdo] en la fila del objeto. Un renegado te odia cuando llega, así que su lealtad empieza en {turnedJoin} y sube muy despacio mientras lo siga siendo.
+
+# Entrega de trofeos. {manager} = mánager del equipo campeón.
+[nombres.ceremonia]
+league1.presenter: Cintia
+league1.lines.0: Enhorabuena por ganar la 1.ª División, {manager}.
+league1.lines.1: Todo el tiempo que has pasado con tus Pokémon brilla hoy más que nunca.
+league2.presenter: Lionel
+league2.lines.0: ¡{manager}, enhorabuena por el título de 2.ª División!
+league2.lines.1: ¡Y ahora, todos juntos, a disfrutar como campeones!
+league3.presenter: Máximo
+league3.lines.0: Enhorabuena por ganar la 3.ª División, {manager}.
+league3.lines.1: Este trofeo brilla tanto como la mejor piedra de mi colección.
+league4.presenter: Lance
+league4.lines.0: ¡{manager}, enhorabuena por ganar la 4.ª División!
+league4.lines.1: Ha sido una temporada sin miedo, como un dragón. ¡Te espero ahí arriba!
+league5.presenter: Dianta
+league5.lines.0: Enhorabuena por ganar la 5.ª División, {manager}.
+league5.lines.1: Hoy, la estrella de este escenario eres tú.
+league6.presenter: Mirto
+league6.lines.0: ¡Ja, ja! ¡{manager}, enhorabuena por el título de 6.ª División!
+league6.lines.1: ¡Qué equipo con tanto empuje! ¡Y ahora, a por un escenario mayor!
+red.presenter: Rojo
+red.lines.1: (Rojo asiente en silencio y entrega el trofeo).
+oak.presenter: Profesor Oak
+oak.lines.0: ¡Vaya, {manager}! ¡Enhorabuena por ganar la Copa Oak!
+oak.lines.1: Un resultado maravilloso, hecho entre personas y Pokémon.
+ketchum.presenter: Ash
+ketchum.lines.0: ¡{manager}, enhorabuena por ganar la Copa Ketchum!
+ketchum.lines.1: La próxima vez combate conmigo, ¿vale? ¿Verdad, Pikachu?
+type.lines.0: ¿Pika-pika-pi? ({manager}, ¡enhorabuena por la victoria!)
+type.lines.1: ¡Pika, Pikachu! (¡Qué ganas de la próxima Copa Next!)
+masters.lines.0: {manager}. Tus Pokémon han demostrado lo que valen.
+masters.lines.1: La Copa Masters es vuestra. Decidid vosotros para qué usáis esta fuerza.
+
+# Guía para empezar. Clave: capítulo.parte; plays = ejemplos; terms = palabras clave.
+[nombres.guia]
+chapters.0.title: 1. Tu primer día al mando
+chapters.0.goal: De momento, solo prepara tu primer partido.
+chapters.0.steps.0: Llevas el club: fichas Pokémon, haces las convocatorias y gestionas los contratos. En los combates, la IA de cada Pokémon elige los movimientos.
+chapters.0.steps.1: Repasa tus Pokémon en la gestión del club y mira la convocatoria y quién sale primero en Táctica. Ya tienes plantilla, así que no hay prisa por comprar.
+chapters.0.steps.2: Abre las cartas del buzón marcadas como pendientes de decidir y respóndelas. Si no, la fecha puede quedarse parada.
+chapters.0.steps.3: Pulsa [Continuar], arriba a la derecha, para avanzar. En una liga compartida, el día pasa cuando todos han pulsado. Si toca partido, revisa la convocatoria y elige si quieres verlo o solo saber el resultado.
+chapters.0.steps.4: En una liga compartida, la partida la guarda el servidor: no tienes que guardar nada.
+chapters.0.why: Mejora tus resultados en la liga y busca el ascenso. La 1.ª División es la más alta y la 6.ª, la más baja. No hace falta dominar todas las tiendas ni la estrategia avanzada el primer día.
+chapters.0.pitfalls.0: El tiempo real que pasas mirando una pantalla no hace avanzar la fecha del juego.
+chapters.0.pitfalls.1: Ver el partido no te deja elegir los movimientos. Verlo o pedir solo el resultado usa el mismo cálculo.
+chapters.0.plays.0.title: ¿Quién debería salir primero en mi primer partido?
+chapters.0.plays.0.body: Prueba la selección automática con la plantilla inicial. El primer puesto es quien sale. Fíjate en qué movimientos usa y cuánto aguanta en el campo: ahí tienes algo que cambiar entre sets.
+chapters.1.title: 2. Tener, inscribir y convocar
+chapters.1.goal: Pon a tus Pokémon en la convocatoria de verdad.
+chapters.1.steps.0: En la lista de toda la plantilla están los Pokémon del club. En la de no inscritos, los que tienes pero no has inscrito para jugar.
+chapters.1.steps.1: Inscribe en la lista del primer equipo a quienes jueguen liga y copas, y en la del filial a los de la liga de filiales. Un Pokémon puede estar en las dos. Mira los límites y los avisos y guarda los cambios.
+chapters.1.steps.2: Inscribir decide quién puede jugar; la convocatoria, quién juega este partido. En los partidos normales van {entrySize} Pokémon y el primero es quien sale. En otras competiciones, como la copa de dobles, sigue el límite que se indique.
+chapters.1.steps.3: Si quien sale primero tiene mal emparejamiento, pon a otro delante. Puedes empezar con el relleno automático y cambiar los puestos de uno en uno.
+chapters.1.steps.4: Si no encuentras a un recién fichado, mira su fecha de llegada, su inscripción y si está lesionado. Hasta que llega no puede jugar.
+chapters.1.why: Un Pokémon inscrito en los dos equipos juega más partidos, pero gasta antes el físico y llega antes al declive. Decide a quién haces crecer y a quién das descanso.
+chapters.1.pitfalls.0: Comprar un Pokémon no lo mete solo en la convocatoria.
+chapters.1.pitfalls.1: Los cambios sin guardar pueden no coincidir con la inscripción real. Haz caso a los botones de guardar y confirmar.
+chapters.1.plays.0.title: ¿Pongo al mismo Pokémon en los dos equipos?
+chapters.1.plays.0.body: Mira el físico de quien quieras para el próximo partido del primer equipo. Jugar también con el filial cansa más. Deja ese puesto a alguien que necesite minutos.
+chapters.2.title: 3. Entender las estadísticas y los movimientos
+chapters.2.goal: Antes de comparar el OVR, mira qué ataques se le dan bien.
+chapters.2.steps.0: En la pantalla de la plantilla inicial no cuentan los marcados para irse. Puedes empezar con la selección que viene hecha. Mira los movimientos, la INT y que haya papeles distintos, en vez de juntar un solo tipo.
+chapters.2.steps.1: Pulsa el nombre de un Pokémon para abrir su ficha. Los PS son el daño que aguanta. La Defensa protege de los ataques físicos; la Def. Esp., de los especiales.
+chapters.2.steps.2: Los movimientos físicos usan sobre todo el Ataque, y los especiales, el At. Esp. Un Pokémon con mucho Ataque y solo movimientos especiales puede estar desaprovechado. Los de estado buscan curar, causar problemas de estado o cambiar características en vez de hacer daño.
+chapters.2.steps.3: La Velocidad decide quién actúa antes, salvo con movimientos de prioridad, habilidades y otros efectos.
+chapters.2.steps.4: El OVR resume las estadísticas de un Pokémon. No ordena quién gana ni cuánto vale si cambian el reparto, los movimientos o las habilidades. Mira si está activado el OVR con crecimiento.
+chapters.2.steps.5: La INT es lo bien que decide la IA. La DET afecta al daño. Mira juntos los movimientos y la INT para entender lo que elige.
+chapters.2.why: Dos ejemplares de la misma especie pueden tener estadísticas y crecimiento distintos. Mira los movimientos y puntos fuertes de ese Pokémon en vez de comprar una especie solo por su fama.
+chapters.2.pitfalls.0: El tipo del movimiento y que sea físico o especial son cosas distintas. Un mismo tipo tiene de los dos.
+chapters.2.pitfalls.1: Cuentan la Potencia, la Precisión y los efectos. El de más Potencia no siempre es el mejor.
+chapters.2.plays.0.title: ¿Por qué mi Pokémon con mucho Ataque pega flojo?
+chapters.2.plays.0.body: Mira la clase del movimiento. Los físicos usan el Ataque y los especiales, el At. Esp. Entre movimientos de Potencia parecida, busca buen emparejamiento de tipos y buena Precisión.
+chapters.3.title: 4. Tu primer combate y los tipos
+chapters.3.goal: Empieza por mirar si quien sale primero y sus movimientos encajan con el rival.
+chapters.3.steps.0: Antes del partido, pulsa los rivales descubiertos para ver sus tipos y su ficha. En los partidos normales van {entrySize} Pokémon; en otras competiciones, sigue el límite que se indique.
+chapters.3.steps.1: Se compara el tipo del ataque con los tipos de quien lo recibe. Por ejemplo, el Agua es fuerte contra el Fuego. Muy eficaz suele ser el doble de daño; poco eficaz, la mitad; e inmune, nada. Los tipos dobles, las habilidades y los objetos pueden cambiarlo.
+chapters.3.steps.2: Un ataque del mismo tipo que quien lo usa suele hacer más daño. Se llama STAB. Combinar ataques con STAB y otros que cubran más debilidades te da más opciones.
+chapters.3.steps.3: Mira el partido para leer los bocadillos y los comentarios. La IA elige los movimientos. Con más INT decide mejor, pero eso no asegura ganar ni que se cambie.
+chapters.3.steps.4: Entre sets, cambia el orden de salida si no ha ido bien. Solo los Pokémon con INT 3 entienden las instrucciones del mánager, y aun así hacen falta movimientos, papeles y situaciones adecuados. Empieza con un objetivo claro.
+chapters.3.why: Un partido tiene varios sets. Perder uno no es perder el partido. La competición indica cuántos hay que ganar. Pedir solo el resultado usa el mismo cálculo.
+chapters.3.pitfalls.0: No deduzcas si un movimiento es físico o especial por el tipo del Pokémon.
+chapters.3.pitfalls.1: Al cambiar puedes recibir daño de las trampas o perder las mejoras de características. Que se pueda cambiar no significa que convenga.
+chapters.3.plays.0.title: ¿A quién saco primero después de perder?
+chapters.3.plays.0.body: ¿Los ataques de quien salió primero hacían poco daño? Si usaba Fuego contra un rival de Agua, piensa en alguien con ataques Eléctricos o de Planta. Si el rival tiene dos tipos, mira el emparejamiento real.
+chapters.3.plays.1.title: ¿Mantengo la convocatoria si gano?
+chapters.3.plays.1.body: Mira el físico y, si lo conoces, quién sale primero en el próximo rival. Si todo está bien, repite. Si alguien está cansado, empieza por cambiar solo ese puesto.
+chapters.4.title: 5. Que no falte el dinero
+chapters.4.goal: Mira los sueldos que vienen antes que los precios.
+chapters.4.steps.0: Abre las cuentas en la gestión del club para ver el saldo, los sueldos y los gastos que vienen. Si te lo gastas todo en la tienda, quizá no puedas pagar los sueldos.
+chapters.4.steps.1: Un fichaje puede costar traspaso, prima de fichaje y sueldo. Agente libre significa que no hay traspaso, no que todo sea gratis.
+chapters.4.steps.2: El personal también tiene sueldo y un máximo de plazas. Empieza por ver qué hace el puesto que necesitas. No hace falta comprar un grado caro solo porque aparezca.
+chapters.4.steps.3: Lee las condiciones de los patrocinadores y elige un contrato que puedas cumplir. Cobrar el adelanto no es lo mismo que cumplir las condiciones de la temporada.
+chapters.4.steps.4: Empieza por mejorar uno o dos puntos débiles y haz crecer al resto jugando. Lo que no vayas a usar pronto puede esperar.
+chapters.4.why: Parte de los ingresos llega de golpe, pero los gastos no paran. Ten en cuenta el saldo y lo que debes para no meterte en líos.
+chapters.4.pitfalls.0: El valor de mercado no es dinero en el banco ni un precio de venta asegurado.
+chapters.4.pitfalls.1: El dinero comprometido en traspasos y contratos ya pactados no se puede gastar otra vez.
+chapters.4.plays.0.title: ¿Cuánto puedo ofrecer?
+chapters.4.plays.0.body: Mira los sueldos que hay que pagar hasta el próximo ingreso. Cuenta esos sueldos, más el sueldo y la prima del nuevo, antes de decidir el traspaso.
+chapters.5.title: 6. Fichar, pujar y vender
+chapters.5.goal: Distingue entre oferta, acuerdo cerrado y llegada.
+chapters.5.steps.0: Negocia por Pokémon de otros clubes con el mercado abierto, o busca entre los agentes libres. Mira primero el precio y las condiciones del contrato.
+chapters.5.steps.1: Una oferta puede abrir un plazo de pujas. Mira el plazo y tus condiciones en [Pujas activas]. Hacer una oferta no asegura el fichaje.
+chapters.5.steps.2: Si te superan, abre la carta pendiente del buzón, compara lo que piden con tu presupuesto y mejora o retírate. Además del dinero, importa lo que prefiere el Pokémon.
+chapters.5.steps.3: Cuando acuerdes el traspaso, pacta las condiciones con el Pokémon. Con el contrato cerrado, mira la fecha de llegada; cuando llegue, inscríbelo y convócalo.
+chapters.5.steps.4: Para vender, abre la ficha de tu Pokémon y ponlo en venta. El precio sugerido es una foto de la demanda actual. Aunque llegue una oferta, aún puede faltar tu decisión, el contrato y el traslado.
+chapters.5.why: La puja, la negociación y la espera son fases distintas. Saber en cuál estás explica por qué desaparece alguien en venta o por qué un fichaje aún no puede jugar.
+chapters.5.pitfalls.0: Ni el precio sugerido ni el valor de mercado aseguran una venta. La demanda de la IA, los presupuestos y otros fichajes pueden cambiarlo todo.
+chapters.5.pitfalls.1: En las pujas nuevas, un contrato cerrado no se reabre por rivales nuevos durante la espera. Un trato en marcha en una partida antigua puede acabar con el sistema anterior.
+chapters.5.plays.0.title: ¿A quién ficho primero?
+chapters.5.plays.0.body: Si el mismo tipo de ataque debilita a varios de los tuyos, busca a alguien que lo resista. A precios parecidos, compara también los movimientos. Un solo fichaje puede tapar una debilidad y traer un tipo de ataque que te falta.
+chapters.6.title: 7. Crecer, descansar y el personal
+chapters.6.goal: Haz crecer a los más flojos y da descanso a los cansados.
+chapters.6.steps.0: No hay niveles como en los juegos originales. Lo que hace cada Pokémon en combate da experiencia a cada estadística. Da oportunidades a quienes están creciendo.
+chapters.6.steps.1: Mira la evolución de los que aún no han evolucionado. Algunos necesitan además una piedra o amistad. El mensaje de espera dice qué falta.
+chapters.6.steps.2: Da descanso a quien tenga poco físico o esté lesionado. Los que están en su última evolución tienen además declive, así que tu mejor Pokémon no tiene por qué jugarlo todo.
+chapters.6.steps.3: Si un jugador está descontento, mira la causa en las charlas de su ficha. Jugar poco y jugar demasiado son problemas distintos. Promete solo lo que puedas cumplir.
+chapters.6.steps.4: El ojeador ayuda a valorar la evolución y el carácter. El personal de táctica, a descubrir al rival. Compara lo que hace cada puesto y su sueldo con lo que necesitas ahora.
+chapters.6.why: Ten en cuenta el potencial, el crecimiento, el físico y lo que queda de carrera, además del OVR de hoy. Perder un partido no significa que el plan haya fallado.
+chapters.6.pitfalls.0: Mira antes las condiciones de los objetos y del Centro de entrenamiento. No todos los Pokémon pueden recibir todas las mejoras una y otra vez.
+chapters.6.pitfalls.1: No hacer caso del malestar o prometer lo que no puedes cumplir empeora las cosas.
+chapters.6.plays.0.title: ¿Mi promesa debería jugarlo todo?
+chapters.6.plays.0.body: Dale minutos y mira su físico después del partido. Si está cansado, deja el siguiente a otro y recupéralo cuando haya descansado.
+chapters.7.title: 8. Cuando parece que no avanza
+chapters.7.goal: Mira esto por orden antes de cambiar todos los ajustes.
+chapters.7.steps.0: Si [Continuar] dice que hay decisiones pendientes, responde a las cartas del buzón marcadas así. Marcarla como leída no basta. En una liga compartida, mira también si falta alguien por pulsar.
+chapters.7.steps.1: Si hay avisos de inscripción, mira cuántos hay en el primer equipo y el filial y la convocatoria, y guarda. La carta de inicio de temporada puede pedir además [Inscribir tal cual].
+chapters.7.steps.2: El día del partido, entra en la pantalla previa y mira la convocatoria. Si el partido está en pausa, pulsa reproducir y comprueba que no haya una ventana o un tutorial abierto.
+chapters.7.steps.3: En fichajes y ventas, mira si el mercado está abierto, la fase de la puja, la fecha de llegada, el hueco y el presupuesto. Lee los motivos que se muestran para los legendarios y los retos.
+chapters.7.steps.4: Para palabras que no conozcas, usa el buscador y el glosario de esta guía; para la pantalla en la que estás, [Tutorial]. En los ajustes puedes volver a activar los tutoriales o reiniciar los ya vistos.
+chapters.7.why: Leer el aviso y la carta pendiente suele bastar. Si un mensaje de error no te deja seguir, anota la fecha del juego y lo que hiciste justo antes.
+chapters.7.pitfalls.0: El editor no hace falta para avanzar, y en una liga compartida no se puede usar.
+chapters.7.pitfalls.1: Antes de tocar nada en el servidor, haz una copia de la carpeta de partidas.
+chapters.7.plays.0.title: He cerrado un fichaje. ¿Dónde está?
+chapters.7.plays.0.body: Abre las ofertas y negociaciones y mira la fase del trato. Termina lo que quede por negociar o, si está pendiente de llegar, mira la fecha. Cuando llegue, inscríbelo.
+chapters.8.title: Tu primer partido como deportista
+chapters.8.goal: Mira la alineación del entrenador y elige un movimiento en tu turno.
+chapters.8.steps.0: Elige un tipo y un Pokémon inicial y empieza tu carrera.
+chapters.8.steps.1: Repasa tu actividad semanal en la pantalla de inicio. Puedes usar el plan que hay.
+chapters.8.steps.2: Abre las cartas pendientes, respóndelas y pulsa Continuar hasta el día del partido.
+chapters.8.steps.3: Búscate en la alineación. Si eres titular, empieza el partido; si eres suplente, míralo.
+chapters.8.steps.4: Elige un movimiento cuando tu Pokémon salga al campo. Con solo mis turnos, los de los demás pasan rápido.
+chapters.8.why: La alineación la elige tu entrenador. Primer equipo y filial son plantillas. Titular y suplente es tu papel en este partido.
+chapters.8.pitfalls.0: Si pides solo el resultado, no eliges tus movimientos.
+chapters.8.plays.0.title: ¿Qué compro con mi primer sueldo?
+chapters.8.plays.0.body: Para debutar bastan tus movimientos iniciales. Después de jugar, fíjate en qué ataque usas más. En la tienda, compara objetos que refuercen su tipo. Para un movimiento nuevo, abre los discos de movimiento y elige cuál cambias antes de pagar. Quitar un movimiento clave para tu entrenador puede costarte su confianza.
+chapters.8.plays.1.title: ¿Cómo crezco y me gano la confianza del entrenador?
+chapters.8.plays.1.body: Si tienes club, prueba el entrenamiento de equipo. Da experiencia y confianza al cerrar la semana. Busca los dos cambios en el próximo informe semanal.
+chapters.8.plays.2.title: ¿Cuándo descanso una semana?
+chapters.8.plays.2.body: Si te ha bajado el físico, elige descanso como actividad semanal. Se recupera al cerrar la semana. Míralo antes de volver a entrenar.
+chapters.8.plays.3.title: ¿Cómo entreno una estadística concreta?
+chapters.8.plays.3.body: Si atacas en físico, centra el entrenamiento personal en el Ataque; si atacas en especial, en el At. Esp. Sin club también puedes entrenar por tu cuenta: entonces el entrenamiento de equipo y las charlas cuentan como personal.
+chapters.8.plays.4.title: ¿Cómo consigo más minutos?
+chapters.8.plays.4.body: Si quieres jugar, pide desde la pantalla de inicio pasar al filial. Allí saldrás primero y más adelante puedes pedir volver al primer equipo.
+chapters.8.plays.5.title: ¿Qué ataque elijo en mi turno?
+chapters.8.plays.5.body: Mira juntas la eficacia y la Precisión. Si al rival le quedan pocos PS, usa el ataque más preciso que creas que lo remata. Si fallas, el rival tiene otro turno.
+terms.0.body: Un resumen de las estadísticas. Mira si incluye el crecimiento. No es una clasificación exacta de fuerza en combate.
+terms.1.body: Lo bien que decide la IA del Pokémon. Solo la INT 3 entiende las instrucciones del mánager entre sets.
+terms.2.body: Un valor que afecta al daño, aparte del Ataque y el At. Esp.
+terms.3.body: Las estadísticas base ajustadas de ese ejemplar. No las confundas con las que incluyen el crecimiento.
+terms.4.term: Físico / especial / estado
+terms.4.body: Los ataques físicos usan sobre todo el Ataque; los especiales, el At. Esp. Los movimientos de estado curan, cambian características y cosas así.
+terms.5.body: Bonificación por mismo tipo: daño extra cuando el ataque es del tipo de quien lo usa.
+terms.6.term: Convocatoria / quien sale primero
+terms.6.body: La convocatoria son los Pokémon que juegan el partido. Quien sale primero es el que empieza en el campo.
+terms.7.term: Inscripción
+terms.7.body: Poner a un Pokémon en la lista del primer equipo o del filial. No es lo mismo que tenerlo en el club ni que convocarlo.
+terms.8.term: Mejoras y bajadas
+terms.8.body: Cambios temporales de las características en combate. No son crecimiento permanente; muchos se pierden al cambiar.
+terms.9.term: Trampas
+terms.9.body: Efectos como Trampa Rocas y Púas, que afectan a los Pokémon al entrar en combate.
+terms.10.term: Valor / precio pedido / traspaso
+terms.10.body: El valor es lo que se calcula que vale ese ejemplar. El precio pedido, lo que pide quien vende. El traspaso, lo que se pagan los clubes.
+terms.11.term: Agente libre
+terms.11.body: Un Pokémon sin club, por el que no se paga traspaso. Puede pedir sueldo y prima de fichaje.
+terms.12.term: Puja superada
+terms.12.body: Tu puja ya no es la mejor. Abre el aviso para mejorarla o retirarte.
+terms.13.term: Físico y declive
+terms.13.body: El físico es el estado de forma de ahora. El declive cuenta la carrera desde la última evolución. Son cosas distintas.
